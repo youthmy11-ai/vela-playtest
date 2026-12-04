@@ -1,27 +1,32 @@
-# Vela Mini Games — Android playtest
+# 🎮 Vela Mini Games — Android Closed Playtest & Browser Arcade
 
-Three short games by Lucci Digital Studio: **Rhythm Ring**, **Bloom Grid** and **Star Drift**.
+[![Live Playtest & 1-Tap Invite](https://img.shields.io/badge/Google_Play_Beta-1--Tap_Free_Invite_Code-7050db?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/)
+[![Play Browser Demo](https://img.shields.io/badge/HTML5_Preview-Play_3_Mini--Games_Now-19a97c?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/#try-now)
+[![Privacy Policy](https://img.shields.io/badge/Privacy_Policy-Verified_HTTPS-2563eb?style=for-the-badge)](https://youthmy11-ai.github.io/privacy/vela/)
 
-The Android closed-test release is active. [Get a free invitation on the official playtest page](https://youthmy11-ai.github.io/vela-playtest/). The code route has been checked with one owner QA code; owner QA is not counted as recruited testers.
+**Vela Mini Games** (`com.vela.arcade`) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into an **8.8 MB** native Android download (`Android 8.0+` / API 26–36):
 
-## Meet the games
+1. **Rhythm Ring** — Tap right as the glowing spark enters the golden arc while tempo accelerates.
+2. **Bloom Grid** — Plant vibrant blossoms and connect 4+ matching colors to clear garden space.
+3. **Star Drift** — Glide smoothly across a starry sky, gather golden stars, and weave past red hazards.
 
-- **Rhythm Ring:** tap when the moving spark reaches the glowing arc.
-- **Bloom Grid:** place flowers and connect four or more matching flowers.
-- **Star Drift:** drag your glider, collect golden stars and avoid red sparks.
+---
 
-The volunteer test is free and supports Android 8.0 or later. Gameplay works offline after installation. No separate game account or subscription is required. The current build uses demo ads where optional privacy choices permit advertising.
+## 🚀 Join the 14-Day Android Closed Playtest in 10 Seconds (No Email Required!)
 
-## Taking part
+We are recruiting **12+ genuine Android testers** to stay opted in for **14 consecutive days** so Vela Mini Games can graduate to public Google Play Production.
 
-Use the Google account on your Android phone. Copy an invitation on the playtest page, redeem it through Google Play, then open the linked Vela testing page to join and install. Codes are shared and single-use; displaying one does not reserve it. If it was already used, try another code. Google verifies whether a code can still be redeemed. Please remain opted in for at least 14 consecutive days and try all three games over several sessions.
+👉 **[Open the Self-Service Playtest Portal (`youthmy11-ai.github.io/vela-playtest`)](https://youthmy11-ai.github.io/vela-playtest/)**
 
-Honest gameplay feedback is welcome. No purchase, public rating or review is requested, and no testing swap is promised.
+1. **Try in Browser (Optional):** Play our interactive 60fps HTML5 preview right on the page.
+2. **Step 1 (1-Tap Redeem):** Tap **🚀 Step 1: 1-Tap Redeem in Google Play** (or scan the live QR code with your Android phone camera). Your 23-character Google Play invitation code pre-fills automatically!
+3. **Step 2 (Opt-In & Install):** Open **[Google Play Opt-In (`com.vela.arcade`)](https://play.google.com/apps/testing/com.vela.arcade)** on the same Google account, install **Vela Mini Games**, try all three games, and keep it installed for **14 days**.
 
-## Reporting a problem
+*Privacy guarantee:* You never need to post or send us your Gmail address, buy anything, or leave a public store rating.
 
-Private Google Play testing feedback is preferred. A public issue can also describe the game, device model, Android version, steps, expected result and actual result. Keep emails, account information and other personal details out of public issues or screenshots.
+---
 
-[Support and privacy](https://vela-mini-games-support.min4444st.chatgpt.site)
+## 🐛 Feedback & Indie Developer Community
 
-Screenshots in this repository show the actual Vela Android game build. This repository contains public playtest information and website assets.
+- Found a crash, touch latency issue, or small-screen layout quirk? **[Open a Playtest Feedback Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new)** with your phone model & Android version, or use Google Play's private testing feedback box.
+- Explore all **11 offline-first Android apps & games** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
