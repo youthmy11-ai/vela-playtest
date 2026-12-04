@@ -31,7 +31,8 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 - **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review issues hourly and keep mutual playtest builds installed for the full 14+ days!
 - **Play More Instant Web Demos (Zero Install):**
   - 🕹️ **[Arcade Hall (Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
-  - 🧩 **[Puzzle Lab (KnotPop & Prism Mirror Beam)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
+  - 🧩 **[Puzzle Lab (KnotPop, Prism Mirror Beam, Safe-Start Minesweeper & Nonogram)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
+  - 🛠️ **[Offline Utility Lab (Daylarder, JobPocket, TamChuan & QR Link Sanitizer)](https://youthmy11-ai.github.io/android-studio/utility-lab.html)**
   - 🌊 **[Tidal Workshop Coastal Logistics Sim](https://youthmy11-ai.github.io/android-studio/tidal-demo.html)**
 - **Open-Source Android Developer Tool Included:** Run [`tools/android_16kb_play_preflight.py`](./tools/android_16kb_play_preflight.py) (`0` dependencies, Python 3.9+) to verify your `.aab` / `.apk` 64-bit native `.so` `PT_LOAD >= 16 KB` alignment and Google Play `30 / 80 / 4000` store-listing limits in one command!
-- 📱 **Explore all 13 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- 📱 **Explore all 14 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
