@@ -1,0 +1,18 @@
+{
+  "name": "Vela Mini Games — Playtest & Browser Arcade",
+  "short_name": "Vela Arcade",
+  "description": "Play Rhythm Ring, Bloom Grid & Star Drift offline and track your 14-day Google Play Closed Playtest streak.",
+  "start_url": "/vela-playtest/",
+  "scope": "/vela-playtest/",
+  "display": "standalone",
+  "background_color": "#fcfaff",
+  "theme_color": "#7050db",
+  "icons": [
+    {
+      "src": "./vela-icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

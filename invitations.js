@@ -372,4 +372,94 @@
 
   setMode('rhythm');
   requestAnimationFrame(loop);
+
+  // v2.5: Share API, 14-Day Local Retention Tracker & RFC 5545 .ics Reminder + PWA Service Worker
+  const shareBtn = document.getElementById('vela-share-phone');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', async () => {
+      const codeVal = field ? field.value : '';
+      const redeemUrl = codeVal
+        ? 'https://play.google.com/redeem?code=' + encodeURIComponent(codeVal)
+        : 'https://youthmy11-ai.github.io/vela-playtest/';
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Vela Mini Games — 1-Tap Google Play Pass',
+            text: 'Redeem this 1-tap Google Play Closed Test code (' + codeVal + ') & opt in at https://play.google.com/apps/testing/com.vela.arcade',
+            url: redeemUrl
+          });
+          if (status) status.textContent = 'Shared! Open that link on your Android phone to redeem in 1 tap.';
+          return;
+        } catch (_) {}
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(redeemUrl).catch(() => {});
+        if (status) status.textContent = 'Copied direct 1-Tap Google Play Redeem URL to clipboard!';
+      }
+    });
+  }
+
+  const streakKey = 'vela-14day-start-ts';
+  const streakTxt = document.getElementById('vela-streak-text');
+  const startStreakBtn = document.getElementById('vela-start-streak');
+  const icsBtn = document.getElementById('vela-ics-btn');
+
+  function refreshStreakUi() {
+    if (!streakTxt) return;
+    try {
+      const raw = Number(localStorage.getItem(streakKey) || '0');
+      if (raw > 0) {
+        const days = Math.min(14, Math.max(1, Math.floor((Date.now() - raw) / 86400000) + 1));
+        const pct = Math.round((days / 14) * 100);
+        streakTxt.innerHTML = '<strong>Active Streak: Day ' + days + ' of 14 (' + pct + '%)</strong> — Keep Vela Mini Games installed until Day 14 completes!';
+        if (startStreakBtn) startStreakBtn.textContent = days >= 14 ? '🎉 14-Day Playtest Complete!' : '✓ Tracking Day ' + days + '/14';
+      }
+    } catch (_) {}
+  }
+  if (startStreakBtn) {
+    startStreakBtn.addEventListener('click', () => {
+      try {
+        if (!localStorage.getItem(streakKey)) {
+          localStorage.setItem(streakKey, String(Date.now()));
+        }
+      } catch (_) {}
+      refreshStreakUi();
+    });
+  }
+  if (icsBtn) {
+    icsBtn.addEventListener('click', () => {
+      const fmt = (d) => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+      const now = new Date();
+      const d14 = new Date(now.getTime() + 14 * 86400000);
+      const d14End = new Date(d14.getTime() + 1800000);
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Lucci Digital Studio//Vela Playtest//EN',
+        'BEGIN:VEVENT',
+        'UID:vela-14day-' + now.getTime() + '@youthmy11-ai.github.io',
+        'DTSTAMP:' + fmt(now),
+        'DTSTART:' + fmt(d14),
+        'DTEND:' + fmt(d14End),
+        'SUMMARY:Vela Mini Games — 14-Day Android Closed Playtest Milestone!',
+        'DESCRIPTION:Thank you for keeping Vela Mini Games (com.vela.arcade) installed for 14 consecutive days! Share any final feedback at https://github.com/youthmy11-ai/vela-playtest/issues',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'vela-14-day-playtest-milestone.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    });
+  }
+  refreshStreakUi();
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
 })();
