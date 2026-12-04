@@ -33,4 +33,5 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - 🕹️ **[Arcade Hall (Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
   - 🧩 **[Puzzle Lab (KnotPop & Prism Mirror Beam)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
   - 🌊 **[Tidal Workshop Coastal Logistics Sim](https://youthmy11-ai.github.io/android-studio/tidal-demo.html)**
-- 📱 **Explore all 12 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- **Open-Source Android Developer Tool Included:** Run [`tools/android_16kb_play_preflight.py`](./tools/android_16kb_play_preflight.py) (`0` dependencies, Python 3.9+) to verify your `.aab` / `.apk` 64-bit native `.so` `PT_LOAD >= 16 KB` alignment and Google Play `30 / 80 / 4000` store-listing limits in one command!
+- 📱 **Explore all 13 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
