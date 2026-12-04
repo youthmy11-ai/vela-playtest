@@ -26,7 +26,11 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 
 ---
 
-## 🐛 Feedback & Indie Developer Community
+## 🤝 Mutual 14-Day Android Closed Testing & Bug Reports
 
-- Found a crash, touch latency issue, or small-screen layout quirk? **[Open a Playtest Feedback Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new)** with your phone model & Android version, or use Google Play's private testing feedback box.
-- Explore all **11 offline-first Android apps & games** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review issues hourly and keep mutual playtest builds installed for the full 14+ days!
+- **Play More Instant Web Demos (Zero Install):**
+  - 🕹️ **[Arcade Hall (Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
+  - 🧩 **[Puzzle Lab (KnotPop & Prism Mirror Beam)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
+  - 🌊 **[Tidal Workshop Coastal Logistics Sim](https://youthmy11-ai.github.io/android-studio/tidal-demo.html)**
+- 📱 **Explore all 12 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
