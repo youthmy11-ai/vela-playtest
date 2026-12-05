@@ -38,4 +38,4 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 - **Open-Source Android Developer Tools Included (`0` dependencies, Python 3.9+):**
   - [`tools/android_16kb_play_preflight.py`](./tools/android_16kb_play_preflight.py) — Verify your `.aab` / `.apk` 64-bit native `.so` `PT_LOAD >= 16 KB` alignment and Google Play `30 / 80 / 4000` store-listing limits in one command!
   - [`tools/play_promo_codes_to_1tap_html.py`](./tools/play_promo_codes_to_1tap_html.py) — Convert a Google Play Console Promo-Code CSV into a self-service 1-Tap Redeem HTML portal (`play.google.com/redeem?code=...`) with backup-code switching and zero Gmail collection!
-- 📱 **Explore all 17 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- 📱 **Explore all 18 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
