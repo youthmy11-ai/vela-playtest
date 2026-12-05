@@ -31,12 +31,12 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 - **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review issues hourly and keep mutual playtest builds installed for the full 14+ days!
 - **Play More Instant Web Demos (Zero Install):**
   - 🕹️ **[Arcade Hall (Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen & Chimp Reflex Matrix)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
-  - 🧩 **[Puzzle Lab (KnotPop, Prism Mirror Beam, Safe-Start Minesweeper & Nonogram)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
+  - 🧩 **[Puzzle Lab (5 Modes: KnotPop, Prism Mirror Beam, Safe-Start Minesweeper, Nonogram & Mini-Sudoku)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
   - 🚀 **[Free 12-Tester × 14-Day Cohort Tracker & Promo-Link Converter](https://youthmy11-ai.github.io/android-studio/playlaunch-tracker.html)**
-  - 🛠️ **[Offline Utility Lab (10 Tools: Daylarder, JobPocket, TamChuan, QR Sanitizer, Focus Vault, WCAG Contrast, Markdown Vault, SHA-256 Cipher Lab, JSON Studio & Unit Vault)](https://youthmy11-ai.github.io/android-studio/utility-lab.html)**
+  - 🛠️ **[Offline Utility Lab (11 Tools: Daylarder, JobPocket, TamChuan, QR Sanitizer, Focus Vault, WCAG Contrast, Markdown Vault, SHA-256 Cipher Lab, JSON Studio, Unit Vault & Cron Simulator)](https://youthmy11-ai.github.io/android-studio/utility-lab.html)**
   - 🌊 **[Tidal Workshop Coastal Logistics Sim](https://youthmy11-ai.github.io/android-studio/tidal-demo.html)**
 - **Open-Source Android Developer Tools Included (`0` dependencies, Python 3.9+):**
   - [`tools/android_16kb_play_preflight.py`](./tools/android_16kb_play_preflight.py) — Verify your `.aab` / `.apk` 64-bit native `.so` `PT_LOAD >= 16 KB` alignment and Google Play `30 / 80 / 4000` store-listing limits in one command!
   - [`tools/play_promo_codes_to_1tap_html.py`](./tools/play_promo_codes_to_1tap_html.py) — Convert a Google Play Console Promo-Code CSV into a self-service 1-Tap Redeem HTML portal (`play.google.com/redeem?code=...`) with backup-code switching and zero Gmail collection!
   - [`tools/play_aab_manifest_privacy_auditor.py`](./tools/play_aab_manifest_privacy_auditor.py) — Verify your signed `.aab` manifest `applicationId`, signature blocks, SHA-256 digest, and live HTTPS Privacy Policy consistency before Play Console upload!
-- 📱 **Explore all 23 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- 📱 **Explore all 25 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
