@@ -106,9 +106,16 @@ main{overflow-x:clip}
       <a href="#try-now">▶ Instant Demo</a>
       <a href="#games">3 Games</a>
       <a href="#playtest">1-Tap Android Invite</a>
-      <a href="https://youthmy11-ai.github.io/android-studio/">Studio Hub (12 Apps)</a>
+      <a href="https://youthmy11-ai.github.io/android-studio/">Studio Hub (16 Apps)</a>
+      <a href="https://youthmy11-ai.github.io/android-studio/playlaunch-tracker.html">12-Tester Dev Tool</a>
       <a href="https://youthmy11-ai.github.io/android-studio/arcade-hall.html">Arcade Hall</a>
       <a href="https://github.com/youthmy11-ai/vela-playtest/issues">Feedback</a>
+      <span id="vela-lang-bar" style="display:inline-flex;gap:4px;background:#f2ecff;padding:3px;border-radius:8px;border:1px solid #d7c8fb">
+        <button type="button" data-vlang="en" style="border:0;background:#7050db;color:#fff;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">EN</button>
+        <button type="button" data-vlang="vi" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">VI</button>
+        <button type="button" data-vlang="pt" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">PT</button>
+        <button type="button" data-vlang="es" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">ES</button>
+      </span>
     </nav>
   </header>
 
@@ -192,6 +199,7 @@ main{overflow-x:clip}
           <div class="code-tools">
             <button id="vela-copy" type="button">📋 Copy code</button>
             <button id="vela-another" type="button">🔄 Code used? Next code</button>
+            <button id="vela-backup-redeem" type="button" style="grid-column:1/-1;background:#f2ecff;border-color:#b69df8">⚡ Code Already Used? 1-Tap Switch &amp; Open Fresh Backup Pass ↗</button>
             <button id="vela-share-phone" type="button" style="grid-column:1/-1">📲 Send Invite Link to My Android Phone</button>
           </div>
           <p id="vela-code-status" role="status" aria-live="polite"></p>
@@ -232,9 +240,71 @@ main{overflow-x:clip}
     <p><strong>Vela Mini Games</strong> · Published by Lucci Digital Studio</p>
     <div class="footer-links">
       <a href="https://youthmy11-ai.github.io/privacy/vela/">Privacy Policy ↗</a>
-      <a href="https://youthmy11-ai.github.io/android-studio/">All 12 Studio Apps ↗</a>
+      <a href="https://youthmy11-ai.github.io/android-studio/">All 16 Studio Apps ↗</a>
+      <a href="https://youthmy11-ai.github.io/android-studio/playlaunch-tracker.html">Free 12-Tester Tracker ↗</a>
       <a href="https://youthmy11-ai.github.io/android-studio/utility-lab.html">Offline Utility Lab ↗</a>
       <a href="https://github.com/youthmy11-ai/vela-playtest/issues">Report Bug / Feedback ↗</a>
     </div>
   </footer>
-</main><script src="./invitations.js" defer></script></body></html>
+</main><script src="./invitations.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const bkpBtn = document.getElementById("vela-backup-redeem");
+  const nextBtn = document.getElementById("vela-another");
+  const oneTap = document.getElementById("vela-one-tap-redeem");
+  if (bkpBtn && nextBtn && oneTap) {
+    bkpBtn.addEventListener("click", () => {
+      nextBtn.click();
+      setTimeout(() => {
+        if (oneTap.href) window.open(oneTap.href, "_blank", "noopener,noreferrer");
+      }, 80);
+    });
+  }
+
+  const I18N = {
+    en: {
+      h2: "Join in 10 seconds.<br/>Keep for 14 days.",
+      step1: "🚀 Step 1: 1-Tap Redeem in Google Play ↗",
+      step2: "📲 Step 2: Confirm Vela Opt-In & Install ↗",
+      bkp: "⚡ Code Already Used? 1-Tap Switch & Open Fresh Backup Pass ↗"
+    },
+    vi: {
+      h2: "Tham gia trong 10 giây.<br/>Giữ ứng dụng đủ 14 ngày.",
+      step1: "🚀 Bước 1: 1-Chạm Nhập Mã Trên Google Play ↗",
+      step2: "📲 Bước 2: Xác Nhận Tham Gia & Cài Đặt Vela ↗",
+      bkp: "⚡ Mã đã có người dùng? 1-Chạm Đổi Mã Dự Phòng Mới Ngay ↗"
+    },
+    pt: {
+      h2: "Entre em 10 segundos.<br/>Mantenha por 14 dias.",
+      step1: "🚀 Passo 1: Resgatar com 1 Toque no Google Play ↗",
+      step2: "📲 Passo 2: Confirmar Teste Fechado e Instalar ↗",
+      bkp: "⚡ Código já usado? Trocar e Abrir Novo Passe Reserva ↗"
+    },
+    es: {
+      h2: "Únete en 10 segundos.<br/>Mantenlo por 14 días.",
+      step1: "🚀 Paso 1: Canjear en 1 Toque en Google Play ↗",
+      step2: "📲 Paso 2: Confirmar Prueba Cerrada e Instalar ↗",
+      bkp: "⚡ ¿Código usado? Cambiar y Abrir Pase de Respaldo ↗"
+    }
+  };
+  const playH2 = document.querySelector("#playtest h2");
+  const step2El = document.querySelector(".btn-step2");
+  const langBtns = document.querySelectorAll("[data-vlang]");
+  function applyLang(lc) {
+    const pack = I18N[lc] || I18N.en;
+    if (playH2) playH2.innerHTML = pack.h2;
+    if (oneTap) oneTap.textContent = pack.step1;
+    if (step2El) step2El.textContent = pack.step2;
+    if (bkpBtn) bkpBtn.textContent = pack.bkp;
+    langBtns.forEach(b => {
+      const active = b.getAttribute("data-vlang") === lc;
+      b.style.background = active ? "#7050db" : "transparent";
+      b.style.color = active ? "#fff" : "#5939c6";
+    });
+  }
+  langBtns.forEach(b => b.addEventListener("click", () => applyLang(b.getAttribute("data-vlang"))));
+  const navLang = (navigator.language || "en").slice(0, 2).toLowerCase();
+  if (I18N[navLang] && navLang !== "en") applyLang(navLang);
+});
+</script>
+</body></html>
