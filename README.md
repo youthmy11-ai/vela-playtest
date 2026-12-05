@@ -30,7 +30,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 
 - **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review issues hourly and keep mutual playtest builds installed for the full 14+ days!
 - **Play More Instant Web Demos (Zero Install):**
-  - 🕹️ **[Arcade Hall (Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen & Chimp Reflex Matrix)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
+  - 🕹️ **[Arcade Hall (5 Games: Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen, Chimp Reflex Matrix & Orbit Gravity Golf)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
   - 🧩 **[Puzzle Lab (5 Modes: KnotPop, Prism Mirror Beam, Safe-Start Minesweeper, Nonogram & Mini-Sudoku)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
   - 🚀 **[Free 12-Tester × 14-Day Cohort Tracker & Promo-Link Converter](https://youthmy11-ai.github.io/android-studio/playlaunch-tracker.html)**
   - 🛠️ **[Offline Utility Lab (15 Tools: Daylarder, JobPocket, TamChuan, QR Sanitizer, Focus Vault, WCAG Contrast, Markdown Vault, SHA-256 Cipher Lab, JSON Studio, Unit Vault, Cron Simulator, IPv4 CIDR Subnet Lab, PCM Beat Metronome, 64-Bit Bitwise/IEEE-754 Studio & Offline JWT/PKCE Inspector)](https://youthmy11-ai.github.io/android-studio/utility-lab.html)**
@@ -41,4 +41,4 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/play_promo_codes_to_1tap_html.py`](./tools/play_promo_codes_to_1tap_html.py) — Convert a Google Play Console Promo-Code CSV into a self-service 1-Tap Redeem HTML portal (`play.google.com/redeem?code=...`) with backup-code switching and zero Gmail collection!
   - [`tools/play_aab_manifest_privacy_auditor.py`](./tools/play_aab_manifest_privacy_auditor.py) — Verify your signed `.aab` manifest `applicationId`, signature blocks, SHA-256 digest, and live HTTPS Privacy Policy consistency before Play Console upload!
   - [`tools/jwt_pkce_offline_auditor.py`](./tools/jwt_pkce_offline_auditor.py) — Inspect Bearer JWTs offline (`alg=none` guard & TTL check) and generate RFC 7636 OAuth2 PKCE S256 challenge pairs!
-- 📱 **Explore all 28 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- 📱 **Explore all 29 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
