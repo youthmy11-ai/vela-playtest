@@ -30,7 +30,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 
 - **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review issues hourly and keep mutual playtest builds installed for the full 14+ days!
 - **Play More Instant Web Demos (Zero Install):**
-  - 🕹️ **[Arcade Hall (5 Games: Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen, Chimp Reflex Matrix & Orbit Gravity Golf)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
+  - 🕹️ **[Arcade Hall (6 Games: Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen, Chimp Reflex Matrix, Orbit Gravity Golf & Brick Synth Combo)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
   - 🧩 **[Puzzle Lab (7 Modes: KnotPop, Prism Mirror Beam, Safe-Start Minesweeper, Nonogram, Mini-Sudoku, 8-Queens Chess & 2048 Merge Vault)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
   - 🚀 **[Free 12-Tester × 14-Day Cohort Tracker & Promo-Link Converter](https://youthmy11-ai.github.io/android-studio/playlaunch-tracker.html)**
   - 🛠️ **[Offline Utility Lab (18 Tools: Daylarder, JobPocket, TamChuan, QR Sanitizer, Focus Vault, WCAG Contrast, Markdown Vault, SHA-256 Cipher Lab, JSON Studio, Unit Vault, Cron Simulator, IPv4 CIDR Subnet Lab, PCM Beat Metronome, 64-Bit Bitwise/IEEE-754 Studio, Offline JWT/PKCE Inspector, Morse/NATO CW Player, Air-Gapped TOTP Verifier & RFC 9562 UUIDv7/Chmod/SemVer Lab)](https://youthmy11-ai.github.io/android-studio/utility-lab.html)**
@@ -43,4 +43,4 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/jwt_pkce_offline_auditor.py`](./tools/jwt_pkce_offline_auditor.py) — Inspect Bearer JWTs offline (`alg=none` guard & TTL check) and generate RFC 7636 OAuth2 PKCE S256 challenge pairs!
   - [`tools/totp_rfc6238_offline_verifier.py`](./tools/totp_rfc6238_offline_verifier.py) — Verify RFC 6238 TOTP Base32 2FA keys and `otpauth://` URIs completely offline with official Appendix B test vectors!
   - [`tools/uuidv7_semver_chmod_cli.py`](./tools/uuidv7_semver_chmod_cli.py) — Generate & decode RFC 9562 `UUIDv7` 48-bit ms primary keys, translate POSIX `chmod` special bits, and compare SemVer 2.0.0 tags!
-- 📱 **Explore all 34 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+- 📱 **Explore all 35 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
