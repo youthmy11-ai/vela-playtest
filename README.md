@@ -501,4 +501,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/multiprocess_datastore_service_process_contention_linter.py`](./tools/multiprocess_datastore_service_process_contention_linter.py) — CLI #394!
   - [`tools/lucci_395_cli_datastore_proto_resilience_certifier.py`](./tools/lucci_395_cli_datastore_proto_resilience_certifier.py) — CLI #395!
 - 🌐 **Interactive Studio (jetpack-proto-datastore-corruption-lab.html):** [jetpack-proto-datastore-corruption-lab.html](https://youthmy11-ai.github.io/android-studio/jetpack-proto-datastore-corruption-lab.html)
-- 📱 **Explore all 642 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_agp_9_buildconfig_resvalues_opt_in_migration_linter.py`](./tools/android_agp_9_buildconfig_resvalues_opt_in_migration_linter.py) — CLI #396!
+  - [`tools/google_play_console_pre_launch_crawl_login_credential_auditor.py`](./tools/google_play_console_pre_launch_crawl_login_credential_auditor.py) — CLI #397!
+  - [`tools/android_16_edge_to_edge_ime_caption_bar_insets_cutout_linter.py`](./tools/android_16_edge_to_edge_ime_caption_bar_insets_cutout_linter.py) — CLI #398!
+  - [`tools/lucci_400_cli_parallel_stat_cache_ci_matrix_runner.py`](./tools/lucci_400_cli_parallel_stat_cache_ci_matrix_runner.py) — CLI #399!
+  - [`tools/lucci_400_quad_century_cli_650_apps_v8_5_monument.py`](./tools/lucci_400_quad_century_cli_650_apps_v8_5_monument.py) — CLI #400!
+- 🌐 **Interactive Studio (cli-400-quad-century-megapack.html):** [cli-400-quad-century-megapack.html](https://youthmy11-ai.github.io/android-studio/cli-400-quad-century-megapack.html)
+- 📱 **Explore all 650 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
