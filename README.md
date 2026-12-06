@@ -465,4 +465,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_families_self_certified_ads_sdk_kid_safe_auditor.py`](./tools/google_play_families_self_certified_ads_sdk_kid_safe_auditor.py) — CLI #364!
   - [`tools/lucci_365_cli_play_sdk_index_zero_tracker_certifier.py`](./tools/lucci_365_cli_play_sdk_index_zero_tracker_certifier.py) — CLI #365!
 - 🌐 **Interactive Studio (google-play-sdk-index-data-safety-lab.html):** [google-play-sdk-index-data-safety-lab.html](https://youthmy11-ai.github.io/android-studio/google-play-sdk-index-data-safety-lab.html)
-- 📱 **Explore all 592 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_600_portfolio_aab_manifest_sdk36_batch_auditor.py`](./tools/google_play_600_portfolio_aab_manifest_sdk36_batch_auditor.py) — CLI #366!
+  - [`tools/google_play_console_store_pack_completeness_6file_auditor.py`](./tools/google_play_console_store_pack_completeness_6file_auditor.py) — CLI #367!
+  - [`tools/github_pages_static_empire_zero_broken_link_fast_auditor.py`](./tools/github_pages_static_empire_zero_broken_link_fast_auditor.py) — CLI #368!
+  - [`tools/lucci_370_cli_sarif_spdx_junit_master_orchestrator.py`](./tools/lucci_370_cli_sarif_spdx_junit_master_orchestrator.py) — CLI #369!
+  - [`tools/lucci_600_sexcentenary_370_cli_v8_supreme_certifier.py`](./tools/lucci_600_sexcentenary_370_cli_v8_supreme_certifier.py) — CLI #370!
+- 🌐 **Interactive Studio (lucci-600-sexcentenary-monument.html):** [lucci-600-sexcentenary-monument.html](https://youthmy11-ai.github.io/android-studio/lucci-600-sexcentenary-monument.html)
+- 📱 **Explore all 600 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
