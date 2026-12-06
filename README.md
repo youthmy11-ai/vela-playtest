@@ -94,4 +94,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_vector_drawable_path_complexity_budgeter.py`](./tools/android_vector_drawable_path_complexity_budgeter.py) — Audit `VectorDrawable` Bezier complexity!
   - [`tools/android_gradle_agp9_namespace_migration_auditor.py`](./tools/android_gradle_agp9_namespace_migration_auditor.py) — Audit AGP 9 `namespace` migration!
 - 🔬 **Inspect `.aab` / `.apk` 16 KB ELF Alignment in Browser:** [aab-elf-surgeon.html](https://youthmy11-ai.github.io/android-studio/aab-elf-surgeon.html)
-- 📱 **Explore all 128 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_large_screen_orientation_resizability_auditor.py`](./tools/android_16_large_screen_orientation_resizability_auditor.py) — Audit Android 16 foldable/tablet adaptive layouts!
+  - [`tools/google_play_privacy_policy_url_content_compliance_checker.py`](./tools/google_play_privacy_policy_url_content_compliance_checker.py) — Verify Privacy Policy HTML compliance!
+  - [`tools/android_proguard_mapping_stacktrace_deobfuscator.py`](./tools/android_proguard_mapping_stacktrace_deobfuscator.py) — Retrace R8/ProGuard stacktraces in pure Python!
+  - [`tools/android_strings_xml_placeholder_mismatch_i18n_linter.py`](./tools/android_strings_xml_placeholder_mismatch_i18n_linter.py) — Catch `%1$s` i18n placeholder crashes!
+  - [`tools/google_play_release_notes_whatsnew_500char_packer.py`](./tools/google_play_release_notes_whatsnew_500char_packer.py) — 🌟 **Milestone CLI #60**: Multilingual 500-char What's New XML packer!
+- 📝 **Draft & Validate Google Play Listings Live:** [play-listing-studio.html](https://youthmy11-ai.github.io/android-studio/play-listing-studio.html)
+- 📱 **Explore all 135 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
