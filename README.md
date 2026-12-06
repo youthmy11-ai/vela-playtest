@@ -471,4 +471,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/lucci_370_cli_sarif_spdx_junit_master_orchestrator.py`](./tools/lucci_370_cli_sarif_spdx_junit_master_orchestrator.py) — CLI #369!
   - [`tools/lucci_600_sexcentenary_370_cli_v8_supreme_certifier.py`](./tools/lucci_600_sexcentenary_370_cli_v8_supreme_certifier.py) — CLI #370!
 - 🌐 **Interactive Studio (lucci-600-sexcentenary-monument.html):** [lucci-600-sexcentenary-monument.html](https://youthmy11-ai.github.io/android-studio/lucci-600-sexcentenary-monument.html)
-- 📱 **Explore all 600 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_embedded_photopicker_surface_host_token_linter.py`](./tools/android_16_embedded_photopicker_surface_host_token_linter.py) — CLI #371!
+  - [`tools/google_play_read_media_images_one_time_usage_rejection_auditor.py`](./tools/google_play_read_media_images_one_time_usage_rejection_auditor.py) — CLI #372!
+  - [`tools/android_ultrahdr_jpeg_r_gainmap_preserve_reencode_linter.py`](./tools/android_ultrahdr_jpeg_r_gainmap_preserve_reencode_linter.py) — CLI #373!
+  - [`tools/android_content_resolver_take_persistable_uri_grant_flag_linter.py`](./tools/android_content_resolver_take_persistable_uri_grant_flag_linter.py) — CLI #374!
+  - [`tools/lucci_375_cli_zero_permission_media_picker_certifier.py`](./tools/lucci_375_cli_zero_permission_media_picker_certifier.py) — CLI #375!
+- 🌐 **Interactive Studio (android-16-embedded-photopicker-lab.html):** [android-16-embedded-photopicker-lab.html](https://youthmy11-ai.github.io/android-studio/android-16-embedded-photopicker-lab.html)
+- 📱 **Explore all 608 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
