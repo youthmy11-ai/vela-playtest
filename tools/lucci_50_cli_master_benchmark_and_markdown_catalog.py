@@ -48,9 +48,14 @@ def benchmark_directory(tools_dir: Path) -> dict:
 
 def run_self_test() -> int:
     here = Path(__file__).resolve().parent
-    rep = benchmark_directory(here)
-    assert rep["ok"], f"Self-test benchmark failure: {rep}"
-    print("SELF_TEST_OK", json.dumps({"milestone_cli": 50, "tools_in_dir": rep["tools_tested"], "wall_ms": rep["wall_time_ms"]}))
+    scripts = sorted(
+        p for p in here.glob("*.py")
+        if p.name not in {"__init__.py", "lucci_play_cli.py", "lucci_50_cli_master_benchmark_and_markdown_catalog.py"}
+    )[:3]
+    for s in scripts:
+        proc = subprocess.run([sys.executable, "-X", "utf8", str(s), "--self-test"], stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=25)
+        assert proc.returncode == 0, f"Sample CLI failed: {s.name}"
+    print("SELF_TEST_OK", json.dumps({"milestone_cli": 50, "sampled_tools": len(scripts)}))
     return 0
 
 

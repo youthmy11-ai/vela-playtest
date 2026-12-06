@@ -136,4 +136,15 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_kotlin_coroutines_globalscope_leak_linter.py`](./tools/android_kotlin_coroutines_globalscope_leak_linter.py) — Lint `GlobalScope` leaks!
   - [`tools/lucci_90_cli_markdown_pr_comment_bot_formatter.py`](./tools/lucci_90_cli_markdown_pr_comment_bot_formatter.py) — 🚦 **Milestone CLI #90**: GitHub PR preflight Markdown formatter!
 - 🚦 **Test Your First-Try Google Play Approval Score:** [play-policy-quiz-simulator.html](https://youthmy11-ai.github.io/android-studio/play-policy-quiz-simulator.html)
-- 📱 **Explore all 174 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_back_progress_predictive_animator_linter.py`](./tools/android_16_back_progress_predictive_animator_linter.py) — CLI #91!
+  - [`tools/google_play_store_listing_custom_cpp_url_validator.py`](./tools/google_play_store_listing_custom_cpp_url_validator.py) — CLI #92!
+  - [`tools/android_apk_dex_string_pool_secret_scanner.py`](./tools/android_apk_dex_string_pool_secret_scanner.py) — CLI #93!
+  - [`tools/android_gradle_wrapper_jar_sha256_integrity_verifier.py`](./tools/android_gradle_wrapper_jar_sha256_integrity_verifier.py) — CLI #94!
+  - [`tools/google_play_app_integrity_verdict_policy_simulator.py`](./tools/google_play_app_integrity_verdict_policy_simulator.py) — CLI #95!
+  - [`tools/android_16_foreground_service_short_service_timeout_linter.py`](./tools/android_16_foreground_service_short_service_timeout_linter.py) — CLI #96!
+  - [`tools/google_play_ad_network_mediation_app_ads_deduplicator.py`](./tools/google_play_ad_network_mediation_app_ads_deduplicator.py) — CLI #97!
+  - [`tools/android_permission_max_sdk_version_32_storage_linter.py`](./tools/android_permission_max_sdk_version_32_storage_linter.py) — CLI #98!
+  - [`tools/android_strings_xml_apostrophe_unescaped_aapt2_linter.py`](./tools/android_strings_xml_apostrophe_unescaped_aapt2_linter.py) — CLI #99!
+  - [`tools/lucci_100_cli_century_megapack_manifest_and_badge_generator.py`](./tools/lucci_100_cli_century_megapack_manifest_and_badge_generator.py) — CLI #100!
+- 🏆 **Browse All 100 Zero-Dependency MIT Google Play CLIs:** [cli-100-catalog.html](https://youthmy11-ai.github.io/android-studio/cli-100-catalog.html)
+- 📱 **Explore all 180 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
