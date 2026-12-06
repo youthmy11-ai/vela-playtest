@@ -112,4 +112,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_app_bundle_split_language_density_auditor.py`](./tools/android_app_bundle_split_language_density_auditor.py) — Prevent AAB split-APK missing locales!
   - [`tools/lucci_70_cli_sarif_github_code_scanning_exporter.py`](./tools/lucci_70_cli_sarif_github_code_scanning_exporter.py) — 👑 **Milestone CLI #70**: OASIS SARIF 2.1.0 GitHub Code Scanning exporter!
 - 🎟️ **Generate 1-Tap Google Play Promo Pass Links Free:** [promo-pass-generator.html](https://youthmy11-ai.github.io/android-studio/promo-pass-generator.html)
-- 📱 **Explore all 150 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_health_connect_granular_permissions_auditor.py`](./tools/android_16_health_connect_granular_permissions_auditor.py) — Audit Health Connect rationale intents!
+  - [`tools/google_play_financial_features_policy_manifest_scanner.py`](./tools/google_play_financial_features_policy_manifest_scanner.py) — Scan Financial Features restricted permissions!
+  - [`tools/android_jetpack_datastore_protobuf_corruption_linter.py`](./tools/android_jetpack_datastore_protobuf_corruption_linter.py) — Lint DataStore corruption handlers!
+  - [`tools/android_splash_screen_icon_anim_duration_auditor.py`](./tools/android_splash_screen_icon_anim_duration_auditor.py) — Audit Android 12+ SplashScreen duration!
+  - [`tools/lucci_75_cli_junit_xml_ci_report_generator.py`](./tools/lucci_75_cli_junit_xml_ci_report_generator.py) — 💎 **Milestone CLI #75**: JUnit XML CI test reporter!
+- 🔍 **Deobfuscate R8/ProGuard Crash Logs 100% in Browser RAM:** [aab-proguard-retrace.html](https://youthmy11-ai.github.io/android-studio/aab-proguard-retrace.html)
+- 📱 **Explore all 156 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
