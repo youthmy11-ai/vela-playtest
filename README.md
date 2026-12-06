@@ -225,4 +225,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_workmanager_expedited_outofquota_fallback_linter.py`](./tools/android_workmanager_expedited_outofquota_fallback_linter.py) — CLI #164!
   - [`tools/lucci_165_cli_passkey_app_links_unified_bundle_auditor.py`](./tools/lucci_165_cli_passkey_app_links_unified_bundle_auditor.py) — CLI #165!
 - 🌐 **Interactive Studio (android-passkey-credential-studio.html):** [android-passkey-credential-studio.html](https://youthmy11-ai.github.io/android-studio/android-passkey-credential-studio.html)
-- 📱 **Explore all 262 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_billing_pending_purchase_grant_bug_linter.py`](./tools/google_play_billing_pending_purchase_grant_bug_linter.py) — CLI #166!
+  - [`tools/android_kotlin_parcelize_serializable_bundle_classloader_linter.py`](./tools/android_kotlin_parcelize_serializable_bundle_classloader_linter.py) — CLI #167!
+  - [`tools/android_16_window_size_class_adaptive_navigation_auditor.py`](./tools/android_16_window_size_class_adaptive_navigation_auditor.py) — CLI #168!
+  - [`tools/android_res_webp_lossless_png_conversion_savings_auditor.py`](./tools/android_res_webp_lossless_png_conversion_savings_auditor.py) — CLI #169!
+  - [`tools/lucci_170_cli_ndk_clang18_lld_16kb_flags_auditor.py`](./tools/lucci_170_cli_ndk_clang18_lld_16kb_flags_auditor.py) — CLI #170!
+- 🌐 **Interactive Studio (play-billing-v8-entitlement-lab.html):** [play-billing-v8-entitlement-lab.html](https://youthmy11-ai.github.io/android-studio/play-billing-v8-entitlement-lab.html)
+- 📱 **Explore all 270 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
