@@ -447,4 +447,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_console_internal_app_sharing_sha256_cert_auditor.py`](./tools/google_play_console_internal_app_sharing_sha256_cert_auditor.py) — CLI #349!
   - [`tools/lucci_350_mit_cli_ecosystem_milestone_certifier.py`](./tools/lucci_350_mit_cli_ecosystem_milestone_certifier.py) — CLI #350!
 - 🌐 **Interactive Studio (cli-350-open-source-monument.html):** [cli-350-open-source-monument.html](https://youthmy11-ai.github.io/android-studio/cli-350-open-source-monument.html)
-- 📱 **Explore all 567 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/compose_toggleable_row_double_checkbox_talkback_linter.py`](./tools/compose_toggleable_row_double_checkbox_talkback_linter.py) — CLI #351!
+  - [`tools/android_talkback_traversal_order_floating_fab_zindex_linter.py`](./tools/android_talkback_traversal_order_floating_fab_zindex_linter.py) — CLI #352!
+  - [`tools/android_decorative_icon_null_contentdescription_noise_linter.py`](./tools/android_decorative_icon_null_contentdescription_noise_linter.py) — CLI #353!
+  - [`tools/android_16_accessibility_reduced_motion_animator_scale_linter.py`](./tools/android_16_accessibility_reduced_motion_animator_scale_linter.py) — CLI #354!
+  - [`tools/lucci_355_cli_wcag_2_2_android_talkback_certifier.py`](./tools/lucci_355_cli_wcag_2_2_android_talkback_certifier.py) — CLI #355!
+- 🌐 **Interactive Studio (android-talkback-semantics-merge-lab.html):** [android-talkback-semantics-merge-lab.html](https://youthmy11-ai.github.io/android-studio/android-talkback-semantics-merge-lab.html)
+- 📱 **Explore all 575 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
