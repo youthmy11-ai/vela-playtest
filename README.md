@@ -74,4 +74,6 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_baseline_profile_hrf_validator.py`](./tools/android_baseline_profile_hrf_validator.py) — Validate ART `baseline-prof.txt` cold-start rules!
   - [`tools/google_play_aab_size_budget_analyzer.py`](./tools/google_play_aab_size_budget_analyzer.py) — Analyze `.aab`/`.apk` category size budgets against Play 200MB limits!
   - [`tools/android_exported_component_security_linter.py`](./tools/android_exported_component_security_linter.py) — Audit `AndroidManifest.xml` for Android 12+ `exported` & ContentProvider security!
-- 📱 **Explore all 90 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_foreground_service_type_auditor.py`](./tools/android_foreground_service_type_auditor.py) — Audit Android 14–16 `foregroundServiceType` & subtype permissions!
+  - [`tools/google_play_data_safety_csv_validator.py`](./tools/google_play_data_safety_csv_validator.py) — Validate Play Console Data Safety CSV consistency!
+- 📱 **Explore all 96 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
