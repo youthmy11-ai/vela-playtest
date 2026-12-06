@@ -243,4 +243,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_16_webview_algorithmic_darkening_theme_linter.py`](./tools/android_16_webview_algorithmic_darkening_theme_linter.py) — CLI #179!
   - [`tools/lucci_180_cli_prelaunch_zero_warning_matrix_certifier.py`](./tools/lucci_180_cli_prelaunch_zero_warning_matrix_certifier.py) — CLI #180!
 - 🌐 **Interactive Studio (play-prelaunch-robo-surgeon.html):** [play-prelaunch-robo-surgeon.html](https://youthmy11-ai.github.io/android-studio/play-prelaunch-robo-surgeon.html)
-- 📱 **Explore all 286 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_media3_exoplayer_release_player_leak_linter.py`](./tools/android_media3_exoplayer_release_player_leak_linter.py) — CLI #181!
+  - [`tools/android_audiofocus_request_ducking_playback_auditor.py`](./tools/android_audiofocus_request_ducking_playback_auditor.py) — CLI #182!
+  - [`tools/android_16_loudness_enhancer_cta2075_audio_auditor.py`](./tools/android_16_loudness_enhancer_cta2075_audio_auditor.py) — CLI #183!
+  - [`tools/android_pip_remoteaction_media_controls_validator.py`](./tools/android_pip_remoteaction_media_controls_validator.py) — CLI #184!
+  - [`tools/lucci_185_cli_media_photopicker_play_policy_certifier.py`](./tools/lucci_185_cli_media_photopicker_play_policy_certifier.py) — CLI #185!
+- 🌐 **Interactive Studio (android-media3-picker-studio.html):** [android-media3-picker-studio.html](https://youthmy11-ai.github.io/android-studio/android-media3-picker-studio.html)
+- 📱 **Explore all 293 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
