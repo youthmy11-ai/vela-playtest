@@ -219,4 +219,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_apk_font_ttf_subset_glyph_size_auditor.py`](./tools/android_apk_font_ttf_subset_glyph_size_auditor.py) — CLI #159!
   - [`tools/lucci_250_quarter_millennium_160_cli_v4_monument_certifier.py`](./tools/lucci_250_quarter_millennium_160_cli_v4_monument_certifier.py) — CLI #160!
 - 🌐 **Interactive Studio (lucci-250-quarter-millennium.html):** [lucci-250-quarter-millennium.html](https://youthmy11-ai.github.io/android-studio/lucci-250-quarter-millennium.html)
-- 📱 **Explore all 254 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_credential_manager_passkey_rp_validator.py`](./tools/android_16_credential_manager_passkey_rp_validator.py) — CLI #161!
+  - [`tools/android_apk_signature_scheme_v4_incremental_auditor.py`](./tools/android_apk_signature_scheme_v4_incremental_auditor.py) — CLI #162!
+  - [`tools/android_compose_graphicslayer_alpha_offscreen_linter.py`](./tools/android_compose_graphicslayer_alpha_offscreen_linter.py) — CLI #163!
+  - [`tools/android_workmanager_expedited_outofquota_fallback_linter.py`](./tools/android_workmanager_expedited_outofquota_fallback_linter.py) — CLI #164!
+  - [`tools/lucci_165_cli_passkey_app_links_unified_bundle_auditor.py`](./tools/lucci_165_cli_passkey_app_links_unified_bundle_auditor.py) — CLI #165!
+- 🌐 **Interactive Studio (android-passkey-credential-studio.html):** [android-passkey-credential-studio.html](https://youthmy11-ai.github.io/android-studio/android-passkey-credential-studio.html)
+- 📱 **Explore all 262 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
