@@ -327,4 +327,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/lucci_250_cli_sarif_junit_spdx_unified_ci_reporter.py`](./tools/lucci_250_cli_sarif_junit_spdx_unified_ci_reporter.py) — CLI #249!
   - [`tools/lucci_400_quad_century_250_cli_v6_monument_certifier.py`](./tools/lucci_400_quad_century_250_cli_v6_monument_certifier.py) — CLI #250!
 - 🌐 **Interactive Studio (lucci-400-quad-century-monument.html):** [lucci-400-quad-century-monument.html](https://youthmy11-ai.github.io/android-studio/lucci-400-quad-century-monument.html)
-- 📱 **Explore all 400 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_auto_carappservice_manifest_category_validator.py`](./tools/android_auto_carappservice_manifest_category_validator.py) — CLI #251!
+  - [`tools/android_cars_template_step_depth_distraction_linter.py`](./tools/android_cars_template_step_depth_distraction_linter.py) — CLI #252!
+  - [`tools/android_automotive_os_parked_only_video_manifest_auditor.py`](./tools/android_automotive_os_parked_only_video_manifest_auditor.py) — CLI #253!
+  - [`tools/android_mediabrowserservice_auto_voice_search_linter.py`](./tools/android_mediabrowserservice_auto_voice_search_linter.py) — CLI #254!
+  - [`tools/lucci_255_cli_automotive_car_play_review_certifier.py`](./tools/lucci_255_cli_automotive_car_play_review_certifier.py) — CLI #255!
+- 🌐 **Interactive Studio (android-auto-car-template-lab.html):** [android-auto-car-template-lab.html](https://youthmy11-ai.github.io/android-studio/android-auto-car-template-lab.html)
+- 📱 **Explore all 408 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
