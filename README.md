@@ -106,4 +106,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_room_database_migration_schema_diff_auditor.py`](./tools/android_room_database_migration_schema_diff_auditor.py) — Diff Room schema JSON upgrades!
   - [`tools/google_play_pre_launch_report_accessibility_touch_target_linter.py`](./tools/google_play_pre_launch_report_accessibility_touch_target_linter.py) — Lint `<48dp` Pre-Launch touch targets!
 - 🛡️ **Auto-Map Google Play Data Safety Answers in Browser:** [data-safety-wizard.html](https://youthmy11-ai.github.io/android-studio/data-safety-wizard.html)
-- 📱 **Explore all 144 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_jobscheduler_workmanager_quota_linter.py`](./tools/android_16_jobscheduler_workmanager_quota_linter.py) — Lint WorkManager expedited quota policy!
+  - [`tools/google_play_subscription_baseplan_offer_validator.py`](./tools/google_play_subscription_baseplan_offer_validator.py) — Validate Play Billing v7 `basePlanId` syntax!
+  - [`tools/android_webview_safe_settings_security_linter.py`](./tools/android_webview_safe_settings_security_linter.py) — Guard WebView against Play ASI rejections!
+  - [`tools/android_app_bundle_split_language_density_auditor.py`](./tools/android_app_bundle_split_language_density_auditor.py) — Prevent AAB split-APK missing locales!
+  - [`tools/lucci_70_cli_sarif_github_code_scanning_exporter.py`](./tools/lucci_70_cli_sarif_github_code_scanning_exporter.py) — 👑 **Milestone CLI #70**: OASIS SARIF 2.1.0 GitHub Code Scanning exporter!
+- 🎟️ **Generate 1-Tap Google Play Promo Pass Links Free:** [promo-pass-generator.html](https://youthmy11-ai.github.io/android-studio/promo-pass-generator.html)
+- 📱 **Explore all 150 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
