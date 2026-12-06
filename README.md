@@ -68,4 +68,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/gradle_dependency_verification_auditor.py`](./tools/gradle_dependency_verification_auditor.py) — Audit Gradle `verification-metadata.xml` supply-chain SHA-256 hashes!
   - [`tools/android_intent_deeplink_security_auditor.py`](./tools/android_intent_deeplink_security_auditor.py) — Guard Android `intent://` URIs & App Links `autoVerify` rules!
   - [`tools/google_play_prelaunch_16kb_full_suite.py`](./tools/google_play_prelaunch_16kb_full_suite.py) — 🏆 Milestone #30 One-Command AAB 16 KB + DEX 64K + Upload Signature runner!
-- 📱 **Explore all 78 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_network_security_config_auditor.py`](./tools/android_network_security_config_auditor.py) — Audit `network_security_config.xml` against cleartext HTTP & MITM CA leaks!
+  - [`tools/play_integrity_billing_manifest_checker.py`](./tools/play_integrity_billing_manifest_checker.py) — Verify Google Play Billing Library v7+ manifest compliance!
+  - [`tools/android_splash_window_insets_checker.py`](./tools/android_splash_window_insets_checker.py) — Audit `themes.xml` for mandatory Android 15/16 Edge-to-Edge!
+- 📱 **Explore all 84 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
