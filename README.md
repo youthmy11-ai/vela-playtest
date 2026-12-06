@@ -261,4 +261,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_fragment_seekable_transition_back_stack_auditor.py`](./tools/android_fragment_seekable_transition_back_stack_auditor.py) — CLI #194!
   - [`tools/lucci_195_cli_predictive_back_gesture_certification_suite.py`](./tools/lucci_195_cli_predictive_back_gesture_certification_suite.py) — CLI #195!
 - 🌐 **Interactive Studio (android-predictive-back-studio.html):** [android-predictive-back-studio.html](https://youthmy11-ai.github.io/android-studio/android-predictive-back-studio.html)
-- 📱 **Explore all 308 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/sarif_2_1_0_multi_tool_report_deduplicator_merger.py`](./tools/sarif_2_1_0_multi_tool_report_deduplicator_merger.py) — CLI #196!
+  - [`tools/junit_xml_ci_quality_gate_flaky_retry_auditor.py`](./tools/junit_xml_ci_quality_gate_flaky_retry_auditor.py) — CLI #197!
+  - [`tools/github_actions_gradle_cache_readonly_pr_poisoning_linter.py`](./tools/github_actions_gradle_cache_readonly_pr_poisoning_linter.py) — CLI #198!
+  - [`tools/gitlab_ci_android_16kb_aab_artifact_pipeline_linter.py`](./tools/gitlab_ci_android_16kb_aab_artifact_pipeline_linter.py) — CLI #199!
+  - [`tools/lucci_200_double_century_mit_cli_master_catalog_certifier.py`](./tools/lucci_200_double_century_mit_cli_master_catalog_certifier.py) — CLI #200!
+- 🌐 **Interactive Studio (cli-200-double-century-hub.html):** [cli-200-double-century-hub.html](https://youthmy11-ai.github.io/android-studio/cli-200-double-century-hub.html)
+- 📱 **Explore all 316 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
