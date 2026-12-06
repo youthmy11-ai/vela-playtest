@@ -381,4 +381,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_bidiformatter_mixed_ltr_rtl_phone_url_linter.py`](./tools/android_bidiformatter_mixed_ltr_rtl_phone_url_linter.py) — CLI #294!
   - [`tools/lucci_295_cli_global_localization_rtl_readiness_certifier.py`](./tools/lucci_295_cli_global_localization_rtl_readiness_certifier.py) — CLI #295!
 - 🌐 **Interactive Studio (android-i18n-grammatical-rtl-lab.html):** [android-i18n-grammatical-rtl-lab.html](https://youthmy11-ai.github.io/android-studio/android-i18n-grammatical-rtl-lab.html)
-- 📱 **Explore all 475 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_agp9_namespace_manifest_package_legacy_attr_linter.py`](./tools/android_agp9_namespace_manifest_package_legacy_attr_linter.py) — CLI #296!
+  - [`tools/android_buildconfig_feature_disabled_default_agp9_linter.py`](./tools/android_buildconfig_feature_disabled_default_agp9_linter.py) — CLI #297!
+  - [`tools/android_resvalues_non_final_r_class_switch_case_agp9_linter.py`](./tools/android_resvalues_non_final_r_class_switch_case_agp9_linter.py) — CLI #298!
+  - [`tools/gradle_9_configuration_cache_project_exec_violation_linter.py`](./tools/gradle_9_configuration_cache_project_exec_violation_linter.py) — CLI #299!
+  - [`tools/lucci_300_triple_century_mit_cli_master_encyclopedia.py`](./tools/lucci_300_triple_century_mit_cli_master_encyclopedia.py) — CLI #300!
+- 🌐 **Interactive Studio (cli-300-triple-century-catalog.html):** [cli-300-triple-century-catalog.html](https://youthmy11-ai.github.io/android-studio/cli-300-triple-century-catalog.html)
+- 📱 **Explore all 483 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
