@@ -183,4 +183,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_deeplink_intent_uri_scheme_hijack_linter.py`](./tools/android_deeplink_intent_uri_scheme_hijack_linter.py) — CLI #129!
   - [`tools/lucci_130_cli_circleci_android_16kb_config_generator.py`](./tools/lucci_130_cli_circleci_android_16kb_config_generator.py) — CLI #130!
 - 🌐 **Interactive Studio (play-closed-test-swap-hub.html):** [play-closed-test-swap-hub.html](https://youthmy11-ai.github.io/android-studio/play-closed-test-swap-hub.html)
-- 📱 **Explore all 218 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/owasp_masvs_storage_backup_encryption_android_auditor.py`](./tools/owasp_masvs_storage_backup_encryption_android_auditor.py) — CLI #131!
+  - [`tools/owasp_masvs_crypto_weak_ecb_md5_sha1_cipher_scanner.py`](./tools/owasp_masvs_crypto_weak_ecb_md5_sha1_cipher_scanner.py) — CLI #132!
+  - [`tools/owasp_masvs_platform_pending_intent_mutability_linter.py`](./tools/owasp_masvs_platform_pending_intent_mutability_linter.py) — CLI #133!
+  - [`tools/google_play_pre_registration_milestone_reward_validator.py`](./tools/google_play_pre_registration_milestone_reward_validator.py) — CLI #134!
+  - [`tools/lucci_135_cli_owasp_masvs_v2_compliance_matrix_exporter.py`](./tools/lucci_135_cli_owasp_masvs_v2_compliance_matrix_exporter.py) — CLI #135!
+- 🌐 **Interactive Studio (android-security-owasp-masvs.html):** [android-security-owasp-masvs.html](https://youthmy11-ai.github.io/android-studio/android-security-owasp-masvs.html)
+- 📱 **Explore all 224 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
