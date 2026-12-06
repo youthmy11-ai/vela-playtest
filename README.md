@@ -267,4 +267,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/gitlab_ci_android_16kb_aab_artifact_pipeline_linter.py`](./tools/gitlab_ci_android_16kb_aab_artifact_pipeline_linter.py) — CLI #199!
   - [`tools/lucci_200_double_century_mit_cli_master_catalog_certifier.py`](./tools/lucci_200_double_century_mit_cli_master_catalog_certifier.py) — CLI #200!
 - 🌐 **Interactive Studio (cli-200-double-century-hub.html):** [cli-200-double-century-hub.html](https://youthmy11-ai.github.io/android-studio/cli-200-double-century-hub.html)
-- 📱 **Explore all 316 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_sdk_index_deprecated_version_blocker_linter.py`](./tools/google_play_sdk_index_deprecated_version_blocker_linter.py) — CLI #201!
+  - [`tools/android_privacy_sandbox_uses_sdk_library_manifest_validator.py`](./tools/android_privacy_sandbox_uses_sdk_library_manifest_validator.py) — CLI #202!
+  - [`tools/android_adservices_attribution_config_xml_validator.py`](./tools/android_adservices_attribution_config_xml_validator.py) — CLI #203!
+  - [`tools/android_sdk_permission_bleed_merged_manifest_auditor.py`](./tools/android_sdk_permission_bleed_merged_manifest_auditor.py) — CLI #204!
+  - [`tools/lucci_205_cli_zero_tracker_airgapped_aab_certifier.py`](./tools/lucci_205_cli_zero_tracker_airgapped_aab_certifier.py) — CLI #205!
+- 🌐 **Interactive Studio (android-sdk-runtime-sandbox.html):** [android-sdk-runtime-sandbox.html](https://youthmy11-ai.github.io/android-studio/android-sdk-runtime-sandbox.html)
+- 📱 **Explore all 324 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
