@@ -273,4 +273,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_sdk_permission_bleed_merged_manifest_auditor.py`](./tools/android_sdk_permission_bleed_merged_manifest_auditor.py) — CLI #204!
   - [`tools/lucci_205_cli_zero_tracker_airgapped_aab_certifier.py`](./tools/lucci_205_cli_zero_tracker_airgapped_aab_certifier.py) — CLI #205!
 - 🌐 **Interactive Studio (android-sdk-runtime-sandbox.html):** [android-sdk-runtime-sandbox.html](https://youthmy11-ai.github.io/android-studio/android-sdk-runtime-sandbox.html)
-- 📱 **Explore all 324 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_vitals_unbounded_partial_wakelock_acquire_linter.py`](./tools/android_vitals_unbounded_partial_wakelock_acquire_linter.py) — CLI #206!
+  - [`tools/android_app_standby_bucket_job_deferral_calculator.py`](./tools/android_app_standby_bucket_job_deferral_calculator.py) — CLI #207!
+  - [`tools/android_16_powermanager_thermal_headroom_throttling_linter.py`](./tools/android_16_powermanager_thermal_headroom_throttling_linter.py) — CLI #208!
+  - [`tools/android_jobinfo_prefetch_unmetered_network_validator.py`](./tools/android_jobinfo_prefetch_unmetered_network_validator.py) — CLI #209!
+  - [`tools/lucci_210_cli_android_vitals_battery_thermal_certifier.py`](./tools/lucci_210_cli_android_vitals_battery_thermal_certifier.py) — CLI #210!
+- 🌐 **Interactive Studio (android-standby-bucket-profiler.html):** [android-standby-bucket-profiler.html](https://youthmy11-ai.github.io/android-studio/android-standby-bucket-profiler.html)
+- 📱 **Explore all 332 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
