@@ -483,4 +483,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/compose_paging_items_missing_stable_itemkey_scroll_jump_linter.py`](./tools/compose_paging_items_missing_stable_itemkey_scroll_jump_linter.py) — CLI #379!
   - [`tools/lucci_380_cli_paging3_offline_first_architecture_certifier.py`](./tools/lucci_380_cli_paging3_offline_first_architecture_certifier.py) — CLI #380!
 - 🌐 **Interactive Studio (jetpack-paging3-remotemediator-studio.html):** [jetpack-paging3-remotemediator-studio.html](https://youthmy11-ai.github.io/android-studio/jetpack-paging3-remotemediator-studio.html)
-- 📱 **Explore all 616 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_uwb_ranging_missing_runtime_permission_manifest_linter.py`](./tools/android_uwb_ranging_missing_runtime_permission_manifest_linter.py) — CLI #381!
+  - [`tools/androidx_uwb_controller_controlee_channel_preamble_mismatch_linter.py`](./tools/androidx_uwb_controller_controlee_channel_preamble_mismatch_linter.py) — CLI #382!
+  - [`tools/android_uwb_background_ranging_foreground_service_policy_auditor.py`](./tools/android_uwb_background_ranging_foreground_service_policy_auditor.py) — CLI #383!
+  - [`tools/uwb_ble_oob_session_key_ephemeral_rotation_security_linter.py`](./tools/uwb_ble_oob_session_key_ephemeral_rotation_security_linter.py) — CLI #384!
+  - [`tools/lucci_385_cli_android_uwb_spatial_ranging_certifier.py`](./tools/lucci_385_cli_android_uwb_spatial_ranging_certifier.py) — CLI #385!
+- 🌐 **Interactive Studio (android-uwb-ranging-spatial-radar-lab.html):** [android-uwb-ranging-spatial-radar-lab.html](https://youthmy11-ai.github.io/android-studio/android-uwb-ranging-spatial-radar-lab.html)
+- 📱 **Explore all 625 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
