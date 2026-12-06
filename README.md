@@ -88,4 +88,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_composable_state_remember_static_linter.py`](./tools/android_composable_state_remember_static_linter.py) — Lint Jetpack Compose `mutableStateOf` without `remember`!
   - [`tools/android_backup_extraction_rules_xml_auditor.py`](./tools/android_backup_extraction_rules_xml_auditor.py) — Audit `data_extraction_rules.xml` cloud-backup exclusions!
   - [`tools/lucci_50_cli_master_benchmark_and_markdown_catalog.py`](./tools/lucci_50_cli_master_benchmark_and_markdown_catalog.py) — 🏆 **Milestone CLI #50**: Parallel 50-tool benchmark & scorecard!
-- 📱 **Explore all 120 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_15_predictive_back_gesture_auditor.py`](./tools/android_15_predictive_back_gesture_auditor.py) — Audit Android 15+ Predictive Back readiness!
+  - [`tools/android_14_broadcast_receiver_flags_linter.py`](./tools/android_14_broadcast_receiver_flags_linter.py) — Catch Android 14+ missing `RECEIVER_NOT_EXPORTED` crashes!
+  - [`tools/google_play_closed_testing_14day_retention_calculator.py`](./tools/google_play_closed_testing_14day_retention_calculator.py) — Calculate 12-tester × 14-day closed testing streak & dropout buffer!
+  - [`tools/android_vector_drawable_path_complexity_budgeter.py`](./tools/android_vector_drawable_path_complexity_budgeter.py) — Audit `VectorDrawable` Bezier complexity!
+  - [`tools/android_gradle_agp9_namespace_migration_auditor.py`](./tools/android_gradle_agp9_namespace_migration_auditor.py) — Audit AGP 9 `namespace` migration!
+- 🔬 **Inspect `.aab` / `.apk` 16 KB ELF Alignment in Browser:** [aab-elf-surgeon.html](https://youthmy11-ai.github.io/android-studio/aab-elf-surgeon.html)
+- 📱 **Explore all 128 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
