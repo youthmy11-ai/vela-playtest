@@ -189,4 +189,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_pre_registration_milestone_reward_validator.py`](./tools/google_play_pre_registration_milestone_reward_validator.py) — CLI #134!
   - [`tools/lucci_135_cli_owasp_masvs_v2_compliance_matrix_exporter.py`](./tools/lucci_135_cli_owasp_masvs_v2_compliance_matrix_exporter.py) — CLI #135!
 - 🌐 **Interactive Studio (android-security-owasp-masvs.html):** [android-security-owasp-masvs.html](https://youthmy11-ai.github.io/android-studio/android-security-owasp-masvs.html)
-- 📱 **Explore all 224 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_camera2_ultra_hdr_gainmap_metadata_inspector.py`](./tools/android_16_camera2_ultra_hdr_gainmap_metadata_inspector.py) — CLI #136!
+  - [`tools/google_play_in_app_messaging_frequency_cap_policy_linter.py`](./tools/google_play_in_app_messaging_frequency_cap_policy_linter.py) — CLI #137!
+  - [`tools/android_gradle_configuration_cache_external_process_linter.py`](./tools/android_gradle_configuration_cache_external_process_linter.py) — CLI #138!
+  - [`tools/android_accessibility_talkback_content_description_linter.py`](./tools/android_accessibility_talkback_content_description_linter.py) — CLI #139!
+  - [`tools/lucci_230_app_140_cli_citadel_v3_5_release_manifest.py`](./tools/lucci_230_app_140_cli_citadel_v3_5_release_manifest.py) — CLI #140!
+- 🌐 **Interactive Studio (lucci-230-citadel-hub.html):** [lucci-230-citadel-hub.html](https://youthmy11-ai.github.io/android-studio/lucci-230-citadel-hub.html)
+- 📱 **Explore all 230 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
