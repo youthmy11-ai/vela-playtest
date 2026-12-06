@@ -423,4 +423,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/turbine_flow_test_unconsumed_events_cancel_ignore_linter.py`](./tools/turbine_flow_test_unconsumed_events_cancel_ignore_linter.py) — CLI #329!
   - [`tools/lucci_330_cli_hermetic_android_ci_test_pyramid_certifier.py`](./tools/lucci_330_cli_hermetic_android_ci_test_pyramid_certifier.py) — CLI #330!
 - 🌐 **Interactive Studio (android-screenshot-testing-roborazzi-lab.html):** [android-screenshot-testing-roborazzi-lab.html](https://youthmy11-ai.github.io/android-studio/android-screenshot-testing-roborazzi-lab.html)
-- 📱 **Explore all 533 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/dagger_hilt_kapt_to_ksp_build_speed_migration_auditor.py`](./tools/dagger_hilt_kapt_to_ksp_build_speed_migration_auditor.py) — CLI #331!
+  - [`tools/hilt_application_eager_singleton_injection_startup_linter.py`](./tools/hilt_application_eager_singleton_injection_startup_linter.py) — CLI #332!
+  - [`tools/hilt_singleton_holding_activity_context_memory_leak_linter.py`](./tools/hilt_singleton_holding_activity_context_memory_leak_linter.py) — CLI #333!
+  - [`tools/hilt_workmanager_hiltworker_assisted_factory_manifest_linter.py`](./tools/hilt_workmanager_hiltworker_assisted_factory_manifest_linter.py) — CLI #334!
+  - [`tools/lucci_335_cli_di_ksp2_zero_leak_graph_certifier.py`](./tools/lucci_335_cli_di_ksp2_zero_leak_graph_certifier.py) — CLI #335!
+- 🌐 **Interactive Studio (dagger-hilt-ksp2-lazy-graph-lab.html):** [dagger-hilt-ksp2-lazy-graph-lab.html](https://youthmy11-ai.github.io/android-studio/dagger-hilt-ksp2-lazy-graph-lab.html)
+- 📱 **Explore all 542 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
