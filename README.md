@@ -369,4 +369,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_room_fallbacktodestructivemigration_data_loss_linter.py`](./tools/android_room_fallbacktodestructivemigration_data_loss_linter.py) — CLI #284!
   - [`tools/lucci_285_cli_offline_first_sqlite_room_integrity_certifier.py`](./tools/lucci_285_cli_offline_first_sqlite_room_integrity_certifier.py) — CLI #285!
 - 🌐 **Interactive Studio (room-fts5-search-studio.html):** [room-fts5-search-studio.html](https://youthmy11-ai.github.io/android-studio/room-fts5-search-studio.html)
-- 📱 **Explore all 458 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_workmanager_inputdata_10kb_max_bytes_linter.py`](./tools/android_workmanager_inputdata_10kb_max_bytes_linter.py) — CLI #286!
+  - [`tools/android_workmanager_append_failed_chain_deadlock_linter.py`](./tools/android_workmanager_append_failed_chain_deadlock_linter.py) — CLI #287!
+  - [`tools/android_periodicwork_15min_minimum_interval_misuse_linter.py`](./tools/android_periodicwork_15min_minimum_interval_misuse_linter.py) — CLI #288!
+  - [`tools/android_coroutineworker_retry_infinite_loop_max_attempt_linter.py`](./tools/android_coroutineworker_retry_infinite_loop_max_attempt_linter.py) — CLI #289!
+  - [`tools/lucci_290_cli_background_work_reliability_certifier.py`](./tools/lucci_290_cli_background_work_reliability_certifier.py) — CLI #290!
+- 🌐 **Interactive Studio (workmanager-dag-planner.html):** [workmanager-dag-planner.html](https://youthmy11-ai.github.io/android-studio/workmanager-dag-planner.html)
+- 📱 **Explore all 466 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
