@@ -417,4 +417,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/compose_basictextfield2_textFieldState_cursor_sync_auditor.py`](./tools/compose_basictextfield2_textFieldState_cursor_sync_auditor.py) — CLI #324!
   - [`tools/lucci_325_cli_input_ime_autofill_excellence_certifier.py`](./tools/lucci_325_cli_input_ime_autofill_excellence_certifier.py) — CLI #325!
 - 🌐 **Interactive Studio (android-ime-receivecontent-studio.html):** [android-ime-receivecontent-studio.html](https://youthmy11-ai.github.io/android-studio/android-ime-receivecontent-studio.html)
-- 📱 **Explore all 525 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/compose_preview_screenshot_test_multipreview_matrix_auditor.py`](./tools/compose_preview_screenshot_test_multipreview_matrix_auditor.py) — CLI #326!
+  - [`tools/robolectric_looper_paused_main_idle_flaky_test_linter.py`](./tools/robolectric_looper_paused_main_idle_flaky_test_linter.py) — CLI #327!
+  - [`tools/kotlinx_coroutines_test_unconfined_vs_standard_dispatcher_linter.py`](./tools/kotlinx_coroutines_test_unconfined_vs_standard_dispatcher_linter.py) — CLI #328!
+  - [`tools/turbine_flow_test_unconsumed_events_cancel_ignore_linter.py`](./tools/turbine_flow_test_unconsumed_events_cancel_ignore_linter.py) — CLI #329!
+  - [`tools/lucci_330_cli_hermetic_android_ci_test_pyramid_certifier.py`](./tools/lucci_330_cli_hermetic_android_ci_test_pyramid_certifier.py) — CLI #330!
+- 🌐 **Interactive Studio (android-screenshot-testing-roborazzi-lab.html):** [android-screenshot-testing-roborazzi-lab.html](https://youthmy11-ai.github.io/android-studio/android-screenshot-testing-roborazzi-lab.html)
+- 📱 **Explore all 533 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
