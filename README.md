@@ -213,4 +213,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_room_suspend_dao_main_thread_query_blocker.py`](./tools/android_room_suspend_dao_main_thread_query_blocker.py) — CLI #154!
   - [`tools/lucci_155_cli_jenkinsfile_declarative_android_16kb_generator.py`](./tools/lucci_155_cli_jenkinsfile_declarative_android_16kb_generator.py) — CLI #155!
 - 🌐 **Interactive Studio (android-ndk-cmake-16kb-migrator.html):** [android-ndk-cmake-16kb-migrator.html](https://youthmy11-ai.github.io/android-studio/android-ndk-cmake-16kb-migrator.html)
-- 📱 **Explore all 248 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_autofill_credential_hint_ime_privacy_linter.py`](./tools/android_16_autofill_credential_hint_ime_privacy_linter.py) — CLI #156!
+  - [`tools/google_play_custom_store_listing_country_targeting_validator.py`](./tools/google_play_custom_store_listing_country_targeting_validator.py) — CLI #157!
+  - [`tools/android_biometric_prompt_cryptoobject_strong_class3_linter.py`](./tools/android_biometric_prompt_cryptoobject_strong_class3_linter.py) — CLI #158!
+  - [`tools/android_apk_font_ttf_subset_glyph_size_auditor.py`](./tools/android_apk_font_ttf_subset_glyph_size_auditor.py) — CLI #159!
+  - [`tools/lucci_250_quarter_millennium_160_cli_v4_monument_certifier.py`](./tools/lucci_250_quarter_millennium_160_cli_v4_monument_certifier.py) — CLI #160!
+- 🌐 **Interactive Studio (lucci-250-quarter-millennium.html):** [lucci-250-quarter-millennium.html](https://youthmy11-ai.github.io/android-studio/lucci-250-quarter-millennium.html)
+- 📱 **Explore all 254 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
