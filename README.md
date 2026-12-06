@@ -387,4 +387,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/gradle_9_configuration_cache_project_exec_violation_linter.py`](./tools/gradle_9_configuration_cache_project_exec_violation_linter.py) — CLI #299!
   - [`tools/lucci_300_triple_century_mit_cli_master_encyclopedia.py`](./tools/lucci_300_triple_century_mit_cli_master_encyclopedia.py) — CLI #300!
 - 🌐 **Interactive Studio (cli-300-triple-century-catalog.html):** [cli-300-triple-century-catalog.html](https://youthmy11-ai.github.io/android-studio/cli-300-triple-century-catalog.html)
-- 📱 **Explore all 483 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_integrity_missing_requesthash_replay_linter.py`](./tools/google_play_integrity_missing_requesthash_replay_linter.py) — CLI #301!
+  - [`tools/google_play_safetynet_attestation_sunset_migration_auditor.py`](./tools/google_play_safetynet_attestation_sunset_migration_auditor.py) — CLI #302!
+  - [`tools/google_play_integrity_client_side_jws_decrypt_secret_leak_linter.py`](./tools/google_play_integrity_client_side_jws_decrypt_secret_leak_linter.py) — CLI #303!
+  - [`tools/google_play_app_access_risk_screen_capture_verdict_auditor.py`](./tools/google_play_app_access_risk_screen_capture_verdict_auditor.py) — CLI #304!
+  - [`tools/lucci_305_cli_play_integrity_anti_abuse_certifier.py`](./tools/lucci_305_cli_play_integrity_anti_abuse_certifier.py) — CLI #305!
+- 🌐 **Interactive Studio (play-strong-integrity-verdict-lab.html):** [play-strong-integrity-verdict-lab.html](https://youthmy11-ai.github.io/android-studio/play-strong-integrity-verdict-lab.html)
+- 📱 **Explore all 491 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
