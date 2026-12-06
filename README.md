@@ -357,4 +357,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_4kb_legacy_pdfview_jcenter_dependency_auditor.py`](./tools/android_4kb_legacy_pdfview_jcenter_dependency_auditor.py) — CLI #274!
   - [`tools/lucci_275_cli_document_pdf_print_16kb_certifier.py`](./tools/lucci_275_cli_document_pdf_print_16kb_certifier.py) — CLI #275!
 - 🌐 **Interactive Studio (android-pdfrenderer-16-lab.html):** [android-pdfrenderer-16-lab.html](https://youthmy11-ai.github.io/android-studio/android-pdfrenderer-16-lab.html)
-- 📱 **Explore all 441 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/compose_navigation_string_route_interpolation_crash_linter.py`](./tools/compose_navigation_string_route_interpolation_crash_linter.py) — CLI #276!
+  - [`tools/compose_navigation_double_tap_backstack_pop_blank_screen_linter.py`](./tools/compose_navigation_double_tap_backstack_pop_blank_screen_linter.py) — CLI #277!
+  - [`tools/compose_bottom_bar_missing_restorstate_launchsingletop_linter.py`](./tools/compose_bottom_bar_missing_restorstate_launchsingletop_linter.py) — CLI #278!
+  - [`tools/android_deeplink_uri_wildcard_open_redirect_navgraph_auditor.py`](./tools/android_deeplink_uri_wildcard_open_redirect_navgraph_auditor.py) — CLI #279!
+  - [`tools/lucci_450_app_280_cli_navigation_architecture_certifier.py`](./tools/lucci_450_app_280_cli_navigation_architecture_certifier.py) — CLI #280!
+- 🌐 **Interactive Studio (compose-typesafe-nav-studio.html):** [compose-typesafe-nav-studio.html](https://youthmy11-ai.github.io/android-studio/compose-typesafe-nav-studio.html)
+- 📱 **Explore all 450 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
