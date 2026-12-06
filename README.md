@@ -405,4 +405,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/gltf_glb_draco_mesh_size_android_xr_bundle_auditor.py`](./tools/gltf_glb_draco_mesh_size_android_xr_bundle_auditor.py) — CLI #314!
   - [`tools/lucci_315_cli_android_xr_spatial_readiness_certifier.py`](./tools/lucci_315_cli_android_xr_spatial_readiness_certifier.py) — CLI #315!
 - 🌐 **Interactive Studio (android-xr-spatial-panels-studio.html):** [android-xr-spatial-panels-studio.html](https://youthmy11-ai.github.io/android-studio/android-xr-spatial-panels-studio.html)
-- 📱 **Explore all 508 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/androidx_core_telecom_callsmanager_voip_routing_auditor.py`](./tools/androidx_core_telecom_callsmanager_voip_routing_auditor.py) — CLI #316!
+  - [`tools/android_14_16_notification_callstyle_fullscreenintent_linter.py`](./tools/android_14_16_notification_callstyle_fullscreenintent_linter.py) — CLI #317!
+  - [`tools/android_voip_fgs_phonecall_microphone_while_in_use_linter.py`](./tools/android_voip_fgs_phonecall_microphone_while_in_use_linter.py) — CLI #318!
+  - [`tools/webrtc_opus_fec_dtx_packet_loss_jitter_buffer_auditor.py`](./tools/webrtc_opus_fec_dtx_packet_loss_jitter_buffer_auditor.py) — CLI #319!
+  - [`tools/lucci_320_cli_telecom_voip_play_policy_certifier.py`](./tools/lucci_320_cli_telecom_voip_play_policy_certifier.py) — CLI #320!
+- 🌐 **Interactive Studio (android-core-telecom-callstyle-lab.html):** [android-core-telecom-callstyle-lab.html](https://youthmy11-ai.github.io/android-studio/android-core-telecom-callstyle-lab.html)
+- 📱 **Explore all 516 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
