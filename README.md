@@ -171,4 +171,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_sqlite_wal_autocheckpoint_pragma_linter.py`](./tools/android_sqlite_wal_autocheckpoint_pragma_linter.py) — CLI #119!
   - [`tools/lucci_120_cli_bitbucket_pipelines_android_yaml_generator.py`](./tools/lucci_120_cli_bitbucket_pipelines_android_yaml_generator.py) — CLI #120!
 - 🌐 **Interactive Studio (play-appeals-evidence-builder.html):** [play-appeals-evidence-builder.html](https://youthmy11-ai.github.io/android-studio/play-appeals-evidence-builder.html)
-- 📱 **Explore all 206 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_asset_delivery_install_time_pack_size_linter.py`](./tools/google_play_asset_delivery_install_time_pack_size_linter.py) — CLI #121!
+  - [`tools/android_16_health_fitness_granularity_permission_auditor.py`](./tools/android_16_health_fitness_granularity_permission_auditor.py) — CLI #122!
+  - [`tools/android_compose_slottable_remembersaveable_parcelable_linter.py`](./tools/android_compose_slottable_remembersaveable_parcelable_linter.py) — CLI #123!
+  - [`tools/android_network_cleartext_localhost_dev_leak_linter.py`](./tools/android_network_cleartext_localhost_dev_leak_linter.py) — CLI #124!
+  - [`tools/lucci_125_cli_azure_devops_android_pipeline_generator.py`](./tools/lucci_125_cli_azure_devops_android_pipeline_generator.py) — CLI #125!
+- 🌐 **Interactive Studio (aab-size-treemap-visualizer.html):** [aab-size-treemap-visualizer.html](https://youthmy11-ai.github.io/android-studio/aab-size-treemap-visualizer.html)
+- 📱 **Explore all 212 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
