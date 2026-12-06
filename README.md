@@ -303,4 +303,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_clipboardmanager_sensitive_extra_is_sensitive_linter.py`](./tools/android_clipboardmanager_sensitive_extra_is_sensitive_linter.py) — CLI #229!
   - [`tools/lucci_365_app_almanac_230_cli_security_certifier.py`](./tools/lucci_365_app_almanac_230_cli_security_certifier.py) — CLI #230!
 - 🌐 **Interactive Studio (lucci-365-daily-app-almanac.html):** [lucci-365-daily-app-almanac.html](https://youthmy11-ai.github.io/android-studio/lucci-365-daily-app-almanac.html)
-- 📱 **Explore all 365 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_camerax_imageproxy_missing_close_freeze_linter.py`](./tools/android_camerax_imageproxy_missing_close_freeze_linter.py) — CLI #231!
+  - [`tools/android_exifinterface_gps_location_privacy_stripper_auditor.py`](./tools/android_exifinterface_gps_location_privacy_stripper_auditor.py) — CLI #232!
+  - [`tools/android_bitmapfactory_insamplesize_oom_bounds_linter.py`](./tools/android_bitmapfactory_insamplesize_oom_bounds_linter.py) — CLI #233!
+  - [`tools/android_onnx_tflite_jni_so_16kb_upgrade_version_auditor.py`](./tools/android_onnx_tflite_jni_so_16kb_upgrade_version_auditor.py) — CLI #234!
+  - [`tools/lucci_235_cli_camerax_vision_16kb_privacy_certifier.py`](./tools/lucci_235_cli_camerax_vision_16kb_privacy_certifier.py) — CLI #235!
+- 🌐 **Interactive Studio (android-camerax-imageproxy-16kb-lab.html):** [android-camerax-imageproxy-16kb-lab.html](https://youthmy11-ai.github.io/android-studio/android-camerax-imageproxy-16kb-lab.html)
+- 📱 **Explore all 374 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
