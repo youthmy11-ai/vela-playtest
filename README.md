@@ -345,4 +345,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_16_le_audio_auracast_broadcast_assistant_auditor.py`](./tools/android_16_le_audio_auracast_broadcast_assistant_auditor.py) — CLI #264!
   - [`tools/lucci_265_cli_ble_iot_connectivity_stability_certifier.py`](./tools/lucci_265_cli_ble_iot_connectivity_stability_certifier.py) — CLI #265!
 - 🌐 **Interactive Studio (android-ble-companion-studio.html):** [android-ble-companion-studio.html](https://youthmy11-ai.github.io/android-studio/android-ble-companion-studio.html)
-- 📱 **Explore all 425 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_hce_apduservice_aid_routing_table_size_auditor.py`](./tools/android_hce_apduservice_aid_routing_table_size_auditor.py) — CLI #266!
+  - [`tools/android_nfc_tech_discovered_broad_intent_spam_linter.py`](./tools/android_nfc_tech_discovered_broad_intent_spam_linter.py) — CLI #267!
+  - [`tools/android_ndef_uri_record_prefix_byte_bounds_validator.py`](./tools/android_ndef_uri_record_prefix_byte_bounds_validator.py) — CLI #268!
+  - [`tools/android_15_16_nfc_observe_mode_polling_loop_auditor.py`](./tools/android_15_16_nfc_observe_mode_polling_loop_auditor.py) — CLI #269!
+  - [`tools/lucci_270_cli_nfc_contactless_apdu_compliance_certifier.py`](./tools/lucci_270_cli_nfc_contactless_apdu_compliance_certifier.py) — CLI #270!
+- 🌐 **Interactive Studio (android-nfc-ndef-hce-lab.html):** [android-nfc-ndef-hce-lab.html](https://youthmy11-ai.github.io/android-studio/android-nfc-ndef-hce-lab.html)
+- 📱 **Explore all 433 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
