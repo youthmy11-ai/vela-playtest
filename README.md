@@ -159,4 +159,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_apk_res_raw_uncompressed_media_offset_auditor.py`](./tools/android_apk_res_raw_uncompressed_media_offset_auditor.py) — CLI #109!
   - [`tools/lucci_110_cli_gitlab_ci_codequality_json_exporter.py`](./tools/lucci_110_cli_gitlab_ci_codequality_json_exporter.py) — CLI #110!
 - 🌐 **Interactive Studio (android-16-migration-cockpit.html):** [android-16-migration-cockpit.html](https://youthmy11-ai.github.io/android-studio/android-16-migration-cockpit.html)
-- 📱 **Explore all 194 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_manifest_screen_orientation_resizability_android16_linter.py`](./tools/android_manifest_screen_orientation_resizability_android16_linter.py) — CLI #111!
+  - [`tools/google_play_console_release_notes_500char_multilocale_packer.py`](./tools/google_play_console_release_notes_500char_multilocale_packer.py) — CLI #112!
+  - [`tools/android_workmanager_foreground_info_type_android14_linter.py`](./tools/android_workmanager_foreground_info_type_android14_linter.py) — CLI #113!
+  - [`tools/android_webview_safe_browsing_and_mixed_content_linter.py`](./tools/android_webview_safe_browsing_and_mixed_content_linter.py) — CLI #114!
+  - [`tools/lucci_200_app_115_cli_double_century_monument_verifier.py`](./tools/lucci_200_app_115_cli_double_century_monument_verifier.py) — CLI #115!
+- 🌐 **Interactive Studio (lucci-200-empire-showcase.html):** [lucci-200-empire-showcase.html](https://youthmy11-ai.github.io/android-studio/lucci-200-empire-showcase.html)
+- 📱 **Explore all 200 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
