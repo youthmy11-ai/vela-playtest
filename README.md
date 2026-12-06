@@ -255,4 +255,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_console_300_portfolio_i18n_privacy_auditor.py`](./tools/google_play_console_300_portfolio_i18n_privacy_auditor.py) — CLI #189!
   - [`tools/lucci_300_triple_century_190_cli_v5_monument_certifier.py`](./tools/lucci_300_triple_century_190_cli_v5_monument_certifier.py) — CLI #190!
 - 🌐 **Interactive Studio (lucci-300-triple-century-monument.html):** [lucci-300-triple-century-monument.html](https://youthmy11-ai.github.io/android-studio/lucci-300-triple-century-monument.html)
-- 📱 **Explore all 300 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_onbackpressed_deprecated_override_linter.py`](./tools/android_16_onbackpressed_deprecated_override_linter.py) — CLI #191!
+  - [`tools/android_manifest_enable_onbackinvokedcallback_auditor.py`](./tools/android_manifest_enable_onbackinvokedcallback_auditor.py) — CLI #192!
+  - [`tools/android_compose_predictivebackhandler_progress_cancel_linter.py`](./tools/android_compose_predictivebackhandler_progress_cancel_linter.py) — CLI #193!
+  - [`tools/android_fragment_seekable_transition_back_stack_auditor.py`](./tools/android_fragment_seekable_transition_back_stack_auditor.py) — CLI #194!
+  - [`tools/lucci_195_cli_predictive_back_gesture_certification_suite.py`](./tools/lucci_195_cli_predictive_back_gesture_certification_suite.py) — CLI #195!
+- 🌐 **Interactive Studio (android-predictive-back-studio.html):** [android-predictive-back-studio.html](https://youthmy11-ai.github.io/android-studio/android-predictive-back-studio.html)
+- 📱 **Explore all 308 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
