@@ -399,4 +399,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/lucci_310_cli_open_source_ecosystem_benchmark_runner.py`](./tools/lucci_310_cli_open_source_ecosystem_benchmark_runner.py) — CLI #309!
   - [`tools/lucci_500_half_millennium_310_cli_v7_empire_certifier.py`](./tools/lucci_500_half_millennium_310_cli_v7_empire_certifier.py) — CLI #310!
 - 🌐 **Interactive Studio (lucci-500-half-millennium-empire.html):** [lucci-500-half-millennium-empire.html](https://youthmy11-ai.github.io/android-studio/lucci-500-half-millennium-empire.html)
-- 📱 **Explore all 500 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/androidx_xr_scenecore_homespace_2d_fallback_auditor.py`](./tools/androidx_xr_scenecore_homespace_2d_fallback_auditor.py) — CLI #311!
+  - [`tools/android_xr_headlocked_ui_motion_sickness_comfort_linter.py`](./tools/android_xr_headlocked_ui_motion_sickness_comfort_linter.py) — CLI #312!
+  - [`tools/android_xr_hand_tracking_pinch_target_60dp_angular_linter.py`](./tools/android_xr_hand_tracking_pinch_target_60dp_angular_linter.py) — CLI #313!
+  - [`tools/gltf_glb_draco_mesh_size_android_xr_bundle_auditor.py`](./tools/gltf_glb_draco_mesh_size_android_xr_bundle_auditor.py) — CLI #314!
+  - [`tools/lucci_315_cli_android_xr_spatial_readiness_certifier.py`](./tools/lucci_315_cli_android_xr_spatial_readiness_certifier.py) — CLI #315!
+- 🌐 **Interactive Studio (android-xr-spatial-panels-studio.html):** [android-xr-spatial-panels-studio.html](https://youthmy11-ai.github.io/android-studio/android-xr-spatial-panels-studio.html)
+- 📱 **Explore all 508 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
