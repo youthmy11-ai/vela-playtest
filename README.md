@@ -130,4 +130,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_compose_lazycolumn_missing_key_linter.py`](./tools/android_compose_lazycolumn_missing_key_linter.py) — Lint Compose `LazyColumn` stable keys!
   - [`tools/lucci_168_golden_jubilee_12x14_portfolio_verifier.py`](./tools/lucci_168_golden_jubilee_12x14_portfolio_verifier.py) — 🏆 **Wave #50 CLI #85**: `12×14 = 168` Golden Jubilee verifier!
 - 🎨 **Preview 108dp Adaptive Icons & OEM Masks Live:** [adaptive-icon-studio.html](https://youthmy11-ai.github.io/android-studio/adaptive-icon-studio.html)
-- 📱 **Explore all 168 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_exact_alarm_schedule_permission_auditor.py`](./tools/android_16_exact_alarm_schedule_permission_auditor.py) — Audit Play Exact Alarm policy!
+  - [`tools/google_play_ugc_moderation_block_report_auditor.py`](./tools/google_play_ugc_moderation_block_report_auditor.py) — Verify UGC moderation safeguards!
+  - [`tools/android_ndk_symbol_debug_strip_aab_inspector.py`](./tools/android_ndk_symbol_debug_strip_aab_inspector.py) — Check `.aab` native debug symbols!
+  - [`tools/android_kotlin_coroutines_globalscope_leak_linter.py`](./tools/android_kotlin_coroutines_globalscope_leak_linter.py) — Lint `GlobalScope` leaks!
+  - [`tools/lucci_90_cli_markdown_pr_comment_bot_formatter.py`](./tools/lucci_90_cli_markdown_pr_comment_bot_formatter.py) — 🚦 **Milestone CLI #90**: GitHub PR preflight Markdown formatter!
+- 🚦 **Test Your First-Try Google Play Approval Score:** [play-policy-quiz-simulator.html](https://youthmy11-ai.github.io/android-studio/play-policy-quiz-simulator.html)
+- 📱 **Explore all 174 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
