@@ -207,4 +207,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_content_provider_sql_injection_projection_linter.py`](./tools/android_content_provider_sql_injection_projection_linter.py) — CLI #149!
   - [`tools/lucci_150_cli_sesquicentennial_open_source_index_generator.py`](./tools/lucci_150_cli_sesquicentennial_open_source_index_generator.py) — CLI #150!
 - 🌐 **Interactive Studio (play-store-experiment-ab-calc.html):** [play-store-experiment-ab-calc.html](https://youthmy11-ai.github.io/android-studio/play-store-experiment-ab-calc.html)
-- 📱 **Explore all 242 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_ndk_application_mk_16kb_ldflags_migrator.py`](./tools/android_ndk_application_mk_16kb_ldflags_migrator.py) — CLI #151!
+  - [`tools/google_play_games_services_v2_sign_in_migration_linter.py`](./tools/google_play_games_services_v2_sign_in_migration_linter.py) — CLI #152!
+  - [`tools/android_16_picture_in_picture_seamless_resize_aspect_linter.py`](./tools/android_16_picture_in_picture_seamless_resize_aspect_linter.py) — CLI #153!
+  - [`tools/android_room_suspend_dao_main_thread_query_blocker.py`](./tools/android_room_suspend_dao_main_thread_query_blocker.py) — CLI #154!
+  - [`tools/lucci_155_cli_jenkinsfile_declarative_android_16kb_generator.py`](./tools/lucci_155_cli_jenkinsfile_declarative_android_16kb_generator.py) — CLI #155!
+- 🌐 **Interactive Studio (android-ndk-cmake-16kb-migrator.html):** [android-ndk-cmake-16kb-migrator.html](https://youthmy11-ai.github.io/android-studio/android-ndk-cmake-16kb-migrator.html)
+- 📱 **Explore all 248 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
