@@ -61,4 +61,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/protobuf_raw_wire_decoder.py`](./tools/protobuf_raw_wire_decoder.py) — Decode binary Protobuf & Android AAB `BundleConfig.pb` wire payloads without schema!
   - [`tools/android_vector_drawable_path_optimizer.py`](./tools/android_vector_drawable_path_optimizer.py) — Optimize Android `<vector>` `pathData` floats & guard 200dp GPU limits!
 - ⚡ **Try in Browser (Zero Install):** [Air-Gapped Android CLI Playground](https://youthmy11-ai.github.io/android-studio/cli-playground.html)
-- 📱 **Explore all 66 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_proguard_keep_rule_auditor.py`](./tools/android_proguard_keep_rule_auditor.py) — Audit `proguard-rules.pro` for overbroad `-keep class **` bloat & stacktrace attributes!
+  - [`tools/apk_aab_signing_block_v2_v3_inspector.py`](./tools/apk_aab_signing_block_v2_v3_inspector.py) — Inspect binary `APK Sig Block 42` v2/v3 & AAB upload signatures without `apksigner`!
+  - [`tools/fastlane_metadata_changelogs_validator.py`](./tools/fastlane_metadata_changelogs_validator.py) — Validate Fastlane Google Play metadata & 500-char release notes!
+- 📱 **Explore all 72 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
