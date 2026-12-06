@@ -309,4 +309,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_onnx_tflite_jni_so_16kb_upgrade_version_auditor.py`](./tools/android_onnx_tflite_jni_so_16kb_upgrade_version_auditor.py) — CLI #234!
   - [`tools/lucci_235_cli_camerax_vision_16kb_privacy_certifier.py`](./tools/lucci_235_cli_camerax_vision_16kb_privacy_certifier.py) — CLI #235!
 - 🌐 **Interactive Studio (android-camerax-imageproxy-16kb-lab.html):** [android-camerax-imageproxy-16kb-lab.html](https://youthmy11-ai.github.io/android-studio/android-camerax-imageproxy-16kb-lab.html)
-- 📱 **Explore all 374 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_chromebook_touchscreen_required_manifest_auditor.py`](./tools/android_chromebook_touchscreen_required_manifest_auditor.py) — CLI #236!
+  - [`tools/android_tv_leanback_banner_320x180_dpad_manifest_validator.py`](./tools/android_tv_leanback_banner_320x180_dpad_manifest_validator.py) — CLI #237!
+  - [`tools/android_hardware_keyboard_tab_focus_navigation_linter.py`](./tools/android_hardware_keyboard_tab_focus_navigation_linter.py) — CLI #238!
+  - [`tools/android_camera_feature_required_false_tablet_filter_linter.py`](./tools/android_camera_feature_required_false_tablet_filter_linter.py) — CLI #239!
+  - [`tools/lucci_240_cli_multi_device_reach_eligibility_certifier.py`](./tools/lucci_240_cli_multi_device_reach_eligibility_certifier.py) — CLI #240!
+- 🌐 **Interactive Studio (android-form-factors-tv-chromebook-lab.html):** [android-form-factors-tv-chromebook-lab.html](https://youthmy11-ai.github.io/android-studio/android-form-factors-tv-chromebook-lab.html)
+- 📱 **Explore all 383 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
