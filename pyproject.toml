@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lucci-play-preflight"
+version = "1.0.0"
+description = "40 Zero-Dependency Google Play Console & Android 16 KB ELF Preflight Engineering CLIs by Lucci Digital Studio"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Lucci Digital Studio", email = "tnnhana1.2020c3locthanh@gmail.com" }
+]
+keywords = ["android", "google-play", "aab", "16kb-page-size", "linter", "sbom", "closed-testing"]
+
+[project.urls]
+Homepage = "https://youthmy11-ai.github.io/android-studio/"
+"1-Tap Vela Closed Test" = "https://youthmy11-ai.github.io/vela-playtest/"
+"Repository" = "https://github.com/youthmy11-ai/vela-playtest"
+
+[project.scripts]
+lucci-play-cli = "tools.lucci_play_cli:main"
+
+[tool.setuptools]
+packages = ["tools"]

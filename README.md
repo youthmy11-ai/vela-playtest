@@ -76,4 +76,6 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_exported_component_security_linter.py`](./tools/android_exported_component_security_linter.py) — Audit `AndroidManifest.xml` for Android 12+ `exported` & ContentProvider security!
   - [`tools/android_foreground_service_type_auditor.py`](./tools/android_foreground_service_type_auditor.py) — Audit Android 14–16 `foregroundServiceType` & subtype permissions!
   - [`tools/google_play_data_safety_csv_validator.py`](./tools/google_play_data_safety_csv_validator.py) — Validate Play Console Data Safety CSV consistency!
-- 📱 **Explore all 96 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_photo_picker_permission_auditor.py`](./tools/android_photo_picker_permission_auditor.py) — Audit `AndroidManifest.xml` against Google Play Photo/Video permissions policy!
+  - [`tools/lucci_century_portfolio_sbom_generator.py`](./tools/lucci_century_portfolio_sbom_generator.py) — 🏆 **Century CLI #40**: Generate CycloneDX 1.5 Mobile Release SBOMs!
+- 📱 **Explore all 100 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
