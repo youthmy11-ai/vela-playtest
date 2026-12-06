@@ -435,4 +435,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_console_pre_registration_reward_milestone_validator.py`](./tools/google_play_console_pre_registration_reward_milestone_validator.py) — CLI #339!
   - [`tools/lucci_wave100_550_apps_340_cli_centennial_certifier.py`](./tools/lucci_wave100_550_apps_340_cli_centennial_certifier.py) — CLI #340!
 - 🌐 **Interactive Studio (lucci-wave-100-centennial-550-hub.html):** [lucci-wave-100-centennial-550-hub.html](https://youthmy11-ai.github.io/android-studio/lucci-wave-100-centennial-550-hub.html)
-- 📱 **Explore all 550 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_oauth_embedded_webview_disallowed_useragent_linter.py`](./tools/google_oauth_embedded_webview_disallowed_useragent_linter.py) — CLI #341!
+  - [`tools/customtabs_serviceconnection_unbind_activity_leak_linter.py`](./tools/customtabs_serviceconnection_unbind_activity_leak_linter.py) — CLI #342!
+  - [`tools/android_intent_browser_selector_intent_hijack_security_linter.py`](./tools/android_intent_browser_selector_intent_hijack_security_linter.py) — CLI #343!
+  - [`tools/webview_assetloader_https_appassets_vs_file_url_linter.py`](./tools/webview_assetloader_https_appassets_vs_file_url_linter.py) — CLI #344!
+  - [`tools/lucci_345_cli_authtab_customtabs_webview_security_certifier.py`](./tools/lucci_345_cli_authtab_customtabs_webview_security_certifier.py) — CLI #345!
+- 🌐 **Interactive Studio (androidx-browser-customtabs-warmup-lab.html):** [androidx-browser-customtabs-warmup-lab.html](https://youthmy11-ai.github.io/android-studio/androidx-browser-customtabs-warmup-lab.html)
+- 📱 **Explore all 558 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
