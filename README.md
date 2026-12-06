@@ -363,4 +363,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_deeplink_uri_wildcard_open_redirect_navgraph_auditor.py`](./tools/android_deeplink_uri_wildcard_open_redirect_navgraph_auditor.py) — CLI #279!
   - [`tools/lucci_450_app_280_cli_navigation_architecture_certifier.py`](./tools/lucci_450_app_280_cli_navigation_architecture_certifier.py) — CLI #280!
 - 🌐 **Interactive Studio (compose-typesafe-nav-studio.html):** [compose-typesafe-nav-studio.html](https://youthmy11-ai.github.io/android-studio/compose-typesafe-nav-studio.html)
-- 📱 **Explore all 450 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_room_leading_wildcard_like_full_scan_linter.py`](./tools/android_room_leading_wildcard_like_full_scan_linter.py) — CLI #281!
+  - [`tools/android_room_relation_n_plus_1_missing_transaction_linter.py`](./tools/android_room_relation_n_plus_1_missing_transaction_linter.py) — CLI #282!
+  - [`tools/android_sqlite_foreign_key_cascade_missing_index_linter.py`](./tools/android_sqlite_foreign_key_cascade_missing_index_linter.py) — CLI #283!
+  - [`tools/android_room_fallbacktodestructivemigration_data_loss_linter.py`](./tools/android_room_fallbacktodestructivemigration_data_loss_linter.py) — CLI #284!
+  - [`tools/lucci_285_cli_offline_first_sqlite_room_integrity_certifier.py`](./tools/lucci_285_cli_offline_first_sqlite_room_integrity_certifier.py) — CLI #285!
+- 🌐 **Interactive Studio (room-fts5-search-studio.html):** [room-fts5-search-studio.html](https://youthmy11-ai.github.io/android-studio/room-fts5-search-studio.html)
+- 📱 **Explore all 458 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
