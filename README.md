@@ -519,4 +519,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/compose_list_detail_predictive_back_navigator_missing_linter.py`](./tools/compose_list_detail_predictive_back_navigator_missing_linter.py) — CLI #409!
   - [`tools/lucci_410_cli_material3_adaptive_foldable_certifier.py`](./tools/lucci_410_cli_material3_adaptive_foldable_certifier.py) — CLI #410!
 - 🌐 **Interactive Studio (compose-material3-adaptive-panes-studio.html):** [compose-material3-adaptive-panes-studio.html](https://youthmy11-ai.github.io/android-studio/compose-material3-adaptive-panes-studio.html)
-- 📱 **Explore all 667 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/androidx_appsearch_schema_version_incompatible_migration_linter.py`](./tools/androidx_appsearch_schema_version_incompatible_migration_linter.py) — CLI #411!
+  - [`tools/appsearch_searchresults_missing_close_native_icing_leak_linter.py`](./tools/appsearch_searchresults_missing_close_native_icing_leak_linter.py) — CLI #412!
+  - [`tools/appsearch_platform_storage_unintended_system_surface_share_auditor.py`](./tools/appsearch_platform_storage_unintended_system_surface_share_auditor.py) — CLI #413!
+  - [`tools/appsearch_put_documents_single_item_loop_batching_linter.py`](./tools/appsearch_put_documents_single_item_loop_batching_linter.py) — CLI #414!
+  - [`tools/lucci_415_cli_ondevice_appsearch_privacy_speed_certifier.py`](./tools/lucci_415_cli_ondevice_appsearch_privacy_speed_certifier.py) — CLI #415!
+- 🌐 **Interactive Studio (jetpack-appsearch-bm25-vector-studio.html):** [jetpack-appsearch-bm25-vector-studio.html](https://youthmy11-ai.github.io/android-studio/jetpack-appsearch-bm25-vector-studio.html)
+- 📱 **Explore all 675 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
