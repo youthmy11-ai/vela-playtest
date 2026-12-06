@@ -489,4 +489,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/uwb_ble_oob_session_key_ephemeral_rotation_security_linter.py`](./tools/uwb_ble_oob_session_key_ephemeral_rotation_security_linter.py) — CLI #384!
   - [`tools/lucci_385_cli_android_uwb_spatial_ranging_certifier.py`](./tools/lucci_385_cli_android_uwb_spatial_ranging_certifier.py) — CLI #385!
 - 🌐 **Interactive Studio (android-uwb-ranging-spatial-radar-lab.html):** [android-uwb-ranging-spatial-radar-lab.html](https://youthmy11-ai.github.io/android-studio/android-uwb-ranging-spatial-radar-lab.html)
-- 📱 **Explore all 625 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/wearos_health_services_raw_sensor_wakelock_battery_drain_linter.py`](./tools/wearos_health_services_raw_sensor_wakelock_battery_drain_linter.py) — CLI #386!
+  - [`tools/google_play_health_apps_declaration_medical_disclaimer_auditor.py`](./tools/google_play_health_apps_declaration_medical_disclaimer_auditor.py) — CLI #387!
+  - [`tools/android_14_16_health_connect_granular_read_write_scope_linter.py`](./tools/android_14_16_health_connect_granular_read_write_scope_linter.py) — CLI #388!
+  - [`tools/exercise_client_auto_pause_warm_up_gps_acquire_linter.py`](./tools/exercise_client_auto_pause_warm_up_gps_acquire_linter.py) — CLI #389!
+  - [`tools/lucci_390_cli_health_services_low_power_policy_certifier.py`](./tools/lucci_390_cli_health_services_low_power_policy_certifier.py) — CLI #390!
+- 🌐 **Interactive Studio (android-health-services-passive-sensors-lab.html):** [android-health-services-passive-sensors-lab.html](https://youthmy11-ai.github.io/android-studio/android-health-services-passive-sensors-lab.html)
+- 📱 **Explore all 633 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
