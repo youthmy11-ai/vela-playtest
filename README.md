@@ -118,4 +118,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_splash_screen_icon_anim_duration_auditor.py`](./tools/android_splash_screen_icon_anim_duration_auditor.py) — Audit Android 12+ SplashScreen duration!
   - [`tools/lucci_75_cli_junit_xml_ci_report_generator.py`](./tools/lucci_75_cli_junit_xml_ci_report_generator.py) — 💎 **Milestone CLI #75**: JUnit XML CI test reporter!
 - 🔍 **Deobfuscate R8/ProGuard Crash Logs 100% in Browser RAM:** [aab-proguard-retrace.html](https://youthmy11-ai.github.io/android-studio/aab-proguard-retrace.html)
-- 📱 **Explore all 156 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_notification_trampoline_restriction_linter.py`](./tools/android_16_notification_trampoline_restriction_linter.py) — Lint Android 12+ Notification Trampolines!
+  - [`tools/google_play_in_app_updates_staleness_priority_simulator.py`](./tools/google_play_in_app_updates_staleness_priority_simulator.py) — Simulate Play In-App Updates!
+  - [`tools/android_keystore_jks_pkcs12_migration_header_checker.py`](./tools/android_keystore_jks_pkcs12_migration_header_checker.py) — Check JKS vs PKCS#12 keystore headers without password!
+  - [`tools/android_manifest_queries_package_visibility_linter.py`](./tools/android_manifest_queries_package_visibility_linter.py) — Lint `<queries>` vs `QUERY_ALL_PACKAGES`!
+  - [`tools/lucci_80_cli_github_actions_workflow_generator.py`](./tools/lucci_80_cli_github_actions_workflow_generator.py) — ⚙️ **Milestone CLI #80**: GitHub Actions Android 16 KB YAML generator!
+- ⚙️ **Generate Android 16 KB GitHub Actions YAML in Browser:** [github-actions-android-ci.html](https://youthmy11-ai.github.io/android-studio/github-actions-android-ci.html)
+- 📱 **Explore all 162 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
