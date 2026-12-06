@@ -507,4 +507,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/lucci_400_cli_parallel_stat_cache_ci_matrix_runner.py`](./tools/lucci_400_cli_parallel_stat_cache_ci_matrix_runner.py) — CLI #399!
   - [`tools/lucci_400_quad_century_cli_650_apps_v8_5_monument.py`](./tools/lucci_400_quad_century_cli_650_apps_v8_5_monument.py) — CLI #400!
 - 🌐 **Interactive Studio (cli-400-quad-century-megapack.html):** [cli-400-quad-century-megapack.html](https://youthmy11-ai.github.io/android-studio/cli-400-quad-century-megapack.html)
-- 📱 **Explore all 650 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_13_16_nearby_wifi_devices_neverforlocation_missing_linter.py`](./tools/android_13_16_nearby_wifi_devices_neverforlocation_missing_linter.py) — CLI #401!
+  - [`tools/wifi_aware_attach_session_publish_discovery_leak_linter.py`](./tools/wifi_aware_attach_session_publish_discovery_leak_linter.py) — CLI #402!
+  - [`tools/wifi_aware_network_specifier_passphrase_open_link_security_linter.py`](./tools/wifi_aware_network_specifier_passphrase_open_link_security_linter.py) — CLI #403!
+  - [`tools/wifi_rtt_80211mc_burst_size_rate_limit_throttle_linter.py`](./tools/wifi_rtt_80211mc_burst_size_rate_limit_throttle_linter.py) — CLI #404!
+  - [`tools/lucci_405_cli_serverless_p2p_wifi_aware_certifier.py`](./tools/lucci_405_cli_serverless_p2p_wifi_aware_certifier.py) — CLI #405!
+- 🌐 **Interactive Studio (android-wifi-aware-nan-rtt-studio.html):** [android-wifi-aware-nan-rtt-studio.html](https://youthmy11-ai.github.io/android-studio/android-wifi-aware-nan-rtt-studio.html)
+- 📱 **Explore all 658 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
