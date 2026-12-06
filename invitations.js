@@ -31,8 +31,16 @@
 
   function syncLinks(code) {
     if (!code) return;
+    const redeemUrl = 'https://play.google.com/redeem?code=' + encodeURIComponent(code);
     if (oneTap) {
-      oneTap.href = 'https://play.google.com/redeem?code=' + encodeURIComponent(code);
+      oneTap.href = redeemUrl;
+    }
+    const intentBtn = document.getElementById('vela-android-intent');
+    if (intentBtn) {
+      const isAndroid = /android/i.test(navigator.userAgent || '');
+      intentBtn.href = isAndroid
+        ? 'intent://play.google.com/redeem?code=' + encodeURIComponent(code) + '#Intent;scheme=https;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(redeemUrl) + ';end'
+        : redeemUrl;
     }
     renderQrSvg(code);
   }

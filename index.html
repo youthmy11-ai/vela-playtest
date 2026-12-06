@@ -120,6 +120,7 @@ main{overflow-x:clip}
       <span id="vela-lang-bar" style="display:inline-flex;gap:4px;background:#f2ecff;padding:3px;border-radius:8px;border:1px solid #d7c8fb">
         <button type="button" data-vlang="en" style="border:0;background:#7050db;color:#fff;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">EN</button>
         <button type="button" data-vlang="vi" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">VI</button>
+        <button type="button" data-vlang="ru" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">RU</button>
         <button type="button" data-vlang="pt" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">PT</button>
         <button type="button" data-vlang="es" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">ES</button>
       </span>
@@ -202,6 +203,7 @@ main{overflow-x:clip}
           <input id="vela-invitation" type="text" readonly autocomplete="off" spellcheck="false" aria-describedby="vela-code-note">
           <div class="action-stack">
             <a id="vela-one-tap-redeem" class="btn-one-tap" href="https://play.google.com/redeem" target="_blank" rel="noopener noreferrer">🚀 Step 1: 1-Tap Redeem in Google Play ↗</a>
+            <a id="vela-android-intent" class="btn-step2" style="background:#f0ecff;border-color:#c6b2fb;color:#4f2fc2" href="https://play.google.com/redeem">📱 Opened in Telegram/FB? Force-Open Play Store App ↗</a>
             <a class="btn-step2" href="https://play.google.com/apps/testing/com.vela.arcade" target="_blank" rel="noopener noreferrer">📲 Step 2: Confirm Vela Opt-In &amp; Install ↗</a>
           </div>
           <div class="code-tools">
@@ -282,6 +284,12 @@ document.addEventListener("DOMContentLoaded", () => {
       step1: "🚀 Bước 1: 1-Chạm Nhập Mã Trên Google Play ↗",
       step2: "📲 Bước 2: Xác Nhận Tham Gia & Cài Đặt Vela ↗",
       bkp: "⚡ Mã đã có người dùng? 1-Chạm Đổi Mã Dự Phòng Mới Ngay ↗"
+    },
+    ru: {
+      h2: "Вход за 10 секунд.<br/>Держите игру 14 дней.",
+      step1: "🚀 Шаг 1: Активировать код в Google Play в 1 клик ↗",
+      step2: "📲 Шаг 2: Подтвердить тест и установить Vela ↗",
+      bkp: "⚡ Код уже использован? Взять свежий запасной код в 1 клик ↗"
     },
     pt: {
       h2: "Entre em 10 segundos.<br/>Mantenha por 14 dias.",
