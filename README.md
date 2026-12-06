@@ -429,4 +429,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/hilt_workmanager_hiltworker_assisted_factory_manifest_linter.py`](./tools/hilt_workmanager_hiltworker_assisted_factory_manifest_linter.py) — CLI #334!
   - [`tools/lucci_335_cli_di_ksp2_zero_leak_graph_certifier.py`](./tools/lucci_335_cli_di_ksp2_zero_leak_graph_certifier.py) — CLI #335!
 - 🌐 **Interactive Studio (dagger-hilt-ksp2-lazy-graph-lab.html):** [dagger-hilt-ksp2-lazy-graph-lab.html](https://youthmy11-ai.github.io/android-studio/dagger-hilt-ksp2-lazy-graph-lab.html)
-- 📱 **Explore all 542 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_play_feature_delivery_ondemand_splitcompat_auditor.py`](./tools/android_play_feature_delivery_ondemand_splitcompat_auditor.py) — CLI #336!
+  - [`tools/android_dex_startup_layout_profile_classes_dex_order_auditor.py`](./tools/android_dex_startup_layout_profile_classes_dex_order_auditor.py) — CLI #337!
+  - [`tools/android_resources_unused_keep_xml_shrinking_strict_auditor.py`](./tools/android_resources_unused_keep_xml_shrinking_strict_auditor.py) — CLI #338!
+  - [`tools/google_play_console_pre_registration_reward_milestone_validator.py`](./tools/google_play_console_pre_registration_reward_milestone_validator.py) — CLI #339!
+  - [`tools/lucci_wave100_550_apps_340_cli_centennial_certifier.py`](./tools/lucci_wave100_550_apps_340_cli_centennial_certifier.py) — CLI #340!
+- 🌐 **Interactive Studio (lucci-wave-100-centennial-550-hub.html):** [lucci-wave-100-centennial-550-hub.html](https://youthmy11-ai.github.io/android-studio/lucci-wave-100-centennial-550-hub.html)
+- 📱 **Explore all 550 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
