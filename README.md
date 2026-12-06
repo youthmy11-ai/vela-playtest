@@ -249,4 +249,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_pip_remoteaction_media_controls_validator.py`](./tools/android_pip_remoteaction_media_controls_validator.py) — CLI #184!
   - [`tools/lucci_185_cli_media_photopicker_play_policy_certifier.py`](./tools/lucci_185_cli_media_photopicker_play_policy_certifier.py) — CLI #185!
 - 🌐 **Interactive Studio (android-media3-picker-studio.html):** [android-media3-picker-studio.html](https://youthmy11-ai.github.io/android-studio/android-media3-picker-studio.html)
-- 📱 **Explore all 293 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_production_access_14day_questionnaire_validator.py`](./tools/google_play_production_access_14day_questionnaire_validator.py) — CLI #186!
+  - [`tools/spdx_3_0_software_profile_android_aab_sbom_validator.py`](./tools/spdx_3_0_software_profile_android_aab_sbom_validator.py) — CLI #187!
+  - [`tools/android_16_16kb_elf_relro_tls_alignment_deep_certifier.py`](./tools/android_16_16kb_elf_relro_tls_alignment_deep_certifier.py) — CLI #188!
+  - [`tools/google_play_console_300_portfolio_i18n_privacy_auditor.py`](./tools/google_play_console_300_portfolio_i18n_privacy_auditor.py) — CLI #189!
+  - [`tools/lucci_300_triple_century_190_cli_v5_monument_certifier.py`](./tools/lucci_300_triple_century_190_cli_v5_monument_certifier.py) — CLI #190!
+- 🌐 **Interactive Studio (lucci-300-triple-century-monument.html):** [lucci-300-triple-century-monument.html](https://youthmy11-ai.github.io/android-studio/lucci-300-triple-century-monument.html)
+- 📱 **Explore all 300 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
