@@ -333,4 +333,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_mediabrowserservice_auto_voice_search_linter.py`](./tools/android_mediabrowserservice_auto_voice_search_linter.py) — CLI #254!
   - [`tools/lucci_255_cli_automotive_car_play_review_certifier.py`](./tools/lucci_255_cli_automotive_car_play_review_certifier.py) — CLI #255!
 - 🌐 **Interactive Studio (android-auto-car-template-lab.html):** [android-auto-car-template-lab.html](https://youthmy11-ai.github.io/android-studio/android-auto-car-template-lab.html)
-- 📱 **Explore all 408 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/wearos5_watch_face_format_executable_dex_prohibition_auditor.py`](./tools/wearos5_watch_face_format_executable_dex_prohibition_auditor.py) — CLI #256!
+  - [`tools/wearos_ambient_mode_on_pixel_ratio_15pct_burnin_auditor.py`](./tools/wearos_ambient_mode_on_pixel_ratio_15pct_burnin_auditor.py) — CLI #257!
+  - [`tools/wearos_standalone_meta_data_manifest_declaration_linter.py`](./tools/wearos_standalone_meta_data_manifest_declaration_linter.py) — CLI #258!
+  - [`tools/wearos_rotary_crown_bezel_scroll_input_focus_linter.py`](./tools/wearos_rotary_crown_bezel_scroll_input_focus_linter.py) — CLI #259!
+  - [`tools/lucci_260_cli_wearos5_play_quality_gate_certifier.py`](./tools/lucci_260_cli_wearos5_play_quality_gate_certifier.py) — CLI #260!
+- 🌐 **Interactive Studio (wearos-watchface-format-studio.html):** [wearos-watchface-format-studio.html](https://youthmy11-ai.github.io/android-studio/wearos-watchface-format-studio.html)
+- 📱 **Explore all 416 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
