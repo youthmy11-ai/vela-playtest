@@ -195,4 +195,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_accessibility_talkback_content_description_linter.py`](./tools/android_accessibility_talkback_content_description_linter.py) — CLI #139!
   - [`tools/lucci_230_app_140_cli_citadel_v3_5_release_manifest.py`](./tools/lucci_230_app_140_cli_citadel_v3_5_release_manifest.py) — CLI #140!
 - 🌐 **Interactive Studio (lucci-230-citadel-hub.html):** [lucci-230-citadel-hub.html](https://youthmy11-ai.github.io/android-studio/lucci-230-citadel-hub.html)
-- 📱 **Explore all 230 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_android_vitals_anr_crash_threshold_calculator.py`](./tools/google_play_android_vitals_anr_crash_threshold_calculator.py) — CLI #141!
+  - [`tools/android_main_thread_disk_sharedprefs_commit_anr_linter.py`](./tools/android_main_thread_disk_sharedprefs_commit_anr_linter.py) — CLI #142!
+  - [`tools/android_16_mediaprojection_single_app_consent_reprompt_linter.py`](./tools/android_16_mediaprojection_single_app_consent_reprompt_linter.py) — CLI #143!
+  - [`tools/android_compose_derivedstateof_scroll_thrash_linter.py`](./tools/android_compose_derivedstateof_scroll_thrash_linter.py) — CLI #144!
+  - [`tools/lucci_145_cli_android_vitals_health_scorecard_exporter.py`](./tools/lucci_145_cli_android_vitals_health_scorecard_exporter.py) — CLI #145!
+- 🌐 **Interactive Studio (android-vitals-anr-crash-surgeon.html):** [android-vitals-anr-crash-surgeon.html](https://youthmy11-ai.github.io/android-studio/android-vitals-anr-crash-surgeon.html)
+- 📱 **Explore all 236 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
