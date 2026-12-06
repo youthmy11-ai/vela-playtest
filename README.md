@@ -231,4 +231,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_res_webp_lossless_png_conversion_savings_auditor.py`](./tools/android_res_webp_lossless_png_conversion_savings_auditor.py) — CLI #169!
   - [`tools/lucci_170_cli_ndk_clang18_lld_16kb_flags_auditor.py`](./tools/lucci_170_cli_ndk_clang18_lld_16kb_flags_auditor.py) — CLI #170!
 - 🌐 **Interactive Studio (play-billing-v8-entitlement-lab.html):** [play-billing-v8-entitlement-lab.html](https://youthmy11-ai.github.io/android-studio/play-billing-v8-entitlement-lab.html)
-- 📱 **Explore all 270 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_manifest_contentprovider_startup_bloat_auditor.py`](./tools/android_manifest_contentprovider_startup_bloat_auditor.py) — CLI #171!
+  - [`tools/android_splashscreen_icon_inset_clipping_288dp_validator.py`](./tools/android_splashscreen_icon_inset_clipping_288dp_validator.py) — CLI #172!
+  - [`tools/android_macrobenchmark_startup_ttid_ttfd_report_linter.py`](./tools/android_macrobenchmark_startup_ttid_ttfd_report_linter.py) — CLI #173!
+  - [`tools/gradle_kts_buildsrc_recompilation_version_catalog_auditor.py`](./tools/gradle_kts_buildsrc_recompilation_version_catalog_auditor.py) — CLI #174!
+  - [`tools/lucci_175_cli_startup_vitals_frame_pacing_certifier.py`](./tools/lucci_175_cli_startup_vitals_frame_pacing_certifier.py) — CLI #175!
+- 🌐 **Interactive Studio (android-cold-start-benchmark-lab.html):** [android-cold-start-benchmark-lab.html](https://youthmy11-ai.github.io/android-studio/android-cold-start-benchmark-lab.html)
+- 📱 **Explore all 278 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
