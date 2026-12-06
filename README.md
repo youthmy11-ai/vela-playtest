@@ -315,4 +315,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_camera_feature_required_false_tablet_filter_linter.py`](./tools/android_camera_feature_required_false_tablet_filter_linter.py) — CLI #239!
   - [`tools/lucci_240_cli_multi_device_reach_eligibility_certifier.py`](./tools/lucci_240_cli_multi_device_reach_eligibility_certifier.py) — CLI #240!
 - 🌐 **Interactive Studio (android-form-factors-tv-chromebook-lab.html):** [android-form-factors-tv-chromebook-lab.html](https://youthmy11-ai.github.io/android-studio/android-form-factors-tv-chromebook-lab.html)
-- 📱 **Explore all 383 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_publisher_v3_edits_commit_orphan_linter.py`](./tools/google_play_publisher_v3_edits_commit_orphan_linter.py) — CLI #241!
+  - [`tools/google_play_versioncode_monotonic_multi_abi_auditor.py`](./tools/google_play_versioncode_monotonic_multi_abi_auditor.py) — CLI #242!
+  - [`tools/google_play_inappproducts_price_micros_currency_validator.py`](./tools/google_play_inappproducts_price_micros_currency_validator.py) — CLI #243!
+  - [`tools/fastlane_supply_metadata_changelogs_500_utf8_auditor.py`](./tools/fastlane_supply_metadata_changelogs_500_utf8_auditor.py) — CLI #244!
+  - [`tools/lucci_245_cli_zero_touch_play_deployment_certifier.py`](./tools/lucci_245_cli_zero_touch_play_deployment_certifier.py) — CLI #245!
+- 🌐 **Interactive Studio (google-play-publishing-api-edits-lab.html):** [google-play-publishing-api-edits-lab.html](https://youthmy11-ai.github.io/android-studio/google-play-publishing-api-edits-lab.html)
+- 📱 **Explore all 392 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
