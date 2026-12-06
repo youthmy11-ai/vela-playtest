@@ -339,4 +339,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/wearos_rotary_crown_bezel_scroll_input_focus_linter.py`](./tools/wearos_rotary_crown_bezel_scroll_input_focus_linter.py) — CLI #259!
   - [`tools/lucci_260_cli_wearos5_play_quality_gate_certifier.py`](./tools/lucci_260_cli_wearos5_play_quality_gate_certifier.py) — CLI #260!
 - 🌐 **Interactive Studio (wearos-watchface-format-studio.html):** [wearos-watchface-format-studio.html](https://youthmy11-ai.github.io/android-studio/wearos-watchface-format-studio.html)
-- 📱 **Explore all 416 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_companiondevicemanager_zero_permission_ble_auditor.py`](./tools/android_companiondevicemanager_zero_permission_ble_auditor.py) — CLI #261!
+  - [`tools/android_ble_gatt_close_disconnect_133_leak_linter.py`](./tools/android_ble_gatt_close_disconnect_133_leak_linter.py) — CLI #262!
+  - [`tools/android_ble_mtu_23_byte_truncation_payload_linter.py`](./tools/android_ble_mtu_23_byte_truncation_payload_linter.py) — CLI #263!
+  - [`tools/android_16_le_audio_auracast_broadcast_assistant_auditor.py`](./tools/android_16_le_audio_auracast_broadcast_assistant_auditor.py) — CLI #264!
+  - [`tools/lucci_265_cli_ble_iot_connectivity_stability_certifier.py`](./tools/lucci_265_cli_ble_iot_connectivity_stability_certifier.py) — CLI #265!
+- 🌐 **Interactive Studio (android-ble-companion-studio.html):** [android-ble-companion-studio.html](https://youthmy11-ai.github.io/android-studio/android-ble-companion-studio.html)
+- 📱 **Explore all 425 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
