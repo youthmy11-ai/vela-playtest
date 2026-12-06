@@ -495,4 +495,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/exercise_client_auto_pause_warm_up_gps_acquire_linter.py`](./tools/exercise_client_auto_pause_warm_up_gps_acquire_linter.py) — CLI #389!
   - [`tools/lucci_390_cli_health_services_low_power_policy_certifier.py`](./tools/lucci_390_cli_health_services_low_power_policy_certifier.py) — CLI #390!
 - 🌐 **Interactive Studio (android-health-services-passive-sensors-lab.html):** [android-health-services-passive-sensors-lab.html](https://youthmy11-ai.github.io/android-studio/android-health-services-passive-sensors-lab.html)
-- 📱 **Explore all 633 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/datastore_multiple_instances_same_file_crash_auditor.py`](./tools/datastore_multiple_instances_same_file_crash_auditor.py) — CLI #391!
+  - [`tools/datastore_missing_replace_file_corruption_handler_linter.py`](./tools/datastore_missing_replace_file_corruption_handler_linter.py) — CLI #392!
+  - [`tools/protobuf_full_vs_javalite_android_method_bloat_auditor.py`](./tools/protobuf_full_vs_javalite_android_method_bloat_auditor.py) — CLI #393!
+  - [`tools/multiprocess_datastore_service_process_contention_linter.py`](./tools/multiprocess_datastore_service_process_contention_linter.py) — CLI #394!
+  - [`tools/lucci_395_cli_datastore_proto_resilience_certifier.py`](./tools/lucci_395_cli_datastore_proto_resilience_certifier.py) — CLI #395!
+- 🌐 **Interactive Studio (jetpack-proto-datastore-corruption-lab.html):** [jetpack-proto-datastore-corruption-lab.html](https://youthmy11-ai.github.io/android-studio/jetpack-proto-datastore-corruption-lab.html)
+- 📱 **Explore all 642 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
