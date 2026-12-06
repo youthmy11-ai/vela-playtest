@@ -375,4 +375,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_coroutineworker_retry_infinite_loop_max_attempt_linter.py`](./tools/android_coroutineworker_retry_infinite_loop_max_attempt_linter.py) — CLI #289!
   - [`tools/lucci_290_cli_background_work_reliability_certifier.py`](./tools/lucci_290_cli_background_work_reliability_certifier.py) — CLI #290!
 - 🌐 **Interactive Studio (workmanager-dag-planner.html):** [workmanager-dag-planner.html](https://youthmy11-ai.github.io/android-studio/workmanager-dag-planner.html)
-- 📱 **Explore all 466 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_layout_hardcoded_left_right_rtl_mirror_linter.py`](./tools/android_layout_hardcoded_left_right_rtl_mirror_linter.py) — CLI #291!
+  - [`tools/android_strings_xml_positional_format_specifier_linter.py`](./tools/android_strings_xml_positional_format_specifier_linter.py) — CLI #292!
+  - [`tools/android_numberformat_locale_root_sql_json_comma_bug_linter.py`](./tools/android_numberformat_locale_root_sql_json_comma_bug_linter.py) — CLI #293!
+  - [`tools/android_bidiformatter_mixed_ltr_rtl_phone_url_linter.py`](./tools/android_bidiformatter_mixed_ltr_rtl_phone_url_linter.py) — CLI #294!
+  - [`tools/lucci_295_cli_global_localization_rtl_readiness_certifier.py`](./tools/lucci_295_cli_global_localization_rtl_readiness_certifier.py) — CLI #295!
+- 🌐 **Interactive Studio (android-i18n-grammatical-rtl-lab.html):** [android-i18n-grammatical-rtl-lab.html](https://youthmy11-ai.github.io/android-studio/android-i18n-grammatical-rtl-lab.html)
+- 📱 **Explore all 475 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
