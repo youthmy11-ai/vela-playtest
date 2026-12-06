@@ -351,4 +351,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_15_16_nfc_observe_mode_polling_loop_auditor.py`](./tools/android_15_16_nfc_observe_mode_polling_loop_auditor.py) — CLI #269!
   - [`tools/lucci_270_cli_nfc_contactless_apdu_compliance_certifier.py`](./tools/lucci_270_cli_nfc_contactless_apdu_compliance_certifier.py) — CLI #270!
 - 🌐 **Interactive Studio (android-nfc-ndef-hce-lab.html):** [android-nfc-ndef-hce-lab.html](https://youthmy11-ai.github.io/android-studio/android-nfc-ndef-hce-lab.html)
-- 📱 **Explore all 433 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_pdfrenderer_concurrent_openpage_illegalstate_linter.py`](./tools/android_pdfrenderer_concurrent_openpage_illegalstate_linter.py) — CLI #271!
+  - [`tools/android_printdocumentadapter_parcel_fd_leak_linter.py`](./tools/android_printdocumentadapter_parcel_fd_leak_linter.py) — CLI #272!
+  - [`tools/android_pdf_white_background_alpha_channel_black_page_linter.py`](./tools/android_pdf_white_background_alpha_channel_black_page_linter.py) — CLI #273!
+  - [`tools/android_4kb_legacy_pdfview_jcenter_dependency_auditor.py`](./tools/android_4kb_legacy_pdfview_jcenter_dependency_auditor.py) — CLI #274!
+  - [`tools/lucci_275_cli_document_pdf_print_16kb_certifier.py`](./tools/lucci_275_cli_document_pdf_print_16kb_certifier.py) — CLI #275!
+- 🌐 **Interactive Studio (android-pdfrenderer-16-lab.html):** [android-pdfrenderer-16-lab.html](https://youthmy11-ai.github.io/android-studio/android-pdfrenderer-16-lab.html)
+- 📱 **Explore all 441 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
