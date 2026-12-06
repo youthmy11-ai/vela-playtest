@@ -513,4 +513,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/wifi_rtt_80211mc_burst_size_rate_limit_throttle_linter.py`](./tools/wifi_rtt_80211mc_burst_size_rate_limit_throttle_linter.py) — CLI #404!
   - [`tools/lucci_405_cli_serverless_p2p_wifi_aware_certifier.py`](./tools/lucci_405_cli_serverless_p2p_wifi_aware_certifier.py) — CLI #405!
 - 🌐 **Interactive Studio (android-wifi-aware-nan-rtt-studio.html):** [android-wifi-aware-nan-rtt-studio.html](https://youthmy11-ai.github.io/android-studio/android-wifi-aware-nan-rtt-studio.html)
-- 📱 **Explore all 658 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/compose_adaptive_single_column_stretched_600dp_tablet_linter.py`](./tools/compose_adaptive_single_column_stretched_600dp_tablet_linter.py) — CLI #406!
+  - [`tools/window_layout_foldingfeature_separating_hinge_occlusion_linter.py`](./tools/window_layout_foldingfeature_separating_hinge_occlusion_linter.py) — CLI #407!
+  - [`tools/navigation_suite_scaffold_rail_vs_bottombar_600dp_linter.py`](./tools/navigation_suite_scaffold_rail_vs_bottombar_600dp_linter.py) — CLI #408!
+  - [`tools/compose_list_detail_predictive_back_navigator_missing_linter.py`](./tools/compose_list_detail_predictive_back_navigator_missing_linter.py) — CLI #409!
+  - [`tools/lucci_410_cli_material3_adaptive_foldable_certifier.py`](./tools/lucci_410_cli_material3_adaptive_foldable_certifier.py) — CLI #410!
+- 🌐 **Interactive Studio (compose-material3-adaptive-panes-studio.html):** [compose-material3-adaptive-panes-studio.html](https://youthmy11-ai.github.io/android-studio/compose-material3-adaptive-panes-studio.html)
+- 📱 **Explore all 667 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
