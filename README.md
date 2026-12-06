@@ -81,4 +81,6 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_agp_jdk_compatibility_matrix_checker.py`](./tools/android_agp_jdk_compatibility_matrix_checker.py) — Validate AGP / Gradle / JDK / targetSdk matrix!
   - [`tools/google_play_app_ads_txt_iab_validator.py`](./tools/google_play_app_ads_txt_iab_validator.py) — Validate IAB `app-ads.txt` seller records!
   - [`tools/android_locale_config_bcp47_auditor.py`](./tools/android_locale_config_bcp47_auditor.py) — Audit Android 13+ BCP-47 `locales_config.xml`!
-- 📱 **Explore all 106 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_workmanager_boot_receiver_linter.py`](./tools/android_workmanager_boot_receiver_linter.py) — Audit `BOOT_COMPLETED` & `directBootAware` receivers!
+  - [`tools/google_play_in_app_review_quota_simulator.py`](./tools/google_play_in_app_review_quota_simulator.py) — Validate Play Core `ReviewManager` trigger pacing!
+- 📱 **Explore all 112 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
