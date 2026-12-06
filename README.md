@@ -165,4 +165,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_webview_safe_browsing_and_mixed_content_linter.py`](./tools/android_webview_safe_browsing_and_mixed_content_linter.py) — CLI #114!
   - [`tools/lucci_200_app_115_cli_double_century_monument_verifier.py`](./tools/lucci_200_app_115_cli_double_century_monument_verifier.py) — CLI #115!
 - 🌐 **Interactive Studio (lucci-200-empire-showcase.html):** [lucci-200-empire-showcase.html](https://youthmy11-ai.github.io/android-studio/lucci-200-empire-showcase.html)
-- 📱 **Explore all 200 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_policy_appeal_1000char_evidence_linter.py`](./tools/google_play_policy_appeal_1000char_evidence_linter.py) — CLI #116!
+  - [`tools/android_16_notification_cooldown_rate_limit_auditor.py`](./tools/android_16_notification_cooldown_rate_limit_auditor.py) — CLI #117!
+  - [`tools/android_apk_kotlin_metadata_version_skew_inspector.py`](./tools/android_apk_kotlin_metadata_version_skew_inspector.py) — CLI #118!
+  - [`tools/android_sqlite_wal_autocheckpoint_pragma_linter.py`](./tools/android_sqlite_wal_autocheckpoint_pragma_linter.py) — CLI #119!
+  - [`tools/lucci_120_cli_bitbucket_pipelines_android_yaml_generator.py`](./tools/lucci_120_cli_bitbucket_pipelines_android_yaml_generator.py) — CLI #120!
+- 🌐 **Interactive Studio (play-appeals-evidence-builder.html):** [play-appeals-evidence-builder.html](https://youthmy11-ai.github.io/android-studio/play-appeals-evidence-builder.html)
+- 📱 **Explore all 206 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
