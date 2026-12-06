@@ -78,4 +78,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_data_safety_csv_validator.py`](./tools/google_play_data_safety_csv_validator.py) — Validate Play Console Data Safety CSV consistency!
   - [`tools/android_photo_picker_permission_auditor.py`](./tools/android_photo_picker_permission_auditor.py) — Audit `AndroidManifest.xml` against Google Play Photo/Video permissions policy!
   - [`tools/lucci_century_portfolio_sbom_generator.py`](./tools/lucci_century_portfolio_sbom_generator.py) — 🏆 **Century CLI #40**: Generate CycloneDX 1.5 Mobile Release SBOMs!
-- 📱 **Explore all 100 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_agp_jdk_compatibility_matrix_checker.py`](./tools/android_agp_jdk_compatibility_matrix_checker.py) — Validate AGP / Gradle / JDK / targetSdk matrix!
+  - [`tools/google_play_app_ads_txt_iab_validator.py`](./tools/google_play_app_ads_txt_iab_validator.py) — Validate IAB `app-ads.txt` seller records!
+  - [`tools/android_locale_config_bcp47_auditor.py`](./tools/android_locale_config_bcp47_auditor.py) — Audit Android 13+ BCP-47 `locales_config.xml`!
+- 📱 **Explore all 106 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
