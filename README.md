@@ -201,4 +201,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_compose_derivedstateof_scroll_thrash_linter.py`](./tools/android_compose_derivedstateof_scroll_thrash_linter.py) — CLI #144!
   - [`tools/lucci_145_cli_android_vitals_health_scorecard_exporter.py`](./tools/lucci_145_cli_android_vitals_health_scorecard_exporter.py) — CLI #145!
 - 🌐 **Interactive Studio (android-vitals-anr-crash-surgeon.html):** [android-vitals-anr-crash-surgeon.html](https://youthmy11-ai.github.io/android-studio/android-vitals-anr-crash-surgeon.html)
-- 📱 **Explore all 236 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_store_listing_experiment_confidence_calculator.py`](./tools/google_play_store_listing_experiment_confidence_calculator.py) — CLI #146!
+  - [`tools/android_16_bluetooth_le_scan_never_for_location_linter.py`](./tools/android_16_bluetooth_le_scan_never_for_location_linter.py) — CLI #147!
+  - [`tools/android_apk_native_so_unstripped_debug_dwarf_bloat_scanner.py`](./tools/android_apk_native_so_unstripped_debug_dwarf_bloat_scanner.py) — CLI #148!
+  - [`tools/android_content_provider_sql_injection_projection_linter.py`](./tools/android_content_provider_sql_injection_projection_linter.py) — CLI #149!
+  - [`tools/lucci_150_cli_sesquicentennial_open_source_index_generator.py`](./tools/lucci_150_cli_sesquicentennial_open_source_index_generator.py) — CLI #150!
+- 🌐 **Interactive Studio (play-store-experiment-ab-calc.html):** [play-store-experiment-ab-calc.html](https://youthmy11-ai.github.io/android-studio/play-store-experiment-ab-calc.html)
+- 📱 **Explore all 242 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.

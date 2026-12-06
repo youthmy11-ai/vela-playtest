@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lucci-play-preflight"
-version = "3.6.0"
-description = "145 Zero-Dependency Google Play Console & Android 16 KB ELF Preflight Engineering CLIs by Lucci Digital Studio"
+version = "3.7.0"
+description = "150 Zero-Dependency Google Play Console & Android 16 KB ELF Preflight Engineering CLIs by Lucci Digital Studio"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
