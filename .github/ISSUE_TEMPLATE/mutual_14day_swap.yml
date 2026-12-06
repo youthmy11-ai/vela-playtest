@@ -1,0 +1,48 @@
+name: "🤝 Mutual 14-Day Android Closed Testing Swap (12+ Testers)"
+description: "Installed Vela Mini Games via 1-Tap Pass? Drop your Google Group & Play Store testing link here so we install & retain your app for all 14+ days!"
+title: "[14-Day Mutual Swap] "
+labels: ["enhancement", "mutual-playtest"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🚀 Step 1: Join Vela Mini Games (`com.vela.arcade`) First (Takes 10 Seconds, Zero Email Shared)
+        1. Claim a pre-filled 1-Tap Google Play Pass at **[youthmy11-ai.github.io/vela-playtest](https://youthmy11-ai.github.io/vela-playtest/)**
+        2. Confirm opt-in & install on **[Google Play Closed Track (`com.vela.arcade`)](https://play.google.com/apps/testing/com.vela.arcade)**
+
+        Once installed, fill out your app's Closed Testing links below—our automated cohort sync checks hourly and we retain every mutual Android build on physical hardware across the **entire 14+ consecutive day window**!
+  - type: input
+    id: app_name
+    attributes:
+      label: "Your Android App Name & Package ID"
+      placeholder: "e.g. Orbit Notes (com.example.orbitnotes)"
+    validations:
+      required: true
+  - type: input
+    id: group_or_promo
+    attributes:
+      label: "Your Google Group Link (or Self-Service Promo Code URL)"
+      placeholder: "https://groups.google.com/g/your-testers-group"
+    validations:
+      required: true
+  - type: input
+    id: play_testing_url
+    attributes:
+      label: "Your Google Play Opt-In / Store Testing URL"
+      placeholder: "https://play.google.com/apps/testing/com.example.orbitnotes"
+    validations:
+      required: true
+  - type: input
+    id: device_note
+    attributes:
+      label: "Device Tested Vela On & Quick UX Note"
+      placeholder: "e.g. Pixel 8 (Android 15) — Rhythm Ring & Star Drift ran smoothly at 60fps!"
+    validations:
+      required: true
+  - type: checkboxes
+    id: retention_pledge
+    attributes:
+      label: "14-Day Continuous Retention Commitment"
+      options:
+        - label: "I installed Vela Mini Games today and will keep it installed for 14+ consecutive days."
+          required: true

@@ -54,4 +54,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/sqlite_explain_index_advisor.py`](./tools/sqlite_explain_index_advisor.py) — Run SQLite / Room queries in `:memory:` and flag O(N) full-table `SCAN` bottlenecks via `EXPLAIN QUERY PLAN`!
   - [`tools/unified_diff_stat_auditor.py`](./tools/unified_diff_stat_auditor.py) — Generate air-gapped Unified Diffs (`.patch`) and churn ratios in pure Python!
   - [`tools/idn_homograph_domain_auditor.py`](./tools/idn_homograph_domain_auditor.py) — Flag mixed-script Cyrillic/Latin IDN homograph domains and build RFC 1035 DNS wire packets!
-- 📱 **Explore all 54 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/yaml_indentation_norway_linter.py`](./tools/yaml_indentation_norway_linter.py) — Lint YAML workflows for TAB indentation, duplicate keys & Norway boolean scalars!
+  - [`tools/android_dex_64k_method_counter.py`](./tools/android_dex_64k_method_counter.py) — Count Dalvik `.dex` / `.aab` method references against Android's 65,536 single-DEX limit!
+  - [`tools/csp_cors_security_header_auditor.py`](./tools/csp_cors_security_header_auditor.py) — Audit WebView/PWA Content-Security-Policy & CORS credential headers offline!
+- 📱 **Explore all 60 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
