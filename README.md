@@ -177,4 +177,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_network_cleartext_localhost_dev_leak_linter.py`](./tools/android_network_cleartext_localhost_dev_leak_linter.py) — CLI #124!
   - [`tools/lucci_125_cli_azure_devops_android_pipeline_generator.py`](./tools/lucci_125_cli_azure_devops_android_pipeline_generator.py) — CLI #125!
 - 🌐 **Interactive Studio (aab-size-treemap-visualizer.html):** [aab-size-treemap-visualizer.html](https://youthmy11-ai.github.io/android-studio/aab-size-treemap-visualizer.html)
-- 📱 **Explore all 212 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_audio_foreground_microphone_while_in_use_linter.py`](./tools/android_16_audio_foreground_microphone_while_in_use_linter.py) — CLI #126!
+  - [`tools/google_play_subscription_base_plan_grace_period_validator.py`](./tools/google_play_subscription_base_plan_grace_period_validator.py) — CLI #127!
+  - [`tools/android_proguard_consumer_rules_library_aar_linter.py`](./tools/android_proguard_consumer_rules_library_aar_linter.py) — CLI #128!
+  - [`tools/android_deeplink_intent_uri_scheme_hijack_linter.py`](./tools/android_deeplink_intent_uri_scheme_hijack_linter.py) — CLI #129!
+  - [`tools/lucci_130_cli_circleci_android_16kb_config_generator.py`](./tools/lucci_130_cli_circleci_android_16kb_config_generator.py) — CLI #130!
+- 🌐 **Interactive Studio (play-closed-test-swap-hub.html):** [play-closed-test-swap-hub.html](https://youthmy11-ai.github.io/android-studio/play-closed-test-swap-hub.html)
+- 📱 **Explore all 218 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
