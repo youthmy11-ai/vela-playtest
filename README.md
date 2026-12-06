@@ -100,4 +100,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_strings_xml_placeholder_mismatch_i18n_linter.py`](./tools/android_strings_xml_placeholder_mismatch_i18n_linter.py) — Catch `%1$s` i18n placeholder crashes!
   - [`tools/google_play_release_notes_whatsnew_500char_packer.py`](./tools/google_play_release_notes_whatsnew_500char_packer.py) — 🌟 **Milestone CLI #60**: Multilingual 500-char What's New XML packer!
 - 📝 **Draft & Validate Google Play Listings Live:** [play-listing-studio.html](https://youthmy11-ai.github.io/android-studio/play-listing-studio.html)
-- 📱 **Explore all 135 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_account_deletion_url_policy_auditor.py`](./tools/google_play_account_deletion_url_policy_auditor.py) — Audit Play Account Deletion URL requirements!
+  - [`tools/android_15_16_16kb_cmake_ndk_flags_auditor.py`](./tools/android_15_16_16kb_cmake_ndk_flags_auditor.py) — Audit CMake & NDK r28 16 KB linker flags!
+  - [`tools/google_play_families_child_directed_ad_sdk_auditor.py`](./tools/google_play_families_child_directed_ad_sdk_auditor.py) — Guard Under-13 apps against `AD_ID` rejections!
+  - [`tools/android_room_database_migration_schema_diff_auditor.py`](./tools/android_room_database_migration_schema_diff_auditor.py) — Diff Room schema JSON upgrades!
+  - [`tools/google_play_pre_launch_report_accessibility_touch_target_linter.py`](./tools/google_play_pre_launch_report_accessibility_touch_target_linter.py) — Lint `<48dp` Pre-Launch touch targets!
+- 🛡️ **Auto-Map Google Play Data Safety Answers in Browser:** [data-safety-wizard.html](https://youthmy11-ai.github.io/android-studio/data-safety-wizard.html)
+- 📱 **Explore all 144 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
