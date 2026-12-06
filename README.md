@@ -459,4 +459,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_ndk_fortify_stack_protector_strong_cflags_auditor.py`](./tools/android_ndk_fortify_stack_protector_strong_cflags_auditor.py) — CLI #359!
   - [`tools/lucci_360_cli_ndk_jni_memory_safety_16kb_certifier.py`](./tools/lucci_360_cli_ndk_jni_memory_safety_16kb_certifier.py) — CLI #360!
 - 🌐 **Interactive Studio (android-jni-localref-hwasan-surgeon.html):** [android-jni-localref-hwasan-surgeon.html](https://youthmy11-ai.github.io/android-studio/android-jni-localref-hwasan-surgeon.html)
-- 📱 **Explore all 584 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_sdk_index_deprecated_policy_flagged_auditor.py`](./tools/google_play_sdk_index_deprecated_policy_flagged_auditor.py) — CLI #361!
+  - [`tools/android_ad_id_permission_zero_ads_tools_node_remove_auditor.py`](./tools/android_ad_id_permission_zero_ads_tools_node_remove_auditor.py) — CLI #362!
+  - [`tools/android_14_16_data_sharing_updates_location_rationale_auditor.py`](./tools/android_14_16_data_sharing_updates_location_rationale_auditor.py) — CLI #363!
+  - [`tools/google_play_families_self_certified_ads_sdk_kid_safe_auditor.py`](./tools/google_play_families_self_certified_ads_sdk_kid_safe_auditor.py) — CLI #364!
+  - [`tools/lucci_365_cli_play_sdk_index_zero_tracker_certifier.py`](./tools/lucci_365_cli_play_sdk_index_zero_tracker_certifier.py) — CLI #365!
+- 🌐 **Interactive Studio (google-play-sdk-index-data-safety-lab.html):** [google-play-sdk-index-data-safety-lab.html](https://youthmy11-ai.github.io/android-studio/google-play-sdk-index-data-safety-lab.html)
+- 📱 **Explore all 592 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
