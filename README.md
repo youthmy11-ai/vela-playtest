@@ -57,4 +57,8 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/yaml_indentation_norway_linter.py`](./tools/yaml_indentation_norway_linter.py) — Lint YAML workflows for TAB indentation, duplicate keys & Norway boolean scalars!
   - [`tools/android_dex_64k_method_counter.py`](./tools/android_dex_64k_method_counter.py) — Count Dalvik `.dex` / `.aab` method references against Android's 65,536 single-DEX limit!
   - [`tools/csp_cors_security_header_auditor.py`](./tools/csp_cors_security_header_auditor.py) — Audit WebView/PWA Content-Security-Policy & CORS credential headers offline!
-- 📱 **Explore all 60 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/gradle_libs_versions_toml_auditor.py`](./tools/gradle_libs_versions_toml_auditor.py) — Audit `gradle/libs.versions.toml` for missing `version.ref` & dynamic `+` versions!
+  - [`tools/protobuf_raw_wire_decoder.py`](./tools/protobuf_raw_wire_decoder.py) — Decode binary Protobuf & Android AAB `BundleConfig.pb` wire payloads without schema!
+  - [`tools/android_vector_drawable_path_optimizer.py`](./tools/android_vector_drawable_path_optimizer.py) — Optimize Android `<vector>` `pathData` floats & guard 200dp GPU limits!
+- ⚡ **Try in Browser (Zero Install):** [Air-Gapped Android CLI Playground](https://youthmy11-ai.github.io/android-studio/cli-playground.html)
+- 📱 **Explore all 66 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
