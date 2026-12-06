@@ -64,4 +64,8 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_proguard_keep_rule_auditor.py`](./tools/android_proguard_keep_rule_auditor.py) — Audit `proguard-rules.pro` for overbroad `-keep class **` bloat & stacktrace attributes!
   - [`tools/apk_aab_signing_block_v2_v3_inspector.py`](./tools/apk_aab_signing_block_v2_v3_inspector.py) — Inspect binary `APK Sig Block 42` v2/v3 & AAB upload signatures without `apksigner`!
   - [`tools/fastlane_metadata_changelogs_validator.py`](./tools/fastlane_metadata_changelogs_validator.py) — Validate Fastlane Google Play metadata & 500-char release notes!
-- 📱 **Explore all 72 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_arsc_stringpool_inspector.py`](./tools/android_arsc_stringpool_inspector.py) — Inspect compiled Android `resources.arsc` binary chunk & UTF-8 StringPool headers!
+  - [`tools/gradle_dependency_verification_auditor.py`](./tools/gradle_dependency_verification_auditor.py) — Audit Gradle `verification-metadata.xml` supply-chain SHA-256 hashes!
+  - [`tools/android_intent_deeplink_security_auditor.py`](./tools/android_intent_deeplink_security_auditor.py) — Guard Android `intent://` URIs & App Links `autoVerify` rules!
+  - [`tools/google_play_prelaunch_16kb_full_suite.py`](./tools/google_play_prelaunch_16kb_full_suite.py) — 🏆 Milestone #30 One-Command AAB 16 KB + DEX 64K + Upload Signature runner!
+- 📱 **Explore all 78 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
