@@ -99,11 +99,21 @@ def render_portal_html(app_title: str, package_id: str, codes: list[str]) -> str
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Generate a 1-tap Google Play Closed Testing HTML portal from a Promo Code CSV.")
-    ap.add_argument("--csv", required=True, type=Path, help="Path to Google Play Console promo codes CSV")
-    ap.add_argument("--package", required=True, help="Android applicationId (e.g. com.example.game)")
-    ap.add_argument("--title", required=True, help="Display title of your Android app")
+    ap.add_argument("--csv", type=Path, help="Path to Google Play Console promo codes CSV")
+    ap.add_argument("--package", help="Android applicationId (e.g. com.example.game)")
+    ap.add_argument("--title", help="Display title of your Android app")
     ap.add_argument("--out", default=Path("playtest-portal.html"), type=Path, help="Output HTML file path")
+    ap.add_argument("--self-test", action="store_true", help="Run built-in verification suite")
     args = ap.parse_args()
+
+    if args.self_test:
+        html_doc = render_portal_html("Vela Mini Games", "com.vela.arcade", ["ABCDEFGHJKLMNPQRSTUV123"])
+        assert "play.google.com/redeem?code=" in html_doc and "com.vela.arcade" in html_doc
+        print("SELF_TEST_OK", json.dumps({"portal_generator": True}))
+        return
+
+    if not (args.csv and args.package and args.title):
+        ap.error("--csv, --package, and --title are required (or pass --self-test)")
 
     codes = load_codes_from_csv(args.csv)
     if not codes:

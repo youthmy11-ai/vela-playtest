@@ -84,10 +84,26 @@ def audit_aab_and_privacy(aab_path: Path, package_id: str, privacy_url: str) -> 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Audit Android .aab bundle & HTTPS Privacy Policy consistency")
-    ap.add_argument("--aab", required=True, help="Path to signed .aab file")
-    ap.add_argument("--package", required=True, help="Expected Android applicationId (e.g. com.vela.arcade)")
-    ap.add_argument("--privacy", required=True, help="Live HTTPS Privacy Policy URL")
+    ap.add_argument("--aab", help="Path to signed .aab file")
+    ap.add_argument("--package", help="Expected Android applicationId (e.g. com.vela.arcade)")
+    ap.add_argument("--privacy", help="Live HTTPS Privacy Policy URL")
+    ap.add_argument("--self-test", action="store_true", help="Run built-in offline verification suite")
     args = ap.parse_args()
+
+    if args.self_test:
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            aab = Path(td) / "mock.aab"
+            with zipfile.ZipFile(aab, "w") as zf:
+                zf.writestr("META-INF/CERT.RSA", b"SIG")
+                zf.writestr("base/manifest/AndroidManifest.xml", b"pkg=com.vela.arcade")
+            rep = audit_aab_and_privacy(aab, "com.vela.arcade", "http://insecure.local")
+            assert rep["aab_exists"] and rep["aab_signed_meta_inf"] and rep["package_bytes_in_manifest"] and not rep["privacy_https"]
+        print("SELF_TEST_OK", json.dumps({"aab_manifest_check": True}))
+        return
+
+    if not (args.aab and args.package and args.privacy):
+        ap.error("--aab, --package, and --privacy are required (or pass --self-test)")
 
     res = audit_aab_and_privacy(Path(args.aab), args.package, args.privacy)
     print(json.dumps(res, indent=2, ensure_ascii=False))

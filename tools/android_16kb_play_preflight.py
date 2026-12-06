@@ -60,11 +60,23 @@ def inspect_bundle_16kb(bundle_path: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Verify Google Play 16 KB ELF alignment & listing limits.")
-    parser.add_argument("bundle", type=Path, help="Path to .aab or .apk file")
+    parser.add_argument("bundle", nargs="?", type=Path, help="Path to .aab or .apk file")
     parser.add_argument("--listing", type=Path, help="Optional JSON with title, short_description, full_description")
+    parser.add_argument("--self-test", action="store_true", help="Run built-in verification suite")
     args = parser.parse_args()
 
-    if not args.bundle.is_file():
+    if args.self_test:
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "sample.aab"
+            with zipfile.ZipFile(p, "w") as zf:
+                zf.writestr("base/dex/classes.dex", b"dex\n035\x00")
+            rep = inspect_bundle_16kb(p)
+            assert rep["passes_google_play_16kb"] and rep["native_so_count"] == 0
+        print("SELF_TEST_OK", json.dumps({"16kb_preflight": True}))
+        return 0
+
+    if not args.bundle or not args.bundle.is_file():
         print(json.dumps({"error": f"File not found: {args.bundle}"}), file=sys.stderr)
         return 2
 

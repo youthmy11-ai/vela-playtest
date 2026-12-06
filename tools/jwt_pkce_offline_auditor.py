@@ -67,7 +67,17 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Offline JWT Security Auditor & OAuth2 PKCE S256 Generator")
     ap.add_argument("--jwt", help="Inspect a JWT or 'Bearer <token>' string offline")
     ap.add_argument("--pkce", action="store_true", help="Generate a fresh RFC 7636 PKCE S256 pair")
+    ap.add_argument("--self-test", action="store_true", help="Run built-in verification suite")
     args = ap.parse_args()
+    if args.self_test:
+        pair = generate_pkce_pair(64)
+        assert len(pair["code_verifier"]) == 64 and pair["code_challenge_method"] == "S256"
+        hdr = b64url_encode_nopad(b'{"alg":"none"}')
+        pld = b64url_encode_nopad(b'{"sub":"test"}')
+        res = inspect_jwt(f"{hdr}.{pld}.")
+        assert any("alg=none" in w for w in res["warnings"])
+        print("SELF_TEST_OK", json.dumps({"pkce_ok": True, "alg_none_caught": True}))
+        return
     out = {}
     if args.jwt:
         out["jwt_audit"] = inspect_jwt(args.jwt)

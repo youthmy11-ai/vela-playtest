@@ -83,4 +83,9 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_locale_config_bcp47_auditor.py`](./tools/android_locale_config_bcp47_auditor.py) — Audit Android 13+ BCP-47 `locales_config.xml`!
   - [`tools/android_workmanager_boot_receiver_linter.py`](./tools/android_workmanager_boot_receiver_linter.py) — Audit `BOOT_COMPLETED` & `directBootAware` receivers!
   - [`tools/google_play_in_app_review_quota_simulator.py`](./tools/google_play_in_app_review_quota_simulator.py) — Validate Play Core `ReviewManager` trigger pacing!
-- 📱 **Explore all 112 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_permission_foreground_location_policy_linter.py`](./tools/android_permission_foreground_location_policy_linter.py) — Audit Android 12+ & Play Background Location policy!
+  - [`tools/google_play_target_api_35_36_deadline_auditor.py`](./tools/google_play_target_api_35_36_deadline_auditor.py) — Audit `build.gradle` for targetSdk 35/36!
+  - [`tools/android_composable_state_remember_static_linter.py`](./tools/android_composable_state_remember_static_linter.py) — Lint Jetpack Compose `mutableStateOf` without `remember`!
+  - [`tools/android_backup_extraction_rules_xml_auditor.py`](./tools/android_backup_extraction_rules_xml_auditor.py) — Audit `data_extraction_rules.xml` cloud-backup exclusions!
+  - [`tools/lucci_50_cli_master_benchmark_and_markdown_catalog.py`](./tools/lucci_50_cli_master_benchmark_and_markdown_catalog.py) — 🏆 **Milestone CLI #50**: Parallel 50-tool benchmark & scorecard!
+- 📱 **Explore all 120 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
