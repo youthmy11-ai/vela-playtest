@@ -297,4 +297,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/kotlin_stateflow_mutable_backing_property_exposure_linter.py`](./tools/kotlin_stateflow_mutable_backing_property_exposure_linter.py) — CLI #224!
   - [`tools/lucci_225_cli_kotlin_k2_structured_concurrency_certifier.py`](./tools/lucci_225_cli_kotlin_k2_structured_concurrency_certifier.py) — CLI #225!
 - 🌐 **Interactive Studio (kotlin-k2-coroutines-cancellation-lab.html):** [kotlin-k2-coroutines-cancellation-lab.html](https://youthmy11-ai.github.io/android-studio/kotlin-k2-coroutines-cancellation-lab.html)
-- 📱 **Explore all 356 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_okhttp_retrofit_cleartext_timeout_pinning_linter.py`](./tools/android_okhttp_retrofit_cleartext_timeout_pinning_linter.py) — CLI #226!
+  - [`tools/android_contentresolver_openinputstream_uri_traversal_linter.py`](./tools/android_contentresolver_openinputstream_uri_traversal_linter.py) — CLI #227!
+  - [`tools/android_zipinputstream_zip_slip_canonicalpath_auditor.py`](./tools/android_zipinputstream_zip_slip_canonicalpath_auditor.py) — CLI #228!
+  - [`tools/android_clipboardmanager_sensitive_extra_is_sensitive_linter.py`](./tools/android_clipboardmanager_sensitive_extra_is_sensitive_linter.py) — CLI #229!
+  - [`tools/lucci_365_app_almanac_230_cli_security_certifier.py`](./tools/lucci_365_app_almanac_230_cli_security_certifier.py) — CLI #230!
+- 🌐 **Interactive Studio (lucci-365-daily-app-almanac.html):** [lucci-365-daily-app-almanac.html](https://youthmy11-ai.github.io/android-studio/lucci-365-daily-app-almanac.html)
+- 📱 **Explore all 365 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
