@@ -237,4 +237,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/gradle_kts_buildsrc_recompilation_version_catalog_auditor.py`](./tools/gradle_kts_buildsrc_recompilation_version_catalog_auditor.py) — CLI #174!
   - [`tools/lucci_175_cli_startup_vitals_frame_pacing_certifier.py`](./tools/lucci_175_cli_startup_vitals_frame_pacing_certifier.py) — CLI #175!
 - 🌐 **Interactive Studio (android-cold-start-benchmark-lab.html):** [android-cold-start-benchmark-lab.html](https://youthmy11-ai.github.io/android-studio/android-cold-start-benchmark-lab.html)
-- 📱 **Explore all 278 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_prelaunch_robo_script_schema_validator.py`](./tools/google_play_prelaunch_robo_script_schema_validator.py) — CLI #176!
+  - [`tools/android_exported_activity_null_intent_extras_fuzzer_linter.py`](./tools/android_exported_activity_null_intent_extras_fuzzer_linter.py) — CLI #177!
+  - [`tools/android_r8_gson_kotlinx_enum_serialname_keep_linter.py`](./tools/android_r8_gson_kotlinx_enum_serialname_keep_linter.py) — CLI #178!
+  - [`tools/android_16_webview_algorithmic_darkening_theme_linter.py`](./tools/android_16_webview_algorithmic_darkening_theme_linter.py) — CLI #179!
+  - [`tools/lucci_180_cli_prelaunch_zero_warning_matrix_certifier.py`](./tools/lucci_180_cli_prelaunch_zero_warning_matrix_certifier.py) — CLI #180!
+- 🌐 **Interactive Studio (play-prelaunch-robo-surgeon.html):** [play-prelaunch-robo-surgeon.html](https://youthmy11-ai.github.io/android-studio/play-prelaunch-robo-surgeon.html)
+- 📱 **Explore all 286 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
