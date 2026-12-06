@@ -124,4 +124,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_manifest_queries_package_visibility_linter.py`](./tools/android_manifest_queries_package_visibility_linter.py) — Lint `<queries>` vs `QUERY_ALL_PACKAGES`!
   - [`tools/lucci_80_cli_github_actions_workflow_generator.py`](./tools/lucci_80_cli_github_actions_workflow_generator.py) — ⚙️ **Milestone CLI #80**: GitHub Actions Android 16 KB YAML generator!
 - ⚙️ **Generate Android 16 KB GitHub Actions YAML in Browser:** [github-actions-android-ci.html](https://youthmy11-ai.github.io/android-studio/github-actions-android-ci.html)
-- 📱 **Explore all 162 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_photo_video_reselect_access_auditor.py`](./tools/android_16_photo_video_reselect_access_auditor.py) — Audit Android 14+ partial media access!
+  - [`tools/google_play_data_safety_csv_schema_validator.py`](./tools/google_play_data_safety_csv_schema_validator.py) — Validate Play Data Safety CSV imports!
+  - [`tools/android_navigation_deeplink_hijack_uri_linter.py`](./tools/android_navigation_deeplink_hijack_uri_linter.py) — Lint Navigation `<deepLink>` hijacking!
+  - [`tools/android_compose_lazycolumn_missing_key_linter.py`](./tools/android_compose_lazycolumn_missing_key_linter.py) — Lint Compose `LazyColumn` stable keys!
+  - [`tools/lucci_168_golden_jubilee_12x14_portfolio_verifier.py`](./tools/lucci_168_golden_jubilee_12x14_portfolio_verifier.py) — 🏆 **Wave #50 CLI #85**: `12×14 = 168` Golden Jubilee verifier!
+- 🎨 **Preview 108dp Adaptive Icons & OEM Masks Live:** [adaptive-icon-studio.html](https://youthmy11-ai.github.io/android-studio/adaptive-icon-studio.html)
+- 📱 **Explore all 168 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
