@@ -279,4 +279,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_jobinfo_prefetch_unmetered_network_validator.py`](./tools/android_jobinfo_prefetch_unmetered_network_validator.py) — CLI #209!
   - [`tools/lucci_210_cli_android_vitals_battery_thermal_certifier.py`](./tools/lucci_210_cli_android_vitals_battery_thermal_certifier.py) — CLI #210!
 - 🌐 **Interactive Studio (android-standby-bucket-profiler.html):** [android-standby-bucket-profiler.html](https://youthmy11-ai.github.io/android-studio/android-standby-bucket-profiler.html)
-- 📱 **Explore all 332 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_dex_64k_single_dex_method_reference_budget_auditor.py`](./tools/android_dex_64k_single_dex_method_reference_budget_auditor.py) — CLI #211!
+  - [`tools/android_core_library_desugaring_java21_api_compat_linter.py`](./tools/android_core_library_desugaring_java21_api_compat_linter.py) — CLI #212!
+  - [`tools/android_16_per_app_language_locale_manager_Delegate_linter.py`](./tools/android_16_per_app_language_locale_manager_Delegate_linter.py) — CLI #213!
+  - [`tools/google_play_console_release_track_rollout_halt_playbook_cli.py`](./tools/google_play_console_release_track_rollout_halt_playbook_cli.py) — CLI #214!
+  - [`tools/lucci_340_sovereign_215_cli_v5_5_citadel_certifier.py`](./tools/lucci_340_sovereign_215_cli_v5_5_citadel_certifier.py) — CLI #215!
+- 🌐 **Interactive Studio (lucci-340-sovereign-citadel.html):** [lucci-340-sovereign-citadel.html](https://youthmy11-ai.github.io/android-studio/lucci-340-sovereign-citadel.html)
+- 📱 **Explore all 340 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
