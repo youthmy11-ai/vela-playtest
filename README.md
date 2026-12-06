@@ -411,4 +411,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/webrtc_opus_fec_dtx_packet_loss_jitter_buffer_auditor.py`](./tools/webrtc_opus_fec_dtx_packet_loss_jitter_buffer_auditor.py) — CLI #319!
   - [`tools/lucci_320_cli_telecom_voip_play_policy_certifier.py`](./tools/lucci_320_cli_telecom_voip_play_policy_certifier.py) — CLI #320!
 - 🌐 **Interactive Studio (android-core-telecom-callstyle-lab.html):** [android-core-telecom-callstyle-lab.html](https://youthmy11-ai.github.io/android-studio/android-core-telecom-callstyle-lab.html)
-- 📱 **Explore all 516 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_windowsoftinputmode_adjustresize_edge2edge_linter.py`](./tools/android_windowsoftinputmode_adjustresize_edge2edge_linter.py) — CLI #321!
+  - [`tools/android_autofill_hints_login_creditcard_otp_missing_linter.py`](./tools/android_autofill_hints_login_creditcard_otp_missing_linter.py) — CLI #322!
+  - [`tools/android_onreceivecontent_inputcontentinfo_release_leak_linter.py`](./tools/android_onreceivecontent_inputcontentinfo_release_leak_linter.py) — CLI #323!
+  - [`tools/compose_basictextfield2_textFieldState_cursor_sync_auditor.py`](./tools/compose_basictextfield2_textFieldState_cursor_sync_auditor.py) — CLI #324!
+  - [`tools/lucci_325_cli_input_ime_autofill_excellence_certifier.py`](./tools/lucci_325_cli_input_ime_autofill_excellence_certifier.py) — CLI #325!
+- 🌐 **Interactive Studio (android-ime-receivecontent-studio.html):** [android-ime-receivecontent-studio.html](https://youthmy11-ai.github.io/android-studio/android-ime-receivecontent-studio.html)
+- 📱 **Explore all 525 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
