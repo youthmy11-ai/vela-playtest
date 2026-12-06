@@ -291,4 +291,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_astc_etc2_texture_compression_aab_auditor.py`](./tools/android_astc_etc2_texture_compression_aab_auditor.py) — CLI #219!
   - [`tools/lucci_220_cli_graphics_60fps_frame_pacing_certifier.py`](./tools/lucci_220_cli_graphics_60fps_frame_pacing_certifier.py) — CLI #220!
 - 🌐 **Interactive Studio (android-vulkan-agsl-shader-lab.html):** [android-vulkan-agsl-shader-lab.html](https://youthmy11-ai.github.io/android-studio/android-vulkan-agsl-shader-lab.html)
-- 📱 **Explore all 348 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/kotlin_coroutines_swallowed_cancellation_exception_linter.py`](./tools/kotlin_coroutines_swallowed_cancellation_exception_linter.py) — CLI #221!
+  - [`tools/android_lifecycle_flow_collect_without_repeatonlifecycle_linter.py`](./tools/android_lifecycle_flow_collect_without_repeatonlifecycle_linter.py) — CLI #222!
+  - [`tools/kotlin_runblocking_on_android_main_thread_deadlock_linter.py`](./tools/kotlin_runblocking_on_android_main_thread_deadlock_linter.py) — CLI #223!
+  - [`tools/kotlin_stateflow_mutable_backing_property_exposure_linter.py`](./tools/kotlin_stateflow_mutable_backing_property_exposure_linter.py) — CLI #224!
+  - [`tools/lucci_225_cli_kotlin_k2_structured_concurrency_certifier.py`](./tools/lucci_225_cli_kotlin_k2_structured_concurrency_certifier.py) — CLI #225!
+- 🌐 **Interactive Studio (kotlin-k2-coroutines-cancellation-lab.html):** [kotlin-k2-coroutines-cancellation-lab.html](https://youthmy11-ai.github.io/android-studio/kotlin-k2-coroutines-cancellation-lab.html)
+- 📱 **Explore all 356 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
