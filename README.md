@@ -285,4 +285,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/google_play_console_release_track_rollout_halt_playbook_cli.py`](./tools/google_play_console_release_track_rollout_halt_playbook_cli.py) — CLI #214!
   - [`tools/lucci_340_sovereign_215_cli_v5_5_citadel_certifier.py`](./tools/lucci_340_sovereign_215_cli_v5_5_citadel_certifier.py) — CLI #215!
 - 🌐 **Interactive Studio (lucci-340-sovereign-citadel.html):** [lucci-340-sovereign-citadel.html](https://youthmy11-ai.github.io/android-studio/lucci-340-sovereign-citadel.html)
-- 📱 **Explore all 340 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_agsl_runtimeshader_half_precision_gpu_linter.py`](./tools/android_agsl_runtimeshader_half_precision_gpu_linter.py) — CLI #216!
+  - [`tools/android_vulkan_pipeline_cache_pso_stutter_auditor.py`](./tools/android_vulkan_pipeline_cache_pso_stutter_auditor.py) — CLI #217!
+  - [`tools/android_game_mode_interventions_fps_pacing_auditor.py`](./tools/android_game_mode_interventions_fps_pacing_auditor.py) — CLI #218!
+  - [`tools/android_astc_etc2_texture_compression_aab_auditor.py`](./tools/android_astc_etc2_texture_compression_aab_auditor.py) — CLI #219!
+  - [`tools/lucci_220_cli_graphics_60fps_frame_pacing_certifier.py`](./tools/lucci_220_cli_graphics_60fps_frame_pacing_certifier.py) — CLI #220!
+- 🌐 **Interactive Studio (android-vulkan-agsl-shader-lab.html):** [android-vulkan-agsl-shader-lab.html](https://youthmy11-ai.github.io/android-studio/android-vulkan-agsl-shader-lab.html)
+- 📱 **Explore all 348 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
