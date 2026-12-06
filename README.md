@@ -477,4 +477,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/android_content_resolver_take_persistable_uri_grant_flag_linter.py`](./tools/android_content_resolver_take_persistable_uri_grant_flag_linter.py) — CLI #374!
   - [`tools/lucci_375_cli_zero_permission_media_picker_certifier.py`](./tools/lucci_375_cli_zero_permission_media_picker_certifier.py) — CLI #375!
 - 🌐 **Interactive Studio (android-16-embedded-photopicker-lab.html):** [android-16-embedded-photopicker-lab.html](https://youthmy11-ai.github.io/android-studio/android-16-embedded-photopicker-lab.html)
-- 📱 **Explore all 608 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/jetpack_paging3_cachedin_viewmodelscope_missing_auditor.py`](./tools/jetpack_paging3_cachedin_viewmodelscope_missing_auditor.py) — CLI #376!
+  - [`tools/paging3_remotemediator_missing_with_transaction_race_linter.py`](./tools/paging3_remotemediator_missing_with_transaction_race_linter.py) — CLI #377!
+  - [`tools/paging3_pagesize_max_size_drop_thrashing_formula_linter.py`](./tools/paging3_pagesize_max_size_drop_thrashing_formula_linter.py) — CLI #378!
+  - [`tools/compose_paging_items_missing_stable_itemkey_scroll_jump_linter.py`](./tools/compose_paging_items_missing_stable_itemkey_scroll_jump_linter.py) — CLI #379!
+  - [`tools/lucci_380_cli_paging3_offline_first_architecture_certifier.py`](./tools/lucci_380_cli_paging3_offline_first_architecture_certifier.py) — CLI #380!
+- 🌐 **Interactive Studio (jetpack-paging3-remotemediator-studio.html):** [jetpack-paging3-remotemediator-studio.html](https://youthmy11-ai.github.io/android-studio/jetpack-paging3-remotemediator-studio.html)
+- 📱 **Explore all 616 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
