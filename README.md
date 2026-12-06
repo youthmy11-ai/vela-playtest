@@ -441,4 +441,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/webview_assetloader_https_appassets_vs_file_url_linter.py`](./tools/webview_assetloader_https_appassets_vs_file_url_linter.py) — CLI #344!
   - [`tools/lucci_345_cli_authtab_customtabs_webview_security_certifier.py`](./tools/lucci_345_cli_authtab_customtabs_webview_security_certifier.py) — CLI #345!
 - 🌐 **Interactive Studio (androidx-browser-customtabs-warmup-lab.html):** [androidx-browser-customtabs-warmup-lab.html](https://youthmy11-ai.github.io/android-studio/androidx-browser-customtabs-warmup-lab.html)
-- 📱 **Explore all 558 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/android_16_edge_to_edge_status_navigation_scrim_contrast_linter.py`](./tools/android_16_edge_to_edge_status_navigation_scrim_contrast_linter.py) — CLI #346!
+  - [`tools/android_recycle_bitmap_hardware_immutable_mutation_crash_linter.py`](./tools/android_recycle_bitmap_hardware_immutable_mutation_crash_linter.py) — CLI #347!
+  - [`tools/android_view_onlayoutchange_recursive_requestlayout_loop_linter.py`](./tools/android_view_onlayoutchange_recursive_requestlayout_loop_linter.py) — CLI #348!
+  - [`tools/google_play_console_internal_app_sharing_sha256_cert_auditor.py`](./tools/google_play_console_internal_app_sharing_sha256_cert_auditor.py) — CLI #349!
+  - [`tools/lucci_350_mit_cli_ecosystem_milestone_certifier.py`](./tools/lucci_350_mit_cli_ecosystem_milestone_certifier.py) — CLI #350!
+- 🌐 **Interactive Studio (cli-350-open-source-monument.html):** [cli-350-open-source-monument.html](https://youthmy11-ai.github.io/android-studio/cli-350-open-source-monument.html)
+- 📱 **Explore all 567 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
