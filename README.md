@@ -321,4 +321,10 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
   - [`tools/fastlane_supply_metadata_changelogs_500_utf8_auditor.py`](./tools/fastlane_supply_metadata_changelogs_500_utf8_auditor.py) — CLI #244!
   - [`tools/lucci_245_cli_zero_touch_play_deployment_certifier.py`](./tools/lucci_245_cli_zero_touch_play_deployment_certifier.py) — CLI #245!
 - 🌐 **Interactive Studio (google-play-publishing-api-edits-lab.html):** [google-play-publishing-api-edits-lab.html](https://youthmy11-ai.github.io/android-studio/google-play-publishing-api-edits-lab.html)
-- 📱 **Explore all 392 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
+  - [`tools/google_play_400_portfolio_key_rotation_continuity_auditor.py`](./tools/google_play_400_portfolio_key_rotation_continuity_auditor.py) — CLI #246!
+  - [`tools/android_16_baklava_sdk36_full_compliance_master_gate.py`](./tools/android_16_baklava_sdk36_full_compliance_master_gate.py) — CLI #247!
+  - [`tools/google_play_closed_testing_14day_mutual_cohort_health_auditor.py`](./tools/google_play_closed_testing_14day_mutual_cohort_health_auditor.py) — CLI #248!
+  - [`tools/lucci_250_cli_sarif_junit_spdx_unified_ci_reporter.py`](./tools/lucci_250_cli_sarif_junit_spdx_unified_ci_reporter.py) — CLI #249!
+  - [`tools/lucci_400_quad_century_250_cli_v6_monument_certifier.py`](./tools/lucci_400_quad_century_250_cli_v6_monument_certifier.py) — CLI #250!
+- 🌐 **Interactive Studio (lucci-400-quad-century-monument.html):** [lucci-400-quad-century-monument.html](https://youthmy11-ai.github.io/android-studio/lucci-400-quad-century-monument.html)
+- 📱 **Explore all 400 offline-first Android apps & games (16 KB page-size verified)** by Lucci Digital Studio at **[youthmy11-ai.github.io/android-studio](https://youthmy11-ai.github.io/android-studio/)**.
