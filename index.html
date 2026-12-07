@@ -116,6 +116,7 @@ main{overflow-x:clip}
         <button type="button" data-vlang="fr" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">FR</button>
         <button type="button" data-vlang="ar" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">AR</button>
         <button type="button" data-vlang="id" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">ID</button>
+        <button type="button" data-vlang="tr" style="border:0;background:transparent;color:#5939c6;padding:3px 7px;border-radius:6px;font-size:11px;font-weight:800;cursor:pointer">TR</button>
       </span>
     </nav>
   </header>
@@ -328,6 +329,13 @@ document.addEventListener("DOMContentLoaded", () => {
       intent: "📱 Buka dari Telegram/FB? Paksa Buka App Play Store ↗",
       step2: "📲 Langkah 2: Konfirmasi Tes Tertutup & Instal ↗",
       bkp: "⚡ Kode sudah dipakai? Ganti & Buka Kode Cadangan Baru ↗"
+    },
+    tr: {
+      h2: "10 saniyede katıl.<br/>14 gün cihazda tut.",
+      step1: "🚀 Adım 1: Google Play'de Tek Tıkla Kodu Kullan ↗",
+      intent: "📱 Telegram/FB'den mi açtın? Play Store Uygulamasını Aç ↗",
+      step2: "📲 Adım 2: Kapalı Testi Onayla & İndir ↗",
+      bkp: "⚡ Kod kullanılmış mı? Tek Tıkla Yeni Yedek Koda Geç ↗"
     }
   };
   const playH2 = document.querySelector("#playtest h2");
