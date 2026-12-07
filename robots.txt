@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://youthmy11-ai.github.io/vela-playtest/sitemap.xml
