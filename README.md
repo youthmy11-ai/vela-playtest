@@ -18,6 +18,8 @@
 
 - 🔬 **[Android 16 KB ELF Page-Size Alignment & AAB Inspector](https://youthmy11-ai.github.io/android-studio/android-16kb-elf-aab-inspector.html)** — Drag-and-drop any `.aab`, `.apk`, or `.so` locally in your browser (`0` uploads) to verify `PT_LOAD p_align >= 0x4000`.
 - 🛡️ **[Google Play Data Safety CSV Builder & AndroidManifest.xml Auditor](https://youthmy11-ai.github.io/android-studio/google-play-data-safety-csv-auditor.html)** — Audit `AndroidManifest.xml` locally for `AD_ID` removal, AdMob test IDs, restricted Play permissions & Android 16 Large Screen locks, then export a ready-to-import Data Safety CSV.
+- 🖼️ **[Google Play Store Assets Validator & Safe-Zone Resizer](https://youthmy11-ai.github.io/android-studio/google-play-store-assets-resizer-validator.html)** — Validate & export `512×512` Icons, `1024×500` Feature Graphics (with Play crop Safe-Zone overlay), `1080×1920` Phone & `1200×1920` Tablet screenshots 100% locally in RAM.
+- 🤝 **[7-Language 14-Day Mutual Test-for-Test Builder](https://youthmy11-ai.github.io/android-studio/mutual-swap-directory.html)** — Generate localized 14-day swap posts (`EN/RU/TR/AR/PT/ES/FR`) with Android `intent://` Play Store bypass links.
 - 📝 **[Google Play Closed Testing Release Notes Studio (<500 Chars)](https://youthmy11-ai.github.io/android-studio/google-play-closed-testing-release-notes-studio.html)** — Draft compliant EN/VI XML What's New notes for mid-cycle closed testing updates.
 - 📋 **[Google Play Production Access Questionnaire Studio](https://youthmy11-ai.github.io/android-studio/google-play-production-access-questionnaire-studio.html)** — Prepare evidence-backed answers for Day-14 Production approval.
 - 🔥 **[Lucci PaperKit True Pixel-Burn Redaction Lab](https://youthmy11-ai.github.io/android-studio/paperkit-pixel-burn-redaction-lab.html)** · 📷 **[PhotoKit Play Store Cropper](https://youthmy11-ai.github.io/android-studio/photokit-offline-image-compressor-cropper.html)** · 💼 **[JobPocket Profit Ledger](https://youthmy11-ai.github.io/android-studio/jobpocket-offline-profit-margin-estimator.html)** · 🥫 **[Daylarder Pantry Tracker](https://youthmy11-ai.github.io/android-studio/daylarder-offline-pantry-expiry-tracker.html)**
@@ -28,7 +30,8 @@
 
 We are recruiting **12+ genuine Android testers** to stay opted in for **14 consecutive days** so Vela Mini Games can graduate to public Google Play Production.
 
-👉 **[Open the Self-Service Playtest Portal (`youthmy11-ai.github.io/vela-playtest`)](https://youthmy11-ai.github.io/vela-playtest/)**
+👉 **[Open the 9-Language Self-Service Playtest Portal (`youthmy11-ai.github.io/vela-playtest`)](https://youthmy11-ai.github.io/vela-playtest/)**
+> 🌐 Quick language links: [English](https://youthmy11-ai.github.io/vela-playtest/?lang=en) · [Tiếng Việt](https://youthmy11-ai.github.io/vela-playtest/?lang=vi) · [Русский](https://youthmy11-ai.github.io/vela-playtest/?lang=ru) · [Türkçe](https://youthmy11-ai.github.io/vela-playtest/?lang=tr) · [العربية](https://youthmy11-ai.github.io/vela-playtest/?lang=ar) · [Português](https://youthmy11-ai.github.io/vela-playtest/?lang=pt) · [Español](https://youthmy11-ai.github.io/vela-playtest/?lang=es) · [Français](https://youthmy11-ai.github.io/vela-playtest/?lang=fr) · [Bahasa Indonesia](https://youthmy11-ai.github.io/vela-playtest/?lang=id)
 
 1. **Try in Browser (Optional):** Play our interactive 60fps HTML5 preview right on the page.
 2. **Step 1 (1-Tap Redeem):** Tap **🚀 Step 1: 1-Tap Redeem in Google Play** (or scan the live QR code with your Android phone camera). Your 23-character Google Play invitation code pre-fills automatically!
