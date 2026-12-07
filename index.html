@@ -123,12 +123,12 @@ main{overflow-x:clip}
 
   <section class="hero wrap" id="home">
     <div class="hero-copy">
-      <p class="eyebrow"><span aria-hidden="true">✦</span> GOOGLE PLAY CLOSED BETA · 12+ VOLUNTEERS NEEDED</p>
-      <h1>Three games.<br/>Your next <em>little escape.</em></h1>
-      <p class="intro">Tap into a glowing rhythm, grow a colorful flower garden, or drift through a starry night sky. Try our instant browser preview below, then grab a 1-tap Google Play invite code for your Android phone.</p>
+      <p class="eyebrow" id="vela-hero-eyebrow"><span aria-hidden="true">✦</span> GOOGLE PLAY CLOSED BETA · 12+ VOLUNTEERS NEEDED</p>
+      <h1 id="vela-hero-h1">Three games.<br/>Your next <em>little escape.</em></h1>
+      <p class="intro" id="vela-hero-intro">Tap into a glowing rhythm, grow a colorful flower garden, or drift through a starry night sky. Try our instant browser preview below, then grab a 1-tap Google Play invite code for your Android phone.</p>
       <div class="cta-group">
-        <a class="primary-button" href="#playtest">🚀 Get 1-Tap Google Play Invite</a>
-        <a class="secondary-button" href="#try-now">▶ Play 15s Browser Preview</a>
+        <a class="primary-button" id="vela-hero-cta-invite" href="#playtest">🚀 Get 1-Tap Google Play Invite</a>
+        <a class="secondary-button" id="vela-hero-cta-demo" href="#try-now">▶ Play 15s Browser Preview</a>
       </div>
       <p class="hero-facts">100% Free <span>·</span> Android 8.0+ (10.6 MB · v0.5.3) <span>·</span> Works Offline <span>·</span> Zero Account Required</p>
     </div>
@@ -275,89 +275,156 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const I18N = {
     en: {
+      eyebrow: "✦ GOOGLE PLAY CLOSED BETA · 12+ VOLUNTEERS NEEDED",
+      ctaInvite: "🚀 Get 1-Tap Google Play Invite",
+      ctaDemo: "▶ Play 15s Browser Preview",
+      intro: "Tap into a glowing rhythm, grow a colorful flower garden, or drift through a starry night sky. Try our instant browser preview below, then grab a 1-tap Google Play invite code for your Android phone.",
       h2: "Join in 10 seconds.<br/>Keep for 14 days.",
       step1: "🚀 Step 1: 1-Tap Redeem in Google Play ↗",
       intent: "📱 Opened in Telegram/FB? Force-Open Play Store App ↗",
       step2: "📲 Step 2: Confirm Vela Opt-In & Install ↗",
-      bkp: "⚡ Code Already Used? 1-Tap Switch & Open Fresh Backup Pass ↗"
+      bkp: "⚡ Code Already Used? 1-Tap Switch & Open Fresh Backup Pass ↗",
+      swapBtn: "📋 Copy 14-Day Swap Reply",
+      swapReply: "Done! Opted in & installed Vela Mini Games v0.5.3 (com.vela.arcade) — keeping it active for 14+ days. Here is my Google Group + Play testing link:"
     },
     vi: {
+      eyebrow: "✦ GOOGLE PLAY CLOSED BETA · CẦN 12+ NGƯỜI DÙNG THỬ 14 NGÀY",
+      ctaInvite: "🚀 Nhận Mã Mời 1-Chạm CH Play",
+      ctaDemo: "▶ Chơi Thử 15 Giây Trên Web",
+      intro: "Chơi thử 3 mini-game 60fps ngoại tuyến ngay trên trình duyệt rồi bấm nhận mã mời Google Play 1-chạm (không cần gửi email) để cùng hoàn thành 14 ngày thử nghiệm kín.",
       h2: "Tham gia trong 10 giây.<br/>Giữ ứng dụng đủ 14 ngày.",
       step1: "🚀 Bước 1: 1-Chạm Nhập Mã Trên Google Play ↗",
       intent: "📱 Mở từ Telegram/FB? Ép Mở Thẳng App CH Play ↗",
       step2: "📲 Bước 2: Xác Nhận Tham Gia & Cài Đặt Vela ↗",
-      bkp: "⚡ Mã đã có người dùng? 1-Chạm Đổi Mã Dự Phòng Mới Ngay ↗"
+      bkp: "⚡ Mã đã có người dùng? 1-Chạm Đổi Mã Dự Phòng Mới Ngay ↗",
+      swapBtn: "📋 Sao Chép Câu Trả Lời Đổi Test",
+      swapReply: "Đã tham gia & cài Vela Mini Games v0.5.3 (com.vela.arcade) — sẽ giữ máy đủ 14+ ngày! Đây là link Google Group + link test CH Play của mình:"
     },
     ru: {
+      eyebrow: "✦ ЗАКРЫТЫЙ ТЕСТ GOOGLE PLAY · НУЖНО 12+ ТЕСТЕРОВ НА 14 ДНЕЙ",
+      ctaInvite: "🚀 Получить код Google Play в 1 клик",
+      ctaDemo: "▶ Сыграть 15 сек в браузере",
+      intro: "3 лёгкие офлайн мини-игры (10.6 МБ, 60fps). Попробуйте демо прямо в браузере и заберите бесплатный промо-код Google Play в 1 клик — вводить Gmail не нужно!",
       h2: "Вход за 10 секунд.<br/>Держите игру 14 дней.",
       step1: "🚀 Шаг 1: Активировать код в Google Play в 1 клик ↗",
       intent: "📱 Открыто в Telegram? Открыть приложение Google Play ↗",
       step2: "📲 Шаг 2: Подтвердить тест и установить Vela ↗",
-      bkp: "⚡ Код уже использован? Взять свежий запасной код в 1 клик ↗"
+      bkp: "⚡ Код уже использован? Взять свежий запасной код в 1 клик ↗",
+      swapBtn: "📋 Скопировать ответ об обмене",
+      swapReply: "Готово! Вступил в тест и установил Vela Mini Games v0.5.3 (com.vela.arcade) — продержу все 14+ дней. Вот мои ссылки Google Group + Play Test:"
     },
     pt: {
+      eyebrow: "✦ TESTE FECHADO GOOGLE PLAY · 12+ TESTADORES POR 14 DIAS",
+      ctaInvite: "🚀 Pegar Passe 1-Tap no Google Play",
+      ctaDemo: "▶ Jogar Prévia de 15s Agora",
+      intro: "3 mini-jogos offline leves (10.6 MB, 60fps). Experimente a prévia no navegador e resgate seu código do Google Play em 1 toque — sem precisar enviar seu e-mail!",
       h2: "Entre em 10 segundos.<br/>Mantenha por 14 dias.",
       step1: "🚀 Passo 1: Resgatar com 1 Toque no Google Play ↗",
       intent: "📱 Abriu no Telegram/FB? Abrir Direto no App Play Store ↗",
       step2: "📲 Passo 2: Confirmar Teste Fechado e Instalar ↗",
-      bkp: "⚡ Código já usado? Trocar e Abrir Novo Passe Reserva ↗"
+      bkp: "⚡ Código já usado? Trocar e Abrir Novo Passe Reserva ↗",
+      swapBtn: "📋 Copiar Resposta de Troca",
+      swapReply: "Feito! Entrei e instalei Vela Mini Games v0.5.3 (com.vela.arcade) — vou manter ativo pelos 14+ dias. Aqui está meu Google Group + link de teste:"
     },
     es: {
+      eyebrow: "✦ PRUEBA CERRADA GOOGLE PLAY · 12+ PROBADORES POR 14 DÍAS",
+      ctaInvite: "🚀 Obtener Pase 1-Toque de Google Play",
+      ctaDemo: "▶ Probar Demo de 15s Aquí",
+      intro: "3 minijuegos offline ligeros (10.6 MB, 60fps). Prueba la demo instantánea en tu navegador y canjea un código de Google Play en 1 toque sin compartir tu correo.",
       h2: "Únete en 10 segundos.<br/>Mantenlo por 14 días.",
       step1: "🚀 Paso 1: Canjear en 1 Toque en Google Play ↗",
       intent: "📱 ¿Abierto en Telegram/FB? Abrir App Play Store ↗",
       step2: "📲 Paso 2: Confirmar Prueba Cerrada e Instalar ↗",
-      bkp: "⚡ ¿Código usado? Cambiar y Abrir Pase de Respaldo ↗"
+      bkp: "⚡ ¿Código usado? Cambiar y Abrir Pase de Respaldo ↗",
+      swapBtn: "📋 Copiar Respuesta de Intercambio",
+      swapReply: "¡Listo! Me uní e instalé Vela Mini Games v0.5.3 (com.vela.arcade) — la mantendré activa los 14+ días. Aquí tienes mi Google Group + enlace de prueba:"
     },
     fr: {
+      eyebrow: "✦ TEST FERMÉ GOOGLE PLAY · 12+ TESTEURS PENDANT 14 JOURS",
+      ctaInvite: "🚀 Obtenir le Pass Google Play en 1 clic",
+      ctaDemo: "▶ Essayer la Démo 15s Ici",
+      intro: "3 mini-jeux hors-ligne légers (10.6 Mo, 60fps). Essayez l'aperçu navigateur puis activez votre code Google Play en 1 clic — aucun e-mail requis !",
       h2: "Rejoignez en 10 secondes.<br/>Gardez-le 14 jours.",
       step1: "🚀 Étape 1 : Activer en 1 clic sur Google Play ↗",
       intent: "📱 Ouvert dans Telegram/FB ? Ouvrir l'app Play Store ↗",
       step2: "📲 Étape 2 : Confirmer le Test Fermé & Installer ↗",
-      bkp: "⚡ Code déjà utilisé ? Prendre un code de secours en 1 clic ↗"
+      bkp: "⚡ Code déjà utilisé ? Prendre un code de secours en 1 clic ↗",
+      swapBtn: "📋 Copier la Réponse d'Échange",
+      swapReply: "C'est fait ! J'ai rejoint et installé Vela Mini Games v0.5.3 (com.vela.arcade) pour les 14+ jours. Voici mon lien Google Group + Test Play :"
     },
     ar: {
+      eyebrow: "✦ الاختبار المغلق لـ GOOGLE PLAY · مطلوب 12+ مختبر لمدة 14 يوماً",
+      ctaInvite: "🚀 احصل على رمز Google Play بنقرة واحدة",
+      ctaDemo: "▶ جرّب اللعبة الآن في المتصفح",
+      intro: "3 ألعاب خفيفة بدون إنترنت (10.6 ميجابايت، 60 إطاراً). جرّبها في المتصفح ثم احصل على رمز دعوة Google Play فوري بنقرة واحدة دون الحاجة لكتابة بريدك الإلكتروني!",
       h2: "انضم خلال 10 ثوانٍ.<br/>احتفظ بالتطبيق 14 يوماً.",
       step1: "🚀 الخطوة 1: تفعيل رمز Google Play بنقرة واحدة ↗",
       intent: "📱 فتحته من تيليجرام؟ افتح متجر Play مباشرة ↗",
       step2: "📲 الخطوة 2: تأكيد الاختبار المغلق والتثبيت ↗",
-      bkp: "⚡ الرمز مستخدم؟ بدّل فوراً لرمز احتياطي جديد ↗"
+      bkp: "⚡ الرمز مستخدم؟ بدّل فوراً لرمز احتياطي جديد ↗",
+      swapBtn: "📋 نسخ رسالة تأكيد التبادل",
+      swapReply: "تم! انضممت وثبّت Vela Mini Games v0.5.3 (com.vela.arcade) وسأحتفظ به 14+ يوماً. إليك رابط Google Group + رابط اختبار تطبيقي:"
     },
     id: {
+      eyebrow: "✦ TES TERTUTUP GOOGLE PLAY · BUTUH 12+ PENGUJI SELAMA 14 HARI",
+      ctaInvite: "🚀 Ambil Kode Google Play 1-Ketuk",
+      ctaDemo: "▶ Coba Demo 15 Detik di Browser",
+      intro: "3 mini-game offline ringan (10.6 MB, 60fps). Coba demo instan di browser lalu klaim kode undangan Google Play 1-ketuk tanpa perlu kirim email!",
       h2: "Gabung dalam 10 detik.<br/>Simpan selama 14 hari.",
       step1: "🚀 Langkah 1: Tukar Kode 1-Ketuk di Google Play ↗",
       intent: "📱 Buka dari Telegram/FB? Paksa Buka App Play Store ↗",
       step2: "📲 Langkah 2: Konfirmasi Tes Tertutup & Instal ↗",
-      bkp: "⚡ Kode sudah dipakai? Ganti & Buka Kode Cadangan Baru ↗"
+      bkp: "⚡ Kode sudah dipakai? Ganti & Buka Kode Cadangan Baru ↗",
+      swapBtn: "📋 Salin Balasan Tukar Tes",
+      swapReply: "Selesai! Sudah gabung & instal Vela Mini Games v0.5.3 (com.vela.arcade) untuk 14+ hari. Ini link Google Group + tes Google Play aplikasiku:"
     },
     tr: {
+      eyebrow: "✦ GOOGLE PLAY KAPALI TEST · 14 GÜN İÇİN 12+ TESTÇİ GEREKLİ",
+      ctaInvite: "🚀 Tek Tıkla Google Play Kodu Al",
+      ctaDemo: "▶ Tarayıcıda 15sn Önizleme Oyna",
+      intro: "3 hafif çevrimdışı mini oyun (10.6 MB, 60fps). Tarayıcıda hemen dene, e-posta paylaşmadan tek tıkla Google Play davet kodunu kap ve 14 gün karşılıklı test yapalım!",
       h2: "10 saniyede katıl.<br/>14 gün cihazda tut.",
       step1: "🚀 Adım 1: Google Play'de Tek Tıkla Kodu Kullan ↗",
       intent: "📱 Telegram/FB'den mi açtın? Play Store Uygulamasını Aç ↗",
       step2: "📲 Adım 2: Kapalı Testi Onayla & İndir ↗",
-      bkp: "⚡ Kod kullanılmış mı? Tek Tıkla Yeni Yedek Koda Geç ↗"
+      bkp: "⚡ Kod kullanılmış mı? Tek Tıkla Yeni Yedek Koda Geç ↗",
+      swapBtn: "📋 14 Günlük Test Cevabını Kopyala",
+      swapReply: "Tamam! Vela Mini Games v0.5.3 (com.vela.arcade) kapalı testine katılıp yükledim, 14+ gün aktif tutacağım. İşte benim Google Grubu + Play Test linkim:"
     }
   };
+  const eyebrowEl = document.getElementById("vela-hero-eyebrow");
+  const introEl = document.getElementById("vela-hero-intro");
+  const ctaInviteEl = document.getElementById("vela-hero-cta-invite");
+  const ctaDemoEl = document.getElementById("vela-hero-cta-demo");
   const playH2 = document.querySelector("#playtest h2");
   const intentEl = document.getElementById("vela-android-intent");
   const step2El = document.getElementById("vela-step2-optin");
   const langBtns = document.querySelectorAll("[data-vlang]");
   const swapProofBtn = document.getElementById("vela-copy-swap-proof");
+  let activeLang = "en";
   if (swapProofBtn) {
     swapProofBtn.addEventListener("click", async () => {
-      const txt = "Done! Opted in & installed Vela Mini Games (com.vela.arcade) — keeping it active for 14+ days. Here is my Google Group + Play testing link:";
-      try { await navigator.clipboard.writeText(txt); swapProofBtn.textContent = "✓ Copied Swap Reply!"; setTimeout(() => { swapProofBtn.textContent = "📋 Copy 14-Day Swap Reply"; }, 2200); } catch (_) {}
+      const pack = I18N[activeLang] || I18N.en;
+      try { await navigator.clipboard.writeText(pack.swapReply); swapProofBtn.textContent = "✓ Copied!"; setTimeout(() => { swapProofBtn.textContent = pack.swapBtn; }, 2200); } catch (_) {}
     });
   }
   function applyLang(lc) {
-    const pack = I18N[lc] || I18N.en;
+    activeLang = I18N[lc] ? lc : "en";
+    const pack = I18N[activeLang];
+    document.documentElement.lang = activeLang;
+    document.documentElement.dir = (activeLang === "ar") ? "rtl" : "ltr";
+    if (eyebrowEl) eyebrowEl.textContent = pack.eyebrow;
+    if (introEl) introEl.textContent = pack.intro;
+    if (ctaInviteEl) ctaInviteEl.textContent = pack.ctaInvite;
+    if (ctaDemoEl) ctaDemoEl.textContent = pack.ctaDemo;
     if (playH2) playH2.innerHTML = pack.h2;
     if (oneTap) oneTap.textContent = pack.step1;
     if (intentEl) intentEl.textContent = pack.intent;
     if (step2El) step2El.textContent = pack.step2;
     if (bkpBtn) bkpBtn.textContent = pack.bkp;
+    if (swapProofBtn) swapProofBtn.textContent = pack.swapBtn;
     langBtns.forEach(b => {
-      const active = b.getAttribute("data-vlang") === lc;
+      const active = b.getAttribute("data-vlang") === activeLang;
       b.style.background = active ? "#7050db" : "transparent";
       b.style.color = active ? "#fff" : "#5939c6";
     });
