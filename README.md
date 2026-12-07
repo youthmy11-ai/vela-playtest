@@ -4,11 +4,22 @@
 [![Play Browser Demo](https://img.shields.io/badge/HTML5_Preview-Play_3_Mini--Games_Now-19a97c?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/#try-now)
 [![Privacy Policy](https://img.shields.io/badge/Privacy_Policy-Verified_HTTPS-2563eb?style=for-the-badge)](https://youthmy11-ai.github.io/privacy/vela/)
 
-**Vela Mini Games** (`com.vela.arcade`) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into an **8.8 MB** native Android download (`Android 8.0+` / API 26–36):
+**Vela Mini Games v0.5.3** (`com.vela.arcade`, Build 9) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into a **10.6 MB** native Android download (`Android 8.0+` / API 26–36, 16 KB aligned, 100% passing unit tests):
 
 1. **Rhythm Ring** — Tap right as the glowing spark enters the golden arc while tempo accelerates.
 2. **Bloom Grid** — Plant vibrant blossoms and connect 4+ matching colors to clear garden space.
-3. **Star Drift** — Glide smoothly across a starry sky, gather golden stars, and weave past red hazards.
+3. **Star Drift** — Glide smoothly across a starry sky, gather golden stars (with crisp haptic feedback in `v0.5.3`), and weave past red hazards.
+
+> ✨ **Latest Closed-Beta Update (`v0.5.3` · `versionCode 9`):** Added offline **Daily Play Streak** & **Total Runs** home banner counter, celebratory golden **`NEW BEST!`** badge on Game Over, Star Drift tactile haptic feedback, and verified in-app HTTPS Privacy Policy link (`https://youthmy11-ai.github.io/privacy/vela/`).
+
+---
+
+## 🛠️ New Free Zero-Upload Browser Tools for Android Developers
+
+- 🔬 **[Android 16 KB ELF Page-Size Alignment & AAB Inspector](https://youthmy11-ai.github.io/android-studio/android-16kb-elf-aab-inspector.html)** — Drag-and-drop any `.aab`, `.apk`, or `.so` locally in your browser (`0` uploads) to verify `PT_LOAD p_align >= 0x4000`.
+- 📝 **[Google Play Closed Testing Release Notes Studio (<500 Chars)](https://youthmy11-ai.github.io/android-studio/google-play-closed-testing-release-notes-studio.html)** — Draft compliant EN/VI XML What's New notes for mid-cycle closed testing updates.
+- 📋 **[Google Play Production Access Questionnaire Studio](https://youthmy11-ai.github.io/android-studio/google-play-production-access-questionnaire-studio.html)** — Prepare evidence-backed answers for Day-14 Production approval.
+- 🔥 **[Lucci PaperKit True Pixel-Burn Redaction Lab](https://youthmy11-ai.github.io/android-studio/paperkit-pixel-burn-redaction-lab.html)** · 📷 **[PhotoKit Play Store Cropper](https://youthmy11-ai.github.io/android-studio/photokit-offline-image-compressor-cropper.html)** · 💼 **[JobPocket Profit Ledger](https://youthmy11-ai.github.io/android-studio/jobpocket-offline-profit-margin-estimator.html)** · 🥫 **[Daylarder Pantry Tracker](https://youthmy11-ai.github.io/android-studio/daylarder-offline-pantry-expiry-tracker.html)**
 
 ---
 
