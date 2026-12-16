@@ -155,6 +155,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/be-pulse-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.aistudio.ritmo.vrkahu
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · Fellow rhythm-game 14-day active swap.
+41. **RIPley** (`com.barelybooting.rip`) — by `@BarelyBooting` ([GitHub #30](https://github.com/BarelyBooting/ripley/issues/30))
+    - **Google Group:** https://groups.google.com/g/ripley-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.barelybooting.rip
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+42. **LatentJam** (`io.github.nikitasud.latentjam.kmp`) — by `@Nikita-sud` ([GitHub #30](https://github.com/Nikita-sud/latentjam/issues/30))
+    - **Google Group:** https://groups.google.com/g/latentjam-test ([Thread](https://groups.google.com/g/latentjam-test/c/9f65VSJE3Lw))
+    - **Play Opt-In:** https://play.google.com/apps/testing/io.github.nikitasud.latentjam.kmp
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
