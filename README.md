@@ -2,6 +2,7 @@
 
 [![Live Playtest & 1-Tap Invite](https://img.shields.io/badge/Google_Play_Beta-1--Tap_Free_Invite_Code-7050db?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/)
 [![Play Browser Demo](https://img.shields.io/badge/HTML5_Preview-Play_3_Mini--Games_Now-19a97c?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/#try-now)
+[![1-Tap Telegram Swap](https://img.shields.io/badge/Telegram_14--Day_Swap-DM_%40good6581-0284c7?style=for-the-badge)](https://t.me/good6581)
 [![Privacy Policy](https://img.shields.io/badge/Privacy_Policy-Verified_HTTPS-2563eb?style=for-the-badge)](https://youthmy11-ai.github.io/privacy/vela/)
 
 **Vela Mini Games v0.5.4** (`com.vela.arcade`, Build 10) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into a **10.6 MB** native Android download (`Android 8.0+` / API 26–36, 16 KB aligned, Android 16 Large-Screen/Tablet unlocked, 100% passing unit tests, 100% official Google Play Store download):
@@ -43,7 +44,7 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 
 ## 🤝 Mutual 14-Day Android Closed Testing & Bug Reports
 
-- **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review issues hourly and keep mutual playtest builds installed for the full 14+ days!
+- **Fellow Indie Android Developers:** Recruiting your own 12 testers for Google Play Production? Install **Vela Mini Games** via the 1-Tap portal above, then either **[1-Tap DM your screenshot + app link on Telegram (`@good6581`)](https://t.me/good6581)** or **[open a Playtest Feedback / Mutual Test Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=playtest_feedback.md)** with your device model, a quick UX note, and your Google Group + Google Play testing link—we review messages 24/7 and keep mutual playtest builds installed for the full 14+ days! See our **[Verified Active 14-Day Partner Roster (`PARTNERS_14DAY_ACTIVE.md`)](./PARTNERS_14DAY_ACTIVE.md)**.
 - **Play More Instant Web Demos (Zero Install):**
   - 🕹️ **[Arcade Hall (10 Games: Daily Tiles 15-Puzzle, Merry Paddle Rally, Glimpollen, Chimp Reflex Matrix, Orbit Gravity Golf, Brick Synth Combo, Simon Melody Memory , Vector Asteroid Drift , Lunar Thruster Lander & Neon Snake Synth)](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)**
   - 🧩 **[Puzzle Lab (14 Modes: KnotPop, Prism Mirror Beam, Safe-Start Minesweeper, Nonogram, Mini-Sudoku, 8-Queens Chess, 2048 Merge Vault, Tower of Hanoi, Gomoku 5-in-a-Row AI, Sokoban Crate Push, Lights-Out GF(2) Matrix , Reversi 8×8 Corner AI , Connect-Four Alpha-Beta AI & Mancala Kalah AI)](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)**
