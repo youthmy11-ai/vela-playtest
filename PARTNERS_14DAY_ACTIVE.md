@@ -40,7 +40,7 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
 11. **Shamil** (`com.shamil.app2026`) — by `@Shamilhub`
     - **Google Group:** https://groups.google.com/g/Shamil-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.shamil.app2026
-    - **Status:** Active 14-day mutual partner (dedicated pass allocated).
+    - **Status:** 2 device screenshots verified via dedicated Google Play pass · Active 14-day retention.
 
 ---
 
