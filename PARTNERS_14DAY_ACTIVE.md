@@ -53,6 +53,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
 15. **OwnNotes** (`com.nkshub.nextcloudnotes`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/d6f9675d-3ed1-4464-901a-cc5d10de8cd8)
     - **Google Group:** https://groups.google.com/g/test-das
     - **Play Opt-In:** https://play.google.com/apps/testing/com.nkshub.nextcloudnotes
+16. **ISO Audit Wizard** (`de.khansari.isoauditwizard`) — by `@Mahdiyarkhansari`
+    - **Google Group:** https://groups.google.com/g/app-test-khansari
+    - **Play Opt-In:** https://play.google.com/apps/testing/de.khansari.isoauditwizard
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+17. **3D Cube Puzzle** (`com.cheklab.cubepuzzle3d`) — by `@temkachkl`
+    - **Google Group:** https://groups.google.com/g/rubiks-cube-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.cheklab.cubepuzzle3d
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+18. **TallyTable** (`com.uygulama.tallytable`) — by `@Savkliyildiz`
+    - **Google Group:** https://groups.google.com/g/tallytable-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.uygulama.tallytable
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+19. **Handball Scoreboard & Stats** (`com.marcadordeportivo.balonmano`) — by `@Rob_carri`
+    - **Google Group:** https://groups.google.com/g/testers-android-espanol
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.marcadordeportivo.balonmano
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
