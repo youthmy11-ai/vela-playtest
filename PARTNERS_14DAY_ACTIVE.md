@@ -303,6 +303,30 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/anonimkatest
     - **Play Opt-In:** https://play.google.com/apps/testing/com.anonimka.android
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+78. **Water Sort Puzzle - Sort Color** (`com.shravasdigital.watersort`) — by `@ShravasDigital`
+    - **Google Group:** https://groups.google.com/g/shravasdigital
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.shravasdigital.watersort
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+79. **BST BOSS** (`studio.ai.bst_boss.twa`) — by `Jyo`
+    - **Google Group:** https://groups.google.com/g/bst-boss
+    - **Play Opt-In:** https://play.google.com/apps/testing/studio.ai.bst_boss.twa
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+80. **Ruby Land: Mobile RPG** (`com.rubyland.game`) — by `Hasan`
+    - **Google Group:** https://groups.google.com/g/testers-community
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.rubyland.game
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+81. **Obolia: Coin Value Scanner** (`com.asadbek.obolia`) — by `@asadbek_akmalov`
+    - **Google Group:** https://groups.google.com/g/asadbek-apps-testers ([Thread](https://groups.google.com/g/asadbek-apps-testers/c/Qp6Lwcbtd4g))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.asadbek.obolia
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+82. **DingDong Arcade: Games** (`com.dingdongarcade.games`) — by `성현`
+    - **Google Group:** https://groups.google.com/g/dingdongarcade-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.dingdongarcade.games
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+83. **Schema** (`cx.schema`) — by `@lanbird`
+    - **Google Group:** https://groups.google.com/g/schema-testers ([Thread](https://groups.google.com/g/schema-testers/c/KFGroCOrPnU))
+    - **Play Opt-In:** https://play.google.com/apps/testing/cx.schema
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
