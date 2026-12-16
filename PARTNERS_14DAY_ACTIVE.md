@@ -163,6 +163,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/latentjam-test ([Thread](https://groups.google.com/g/latentjam-test/c/9f65VSJE3Lw))
     - **Play Opt-In:** https://play.google.com/apps/testing/io.github.nikitasud.latentjam.kmp
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+43. **Taiko Controller** (`jp.romani.taikocontroller.user`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/2c5c035d-1c14-468f-bb7a-8f125bf599ad)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/jp.romani.taikocontroller.user
+    - **Status:** TestDaş pool joined & Google Play Opt-In confirmed (`You are a tester ✓`).
+44. **Yanetki** (`com.yanetki.yanetki`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/34a691f9-9fb6-442a-8b11-3439471640e3)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.yanetki.yanetki
+    - **Status:** TestDaş pool joined & Google Play Opt-In confirmed (`You are a tester ✓`).
+45. **KiloDoz** (`com.kilodoz.app`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/d07d0931-f946-46dd-a534-996b3b2e4b99)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.kilodoz.app
+    - **Status:** TestDaş pool joined & Google Play Opt-In confirmed (`You are a tester ✓`).
 
 ---
 
