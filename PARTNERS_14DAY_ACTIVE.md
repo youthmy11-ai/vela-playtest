@@ -239,10 +239,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/iq-cards-game
     - **Play Opt-In:** https://play.google.com/apps/testing/com.pointgaming.iqcards
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
-62. **EsseMAIL Client** (`info.essenet.essemail`) — by `@Simo240375`
+62. **EsseMAIL Client** (`info.essenet.essemail`) — by `Simone` (`@Simo240375`)
     - **Google Group:** https://groups.google.com/g/essemail ([Thread](https://groups.google.com/g/essemail/c/mkR-iFAM0BE))
     - **Play Opt-In:** https://play.google.com/apps/testing/info.essenet.essemail
-    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+    - **Status:** Physical device screenshot verified via Google Play pass `SEECWSW03YR1LU0FD26MBVU` · Google Play Opt-In confirmed (`You are a tester ✓`) · Active 14-day retention.
 63. **GPS Land Measure** (`com.nicehave.gpslandmeasure`) — by `@HameyC`
     - **Google Group:** https://groups.google.com/g/gps-app-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.nicehave.gpslandmeasure
@@ -250,6 +250,34 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
 64. **Shapedle: Daily Drawing Game** (`com.nilbasora.shapedle`) — by `@Nilaso`
     - **Google Group:** https://groups.google.com/g/developers-community-official
     - **Play Opt-In:** https://play.google.com/apps/testing/com.nilbasora.shapedle
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+65. **TEVHİD YOLCULUĞU** (`com.tevhid.yolculugu`) — by `@Tevhidmedya01`
+    - **Google Group:** https://groups.google.com/g/developers-community-official
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.tevhid.yolculugu
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+66. **Shemach ሸማች** (`et.shemach.app`) — by `@Muhammed_Essa`
+    - **Google Group:** https://groups.google.com/g/developers-community-official
+    - **Play Opt-In:** https://play.google.com/apps/testing/et.shemach.app
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+67. **Sceau** (`io.github.mgdx.sceau`) — by `@mgdx` ([GitHub #5](https://github.com/mgdx/Sceau/issues/5))
+    - **Google Group:** https://groups.google.com/g/sceau-tester
+    - **Play Opt-In:** https://play.google.com/apps/testing/io.github.mgdx.sceau
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+68. **Kestrel: Linux Desktop** (`app.kestrel.linux.play`) — by `@tuanpham-dev` ([GitHub #1](https://github.com/tuanpham-dev/kestrel/issues/1))
+    - **Google Group:** https://groups.google.com/g/kestrel-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/app.kestrel.linux.play
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+69. **MintMail** (`com.mintmail.client`) — by `@AttriApps` ([GitHub #1](https://github.com/AttriApps/mint-mail-/issues/1))
+    - **Google Group:** https://groups.google.com/g/attrig ([Thread](https://groups.google.com/g/attrig/c/drSHekBbbek))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.mintmail.client
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+70. **ASNOVA CAT - Try Out SKD CPNS** (`com.asnova.cat`) — by `@Ijan507`
+    - **Google Group:** https://groups.google.com/g/developers-community-official
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.asnova.cat
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+71. **Cycle Harmony** (`app.cycleharmony`) — by `@mila_kynceva`
+    - **Google Group:** https://groups.google.com/g/testimgoogleplay
+    - **Play Opt-In:** https://play.google.com/apps/testing/app.cycleharmony
     - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
