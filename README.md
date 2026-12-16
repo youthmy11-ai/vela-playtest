@@ -4,13 +4,13 @@
 [![Play Browser Demo](https://img.shields.io/badge/HTML5_Preview-Play_3_Mini--Games_Now-19a97c?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/#try-now)
 [![Privacy Policy](https://img.shields.io/badge/Privacy_Policy-Verified_HTTPS-2563eb?style=for-the-badge)](https://youthmy11-ai.github.io/privacy/vela/)
 
-**Vela Mini Games v0.5.3** (`com.vela.arcade`, Build 9) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into a **10.6 MB** native Android download (`Android 8.0+` / API 26–36, 16 KB aligned, 100% passing unit tests):
+**Vela Mini Games v0.5.4** (`com.vela.arcade`, Build 10) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into a **10.6 MB** native Android download (`Android 8.0+` / API 26–36, 16 KB aligned, Android 16 Large-Screen/Tablet unlocked, 100% passing unit tests, 100% official Google Play Store download):
 
-1. **Rhythm Ring** — Tap right as the glowing spark enters the golden arc while tempo accelerates.
-2. **Bloom Grid** — Plant vibrant blossoms and connect 4+ matching colors to clear garden space.
-3. **Star Drift** — Glide smoothly across a starry sky, gather golden stars (with crisp haptic feedback in `v0.5.3`), and weave past red hazards.
+1. **Rhythm Ring v2** — Hit the golden arc as tempo accelerates; nail dead-center **Bullseye (`+15`)**, ignite **`2× Overdrive Fever`** at `5+` streak with rising pitch audio, and recover `+1` shield every `12` consecutive hits.
+2. **Bloom Grid** — Plant vibrant blossoms and connect 4+ matching colors to trigger chain clears across the garden board.
+3. **Star Drift v2** — Instant-touch glide across a starry sky with **`1×..4×` combo multiplier**, **Golden Comets (`+25×`)**, **5s Star Magnet**, **Aegis Shield**, near-miss **`GRAZE +15`** bonuses, and crisp haptic feedback.
 
-> ✨ **Latest Closed-Beta Update (`v0.5.3` · `versionCode 9`):** Added offline **Daily Play Streak** & **Total Runs** home banner counter, celebratory golden **`NEW BEST!`** badge on Game Over, Star Drift tactile haptic feedback, and verified in-app HTTPS Privacy Policy link (`https://youthmy11-ai.github.io/privacy/vela/`).
+> ✨ **Latest Closed-Beta Update (`v0.5.4` · `versionCode 10` — Shipped from Real Tester Feedback):** Directly upgraded **Rhythm Ring v2** (Bullseye, `2× Fever`, streak-12 shield heal) & **Star Drift v2** (`4×` multiplier, Comets, Magnet, Aegis Shield, `GRAZE +15`) based on tester gameplay feedback, plus unlocked full **Android 16 Large-Screen / Foldable / Landscape** resizability alongside Daily Play Streak, Total Runs & verified in-app HTTPS Privacy Policy (`https://youthmy11-ai.github.io/privacy/vela/`).
 
 ---
 
