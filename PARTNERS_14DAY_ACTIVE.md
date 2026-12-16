@@ -41,9 +41,21 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/Shamil-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.shamil.app2026
     - **Status:** 2 device screenshots verified via dedicated Google Play pass · Active 14-day retention.
+12. **FetchKosh: Download Manager** (`com.kosh.fetchkosh`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/3e83f456-ecf7-4fa1-a2d3-59752f063d4e)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.kosh.fetchkosh
+13. **PrintKosh** (`com.printkosh.app`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/30e5ef5b-ebcc-4c06-920f-2a1dee2c6646)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.printkosh.app
+14. **Skyline Empire: Contractor** (`com.skylineempire.game`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/33807610-5b50-445b-bba0-c0665c16d93a)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.skylineempire.game
+15. **OwnNotes** (`com.nkshub.nextcloudnotes`) — via [TestDaş 12-Tester Pool](https://testdas.com/en/apps/d6f9675d-3ed1-4464-901a-cc5d10de8cd8)
+    - **Google Group:** https://groups.google.com/g/test-das
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.nkshub.nextcloudnotes
 
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
 1. Claim a free **1-Tap Google Play Pass** (tap **Step 1 Redeem Code** first, then **Step 2 Install**): https://youthmy11-ai.github.io/vela-playtest/
-2. Send your screenshot + your app's Google Group & Play opt-in link via **[1-Tap Telegram DM](https://t.me/good6581)** or open a **[Mutual 14-Day Swap Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new)**!
+2. Send your screenshot + your app's Google Group & Play opt-in link via **[1-Tap Telegram DM](https://t.me/good6581)**, join our **[TestDaş 12-Tester Pool Listing](https://testdas.com/en/apps/dff1e493-1702-4b29-ac7e-40bd9724fb96)** / **[9neet Board (#14907)](https://www.9neet.com/android-closed-testing/?ctb_app=14907)**, or open a **[Mutual 14-Day Swap Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new)**!
