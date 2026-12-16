@@ -7,9 +7,13 @@
   const copy = document.getElementById('vela-copy');
   const another = document.getElementById('vela-another');
   const oneTap = document.getElementById('vela-one-tap-redeem');
+  const directRedeemEl = document.getElementById('vela-direct-redeem-url');
+  const copyDirectBtn = document.getElementById('vela-copy-direct-urls');
   const qrBox = document.getElementById('vela-qr-svg');
   const status = document.getElementById('vela-code-status');
   const storageKey = 'vela-invitation-v054';
+  // Reserve pool[65..98] (34 codes) exclusively for 1-on-1 DM / 9neet / GitHub partners so public visitors never collide
+  const publicPool = pool.slice(0, 65);
 
   function renderQrSvg(code) {
     if (!qrBox || !qrPacked[code]) return;
@@ -35,6 +39,10 @@
     if (oneTap) {
       oneTap.href = redeemUrl;
     }
+    if (directRedeemEl) {
+      directRedeemEl.href = redeemUrl;
+      directRedeemEl.textContent = redeemUrl;
+    }
     const intentBtn = document.getElementById('vela-android-intent');
     if (intentBtn) {
       const isAndroid = /android/i.test(navigator.userAgent || '');
@@ -45,26 +53,46 @@
     renderQrSvg(code);
   }
 
-  if (field && copy && another && status && Array.isArray(pool) && pool.length) {
+  if (copyDirectBtn && field) {
+    copyDirectBtn.addEventListener('click', async () => {
+      const c = field.value || publicPool[0];
+      const txt = [
+        '1) Redeem Google Play Pass: https://play.google.com/redeem?code=' + c,
+        '2) Opt-In Closed Testing: https://play.google.com/apps/testing/com.vela.arcade',
+        '3) Install on Google Play: https://play.google.com/store/apps/details?id=com.vela.arcade'
+      ].join('\n');
+      try {
+        await navigator.clipboard.writeText(txt);
+        copyDirectBtn.textContent = '✓ Copied 3 Official Links!';
+        setTimeout(() => { copyDirectBtn.textContent = '📋 Copy Direct URLs'; }, 2200);
+      } catch (_) {}
+    });
+  }
+
+  if (field && copy && another && status && Array.isArray(publicPool) && publicPool.length) {
     if (field.dataset.initialized !== 'true') {
       field.dataset.initialized = 'true';
       let state = { code: '', shown: [] };
+      const urlCode = (new URLSearchParams(location.search).get('code') || '').trim().toUpperCase();
       try {
         const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
         if (saved && Array.isArray(saved.shown)) {
-          state.shown = saved.shown.filter(c => pool.includes(c));
-          if (pool.includes(saved.code)) state.code = saved.code;
+          state.shown = saved.shown.filter(c => publicPool.includes(c));
+          if (publicPool.includes(saved.code)) state.code = saved.code;
         }
       } catch (_) {}
+      if (urlCode && /^[A-Z0-9]{20,26}$/.test(urlCode)) {
+        state.code = urlCode;
+      }
 
       const persist = () => {
         try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
       };
 
       const choose = () => {
-        const candidates = pool.filter(c => !state.shown.includes(c));
+        const candidates = publicPool.filter(c => !state.shown.includes(c));
         if (!candidates.length) {
-          status.textContent = 'Every code in this batch has been shown in this browser. Resetting pool so you can retry.';
+          status.textContent = 'Every code in this public batch has been shown in this browser. Resetting pool so you can retry.';
           state.shown = [];
           return choose();
         }
@@ -76,13 +104,13 @@
         } else {
           rnd = Math.floor(Math.random() * 100000);
         }
-        // Uniform full-pool cryptographic selection across all remaining unshown codes
+        // Uniform cryptographic selection across publicPool[0..64] (protecting reserved 1-on-1 DM codes [65..98])
         const choice = rnd % candidates.length;
         state.code = candidates[choice];
         state.shown.push(state.code);
         field.value = state.code;
         syncLinks(state.code);
-        status.textContent = 'Ready! Tap "1-Tap Redeem in Google Play" below (code auto-fills in Play Store).';
+        status.textContent = 'Ready! Tap "1-Tap Redeem in Google Play" or the direct play.google.com link below.';
         persist();
       };
 

@@ -37,6 +37,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
 10. **Danai** (`iq.danai.app`) — by `@b9m97`
     - **Google Group:** https://groups.google.com/g/danai-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/iq.danai.app
+11. **Shamil** (`com.shamil.app2026`) — by `@Shamilhub`
+    - **Google Group:** https://groups.google.com/g/Shamil-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.shamil.app2026
+    - **Status:** Active 14-day mutual partner (dedicated pass allocated).
 
 ---
 
