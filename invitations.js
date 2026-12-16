@@ -125,11 +125,12 @@
   let score = 0;
   let best = { rhythm: 0, bloom: 0, drift: 0 };
 
-  // Mode 1: Rhythm Ring state
+  // Mode 1: Rhythm Ring state (v0.5.4 Bullseye + 2x Fever)
   let ringAngle = 0;
   let targetArc = 1.1;
   let ringSpeed = 0.042;
   let ringFlash = 0;
+  let ringStreak = 0;
 
   // Mode 2: Bloom Grid 5x5 state
   const bloomColors = ['#ff5fa2', '#3ad29f', '#6b8aff', '#ffb545'];
@@ -145,11 +146,14 @@
   }
   seedBloom();
 
-  // Mode 3: Star Drift state
+  // Mode 3: Star Drift state (v0.5.4 Comets, Magnet, Aegis Shield & Graze)
   let shipX = 180;
   let stars = [];
   let sparks = [];
   let frameTick = 0;
+  let driftMagnet = 0;
+  let driftShield = false;
+  let driftChain = 0;
 
   function updateHud(msg) {
     if (score > best[mode]) best[mode] = score;
@@ -167,7 +171,8 @@
     });
     if (m === 'rhythm') {
       ringSpeed = 0.042;
-      updateHud('Tap inside the canvas right when the cyan orb enters the golden arc!');
+      ringStreak = 0;
+      updateHud('Tap on the arc — hit the bright Bullseye core for PERFECT & 5-streak 2× FEVER!');
     } else if (m === 'bloom') {
       seedBloom();
       updateHud('Tap any empty tile to plant the next flower. Connect 4 matching blooms in a row!');
@@ -175,7 +180,10 @@
       stars = [];
       sparks = [];
       shipX = 180;
-      updateHud('Drag or move across the sky to collect gold stars and dodge red sparks!');
+      driftMagnet = 0;
+      driftShield = false;
+      driftChain = 0;
+      updateHud('Drag to catch Stars, Comets, Magnet & Shield orbs — graze red sparks for +10!');
     }
   }
 
@@ -191,16 +199,23 @@
       let diff = Math.abs(normAngle(ringAngle) - normAngle(targetArc));
       if (diff > Math.PI) diff = Math.PI * 2 - diff;
       if (diff <= 0.42) {
-        score += 1;
+        const bull = diff <= 0.14;
+        ringStreak += 1;
+        const fever = ringStreak >= 5 ? 2 : 1;
+        const pts = (bull ? 3 : 1) * fever;
+        score += pts;
         ringSpeed = Math.min(0.11, ringSpeed + 0.004);
         targetArc = normAngle(targetArc + 1.4 + Math.random() * 2.2);
         ringFlash = 12;
-        updateHud(score >= 5 ? 'Awesome combo! Grab your free Android invite below for full sound & levels!' : 'Perfect timing! Keep the streak going!');
+        updateHud(bull
+          ? (fever === 2 ? `🔥 FEVER BULLSEYE +${pts}! Install full Android v0.5.4 below!` : `🎯 BULLSEYE PERFECT +${pts}! Streak ${ringStreak}`)
+          : (fever === 2 ? `🔥 2× FEVER HIT +${pts}! Streak ${ringStreak}` : `Hit +${pts}! Aim center for Bullseye!`));
       } else {
         score = 0;
+        ringStreak = 0;
         ringSpeed = 0.042;
         ringFlash = -10;
-        updateHud('Missed the golden arc — streak reset! Tap again on the beat.');
+        updateHud('Missed the arc — streak reset! Tap again on the beat.');
       }
     } else if (mode === 'bloom') {
       const padX = 30, padY = 65, cell = 60;
@@ -285,26 +300,34 @@
       ctx.arc(cx, cy, rad, 0, Math.PI * 2);
       ctx.stroke();
 
-      // Golden target zone
+      // Golden target zone + white-gold Bullseye core
       ctx.lineWidth = 16;
-      ctx.strokeStyle = '#ffd15c';
+      ctx.strokeStyle = ringStreak >= 5 ? '#ff78c8' : '#3fe0b5';
       ctx.lineCap = 'round';
       ctx.beginPath();
       ctx.arc(cx, cy, rad, targetArc - 0.36, targetArc + 0.36);
       ctx.stroke();
 
+      ctx.lineWidth = 18;
+      ctx.strokeStyle = '#ffd15c';
+      ctx.beginPath();
+      ctx.arc(cx, cy, rad, targetArc - 0.13, targetArc + 0.13);
+      ctx.stroke();
+
       // Moving spark
       const sx = cx + Math.cos(ringAngle) * rad;
       const sy = cy + Math.sin(ringAngle) * rad;
-      ctx.fillStyle = '#62f5df';
+      ctx.fillStyle = '#ffffff';
       ctx.beginPath();
       ctx.arc(sx, sy, 12, 0, Math.PI * 2);
       ctx.fill();
 
-      ctx.fillStyle = '#f5f2ff';
+      ctx.fillStyle = ringStreak >= 5 ? '#ffd15c' : '#f5f2ff';
       ctx.font = 'bold 26px system-ui, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(String(score), cx, cy + 9);
+      ctx.fillText(String(score), cx, cy + 4);
+      ctx.font = 'bold 11px system-ui, sans-serif';
+      ctx.fillText(ringStreak >= 5 ? '🔥 FEVER ×2' : `STREAK ${ringStreak}`, cx, cy + 24);
     } else if (mode === 'bloom') {
       ctx.fillStyle = '#cfc7ee';
       ctx.font = 'bold 13px system-ui, sans-serif';
@@ -335,18 +358,30 @@
         }
       }
     } else {
-      if (frameTick % 26 === 0) stars.push({ x: 24 + Math.random() * 312, y: -10, s: 3.1 });
-      if (frameTick % 22 === 0) sparks.push({ x: 24 + Math.random() * 312, y: -10, s: 4.1 });
+      if (driftMagnet > 0) driftMagnet--;
+      if (frameTick % 24 === 0) {
+        const r = Math.random();
+        const kind = r < 0.10 ? 'shield' : (r < 0.22 ? 'magnet' : (r < 0.42 ? 'comet' : 'star'));
+        stars.push({ x: 24 + Math.random() * 312, y: -10, s: kind === 'comet' ? 4.4 : 3.1, kind });
+      }
+      if (frameTick % 22 === 0) sparks.push({ x: 24 + Math.random() * 312, y: -10, s: 4.1, grazed: false });
 
-      ctx.fillStyle = '#ffd15c';
       stars = stars.filter(st => {
+        if (driftMagnet > 0 && st.y > 120 && Math.abs(shipX - st.x) < 170) {
+          st.x += Math.sign(shipX - st.x) * 3.8;
+        }
         st.y += st.s;
+        ctx.fillStyle = st.kind === 'comet' ? '#45f5da' : (st.kind === 'magnet' ? '#34d399' : (st.kind === 'shield' ? '#b495ff' : '#ffd15c'));
         ctx.beginPath();
-        ctx.arc(st.x, st.y, 8, 0, Math.PI * 2);
+        ctx.arc(st.x, st.y, st.kind === 'comet' ? 10 : 8, 0, Math.PI * 2);
         ctx.fill();
-        if (Math.hypot(st.x - shipX, st.y - 342) < 24) {
-          score += 5;
-          updateHud('Star collected! Keep gliding!');
+        if (Math.hypot(st.x - shipX, st.y - 342) < 25) {
+          driftChain++;
+          const mult = 1 + Math.min(3, Math.floor(driftChain / 4));
+          if (st.kind === 'magnet') { driftMagnet = 240; score += 10 * mult; updateHud(`🧲 Magnet Field active! Chain ×${mult}`); }
+          else if (st.kind === 'shield') { driftShield = true; score += 12 * mult; updateHud(`🛡️ Aegis Shield ready! Chain ×${mult}`); }
+          else if (st.kind === 'comet') { score += 15 * mult; updateHud(`☄️ Comet +${15 * mult}! Chain ×${mult}`); }
+          else { score += 5 * mult; updateHud(`★ Star +${5 * mult} · Chain ×${mult}`); }
           return false;
         }
         return st.y < 412;
@@ -358,13 +393,39 @@
         ctx.beginPath();
         ctx.arc(sp.x, sp.y, 7, 0, Math.PI * 2);
         ctx.fill();
-        if (Math.hypot(sp.x - shipX, sp.y - 342) < 20) {
-          score = 0;
-          updateHud('Hit a red spark! Score reset — dodge the red orbs!');
+        const dist = Math.hypot(sp.x - shipX, sp.y - 342);
+        if (dist < 20) {
+          if (driftShield) {
+            driftShield = false;
+            updateHud('🛡️ Aegis Shield absorbed the hit! Chain preserved!');
+          } else {
+            score = 0;
+            driftChain = 0;
+            updateHud('Hit a red spark! Dodge closely for +10 GRAZE or grab Shield orbs!');
+          }
           return false;
+        } else if (!sp.grazed && dist < 38 && Math.abs(sp.y - 342) < 16) {
+          sp.grazed = true;
+          score += 10;
+          updateHud('⚡ NEAR-MISS GRAZE +10!');
         }
         return sp.y < 412;
       });
+
+      if (driftMagnet > 0) {
+        ctx.strokeStyle = 'rgba(69,245,218,0.45)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(shipX, 342, 38, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      if (driftShield) {
+        ctx.strokeStyle = '#b495ff';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(shipX, 342, 26, 0, Math.PI * 2);
+        ctx.stroke();
+      }
 
       // Player glider
       ctx.fillStyle = '#75f0da';
