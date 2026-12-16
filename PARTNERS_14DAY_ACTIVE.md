@@ -347,6 +347,26 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/probadores-isla-coco-surf
     - **Play Opt-In:** https://play.google.com/apps/testing/com.noxramgames.criaturasfantasticas
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+89. **Yumoli: Chore Chart for Kids** (`com.yumoli.app`) — by `Ümit`
+    - **Google Group:** https://groups.google.com/g/yumoli-testers ([Thread](https://groups.google.com/g/yumoli-testers/c/3jAzwlhnJnI))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.yumoli.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+90. **Arqamix | أرقاميكس** (`com.Arqamix.app`) — by `KMA`
+    - **Google Group:** https://groups.google.com/g/arqamix-closed-testing ([Thread](https://groups.google.com/g/arqamix-closed-testing/c/IeXhVZQIVSE))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.Arqamix.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+91. **Derin Mavi: Balık İmparatoru** (`com.derinmavi.balik`) — by `@canyldrm13`
+    - **Google Group:** https://groups.google.com/g/derin-mavi-test
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.derinmavi.balik
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+92. **Tudo Verde: Contas a Pagar** (`app.contasemdia.controle`) — by `Thiago`
+    - **Google Group:** https://groups.google.com/g/testadores-ideiarapps
+    - **Play Opt-In:** https://play.google.com/apps/testing/app.contasemdia.controle
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+93. **Cheat Codes** (`com.sazamotkrousa.cheatcodes`) — by `Ігор`
+    - **Google Group:** https://groups.google.com/g/cheat-codes-guide-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.sazamotkrousa.cheatcodes
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 

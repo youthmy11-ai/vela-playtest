@@ -12,8 +12,9 @@
   const qrBox = document.getElementById('vela-qr-svg');
   const status = document.getElementById('vela-code-status');
   const storageKey = 'vela-invitation-v054';
-  // Reserve pool[65..98] (34 codes) exclusively for 1-on-1 DM / 9neet / GitHub partners so public visitors never collide
-  const publicPool = pool.slice(0, 65);
+  // Reserve pool[65..98] + prune redeemed codes so public web visitors always land on a fresh unredeemed Google Play pass
+  const redeemedSet = new Set(["SEECWSW03YR1LU0FD26MBVU", "NKLFW68SL97U92GF21THAH0", "PURLE7BLTS21QU16KBKET8D", "PY0TJXS4FMK8MU9XCTWR3PG"]);
+  const publicPool = pool.slice(0, 65).filter(c => !redeemedSet.has(c));
 
   function renderQrSvg(code) {
     if (!qrBox || !qrPacked[code]) return;
