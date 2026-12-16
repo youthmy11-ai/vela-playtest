@@ -175,6 +175,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/test-das
     - **Play Opt-In:** https://play.google.com/apps/testing/com.kilodoz.app
     - **Status:** TestDaş pool joined & Google Play Opt-In confirmed (`You are a tester ✓`).
+46. **BetaRally: Test Games Together** (`com.hexplaystudio.betarally`) — by `Hex Play Studio`
+    - **Google Group:** https://groups.google.com/g/hexplaystudio-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.hexplaystudio.betarally
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+47. **Moj Srpski** (`dev.vitmel.myserbian`) — by `@vitaly086`
+    - **Google Group:** https://groups.google.com/g/moj-srpski
+    - **Play Opt-In:** https://play.google.com/apps/testing/dev.vitmel.myserbian
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+48. **President: Rule the World** (`com.annurgames.presidentsim`) — by `@devannurgg`
+    - **Google Group:** https://groups.google.com/g/presidentsim
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.annurgames.presidentsim
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+49. **Speedcam UA** (`ua.speedcam.app`) — by `@PowerGear2022`
+    - **Google Group:** https://groups.google.com/g/speedcam-ua-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/ua.speedcam.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
