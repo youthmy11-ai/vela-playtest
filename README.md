@@ -4,6 +4,7 @@
 [![Play Browser Demo](https://img.shields.io/badge/HTML5_Preview-Play_3_Mini--Games_Now-19a97c?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/#try-now)
 [![1-Tap Telegram Swap](https://img.shields.io/badge/Telegram_14--Day_Swap-DM_%40good6581-0284c7?style=for-the-badge)](https://t.me/good6581)
 [![9neet 14-Day Board](https://img.shields.io/badge/9neet_14--Day_Board-%2314907_Live_Swap-0d9488?style=for-the-badge)](https://www.9neet.com/android-closed-testing/?ctb_app=14907)
+[![TestDas 12-Tester Pool](https://img.shields.io/badge/TestDa%C5%9F_12--Tester_Pool-Live_Listing-059669?style=for-the-badge)](https://testdas.com/en/apps/dff1e493-1702-4b29-ac7e-40bd9724fb96)
 [![Privacy Policy](https://img.shields.io/badge/Privacy_Policy-Verified_HTTPS-2563eb?style=for-the-badge)](https://youthmy11-ai.github.io/privacy/vela/)
 
 **Vela Mini Games v0.5.4** (`com.vela.arcade`, Build 10) by **Lucci Digital Studio** packs three crisp, zero-bloat offline arcade games into a **10.6 MB** native Android download (`Android 8.0+` / API 26–36, 16 KB aligned, Android 16 Large-Screen/Tablet unlocked, 100% passing unit tests, 100% official Google Play Store download):

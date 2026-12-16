@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vela-playtest-pwa-v27-v054';
+const CACHE_NAME = 'vela-playtest-pwa-v28-v054';
 const ASSETS = [
   './',
   './index.html',
