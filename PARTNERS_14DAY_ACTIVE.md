@@ -327,6 +327,26 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/schema-testers ([Thread](https://groups.google.com/g/schema-testers/c/KFGroCOrPnU))
     - **Play Opt-In:** https://play.google.com/apps/testing/cx.schema
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+84. **Drop Master - 2048 Game** (`com.AytekinGames.DropMaster`) — by `u/ExcitementSharp1682`
+    - **Google Group:** https://groups.google.com/g/2048dropmaster-test
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.AytekinGames.DropMaster
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+85. **Star Sweep: Retro Shooter** (`com.riarretros.starsweep`) — by `u/Independent-Rate8768`
+    - **Google Group:** https://groups.google.com/g/starsweep-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.riarretros.starsweep
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+86. **Tick & Stick Bird Sticker Book** (`com.tickandstick.app`) — by `u/Worldly_Ad8870`
+    - **Google Group:** https://groups.google.com/g/tick-and-stick-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.tickandstick.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+87. **TerraMagine — 3D Offline Maps** (`com.terramagine`) — by `u/zippy_99`
+    - **Google Group:** https://groups.google.com/g/terramagine-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.terramagine
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+88. **Criaturas Fantásticas: Pet** (`com.noxramgames.criaturasfantasticas`) — by `@NoxRam`
+    - **Google Group:** https://groups.google.com/g/probadores-isla-coco-surf
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.noxramgames.criaturasfantasticas
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
