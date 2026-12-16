@@ -191,9 +191,48 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/speedcam-ua-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/ua.speedcam.app
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+50. **ExoPdf: PDF Editor** (`app.exopdf`) — by `@cocboth1-lab` ([GitHub #1](https://github.com/cocboth1-lab/exopdf/issues/1))
+    - **Google Group:** https://groups.google.com/g/exopdf-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/app.exopdf
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+51. **Screen Recorder** (`c.ScreenRecorder`) — by `@shadoww57`
+    - **Google Group:** https://groups.google.com/g/screenrecorder-testers ([Thread](https://groups.google.com/g/screenrecorder-testers/c/FONPidh6aPc))
+    - **Play Opt-In:** https://play.google.com/apps/testing/c.ScreenRecorder
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+52. **Wordika** (`com.albatros.wordika`) — by `@bers_karatel`
+    - **Google Group:** https://groups.google.com/g/testimgoogleplay
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.albatros.wordika
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+53. **Oinzo** (`com.oinzo.app`) — by `@runningtotheend`
+    - **Google Group:** https://groups.google.com/g/oinzo
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.oinzo.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+54. **Ijara** (`uz.tugra.ijara`) — by `@itsnurulloxon`
+    - **Google Group:** https://groups.google.com/g/tugra-ijara-testerlari
+    - **Play Opt-In:** https://play.google.com/apps/testing/uz.tugra.ijara
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+55. **Shadow Pulse** (`com.kagi.shadowpulse`) — by `@lamek37`
+    - **Google Group:** https://groups.google.com/g/frost-track-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.kagi.shadowpulse
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+56. **Nityam: Daily Habit Tracker** (`com.nityam.app`) — via [9neet #14897](https://www.9neet.com/android-closed-testing/?ctb_app=14897)
+    - **Google Group:** https://groups.google.com/g/nityam-app-testers ([Thread](https://groups.google.com/g/nityam-app-testers/c/qXUVPKzYnpU))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.nityam.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+57. **HexSweep: Hex Minesweeper** (`eu.coriagames.hexsweep`) — via [9neet #14906](https://www.9neet.com/android-closed-testing/?ctb_app=14906)
+    - **Google Group:** https://groups.google.com/g/coriagames-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/eu.coriagames.hexsweep
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+58. **HorseMD** (`com.horsemd.app`) — by `@BND-1` ([GitHub #201](https://github.com/BND-1/horseMD/issues/201))
+    - **Google Group:** https://groups.google.com/g/horsemd-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.horsemd.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+59. **Tuki: Preschool in Azerbaijani** (`com.elementsoftware.tuki`)
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.elementsoftware.tuki
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
-1. Claim a free **1-Tap Google Play Pass** (tap **Step 1 Redeem Code** first, then **Step 2 Install**): https://youthmy11-ai.github.io/vela-playtest/
+1. Claim a free **1-Tap Google Play Pass** directly on your Android phone (Google Play pops up the **Install** button right inside the Redeem dialog — zero Google Group or `apps/testing` form needed!): https://youthmy11-ai.github.io/vela-playtest/
 2. Send your screenshot + your app's Google Group & Play opt-in link via **[1-Tap Telegram DM](https://t.me/good6581)**, join our **[TestDaş 12-Tester Pool Listing](https://testdas.com/en/apps/dff1e493-1702-4b29-ac7e-40bd9724fb96)** / **[9neet Board (#14907)](https://www.9neet.com/android-closed-testing/?ctb_app=14907)**, or open a **[Mutual 14-Day Swap Issue](https://github.com/youthmy11-ai/vela-playtest/issues/new)**!

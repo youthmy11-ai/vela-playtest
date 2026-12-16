@@ -57,13 +57,12 @@
     copyDirectBtn.addEventListener('click', async () => {
       const c = field.value || publicPool[0];
       const txt = [
-        '1) Redeem Google Play Pass: https://play.google.com/redeem?code=' + c,
-        '2) Opt-In Closed Testing: https://play.google.com/apps/testing/com.vela.arcade',
-        '3) Install on Google Play: https://play.google.com/store/apps/details?id=com.vela.arcade'
+        '1) Redeem & Install Pass directly on Android Google Play: https://play.google.com/redeem?code=' + c,
+        '2) Play Store Page (unlocked after redeeming): https://play.google.com/store/apps/details?id=com.vela.arcade'
       ].join('\n');
       try {
         await navigator.clipboard.writeText(txt);
-        copyDirectBtn.textContent = '✓ Copied 3 Official Links!';
+        copyDirectBtn.textContent = '✓ Copied Official Links!';
         setTimeout(() => { copyDirectBtn.textContent = '📋 Copy Direct URLs'; }, 2200);
       } catch (_) {}
     });
