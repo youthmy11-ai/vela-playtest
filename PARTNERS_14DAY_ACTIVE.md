@@ -69,6 +69,34 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/testers-android-espanol
     - **Play Opt-In:** https://play.google.com/apps/testing/com.marcadordeportivo.balonmano
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+20. **Hit12 Testers: Closed Testing** (`org.nexquant.hit12`) — by `@NexQuant_R`
+    - **Google Group:** https://groups.google.com/g/hit12-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/org.nexquant.hit12
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+21. **RouteGuard Anti PNR** (`com.routeguard.app.jglnya`) — by `@Magnafoxjunior`
+    - **Google Group:** https://groups.google.com/g/routeguard-testers ([Thread](https://groups.google.com/g/routeguard-testers/c/K0T56-3fv5g))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.routeguard.app.jglnya
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+22. **WILD LIFE** (`com.wildhelp.wildlife`) — by `@wild1204`
+    - **Google Group:** https://groups.google.com/g/wildlegend-testers ([Thread](https://groups.google.com/g/wildlegend-testers/c/SZnsRImXSFs))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.wildhelp.wildlife
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+23. **LIFE OS NEXT** (`app.lifeos`) — by `@vlad74777`
+    - **Google Group:** https://groups.google.com/g/life-os-next-tester
+    - **Play Opt-In:** https://play.google.com/apps/testing/app.lifeos
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+24. **Project Zero: Cyber Roguelite** (`com.monolith.projectzero`) — by `@ganeshmca94`
+    - **Google Group:** https://groups.google.com/g/project-zero-game
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.monolith.projectzero
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+25. **Vocab (Kunlik 10 Vocabulary)** (`com.vocab10`) — by `@Ibrohim_vakhidov`
+    - **Google Group:** https://groups.google.com/g/vocab10-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.vocab10
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+26. **ViceCityPedia for GTA 6** (`com.vicecitypedia.app`) — by `@Nik310121`
+    - **Google Group:** https://groups.google.com/g/vicecitypedia-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.vicecitypedia.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
