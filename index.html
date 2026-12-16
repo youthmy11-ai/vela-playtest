@@ -172,7 +172,7 @@ main{overflow-x:clip}
       <article class="game-card pink"><div class="game-image"><img src="./bloom.png" alt="Bloom Grid screenshot" width="400" height="800" loading="lazy"></div><div class="game-copy"><p class="eyebrow">PLACE &amp; CONNECT</p><h3>Bloom Grid</h3><p>Connect four or more matching flowers to clear space and keep your garden blooming.</p></div></article>
       <article class="game-card blue"><div class="game-image"><img src="./drift.png" alt="Star Drift screenshot" width="400" height="800" loading="lazy"></div><div class="game-copy"><p class="eyebrow">DRAG &amp; DODGE</p><h3>Star Drift</h3><p>Glide smoothly across the sky, gather gold stars, and weave past red sparks.</p></div></article>
     </div>
-    <p class="image-note">Unretouched screenshots captured directly from Vela Mini Games v0.5.3 on Android.</p>
+    <p class="image-note">Unretouched screenshots captured directly from Vela Mini Games v0.5.4 on Android (100% official Google Play Store install — zero external APK).</p>
   </section>
 
   <section class="playtest-section wrap" id="playtest">
@@ -268,9 +268,14 @@ document.addEventListener("DOMContentLoaded", () => {
   if (bkpBtn && nextBtn && oneTap) {
     bkpBtn.addEventListener("click", () => {
       nextBtn.click();
-      setTimeout(() => {
-        if (oneTap.href) window.open(oneTap.href, "_blank", "noopener,noreferrer");
-      }, 80);
+      const isAndroid = /android/i.test(navigator.userAgent || "");
+      const intentLink = document.getElementById("vela-android-intent");
+      if (isAndroid && intentLink && intentLink.href) {
+        window.location.href = intentLink.href;
+      } else if (oneTap.href) {
+        const w = window.open(oneTap.href, "_blank", "noopener,noreferrer");
+        if (!w) window.location.href = oneTap.href;
+      }
     });
   }
 
@@ -286,7 +291,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Step 2: Confirm Vela Opt-In & Install ↗",
       bkp: "⚡ Code Already Used? 1-Tap Switch & Open Fresh Backup Pass ↗",
       swapBtn: "📋 Copy 14-Day Swap Reply",
-      swapReply: "Done! Opted in & installed Vela Mini Games v0.5.3 (com.vela.arcade) — keeping it active for 14+ days. Here is my Google Group + Play testing link:"
+      swapReply: "Done! Opted in & installed Vela Mini Games v0.5.4 (com.vela.arcade) — keeping it active for 14+ days. Here is my Google Group + Play testing link:"
     },
     vi: {
       eyebrow: "✦ GOOGLE PLAY CLOSED BETA · CẦN 12+ NGƯỜI DÙNG THỬ 14 NGÀY",
@@ -299,7 +304,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Bước 2: Xác Nhận Tham Gia & Cài Đặt Vela ↗",
       bkp: "⚡ Mã đã có người dùng? 1-Chạm Đổi Mã Dự Phòng Mới Ngay ↗",
       swapBtn: "📋 Sao Chép Câu Trả Lời Đổi Test",
-      swapReply: "Đã tham gia & cài Vela Mini Games v0.5.3 (com.vela.arcade) — sẽ giữ máy đủ 14+ ngày! Đây là link Google Group + link test CH Play của mình:"
+      swapReply: "Đã tham gia & cài Vela Mini Games v0.5.4 (com.vela.arcade) — sẽ giữ máy đủ 14+ ngày! Đây là link Google Group + link test CH Play của mình:"
     },
     ru: {
       eyebrow: "✦ ЗАКРЫТЫЙ ТЕСТ GOOGLE PLAY · НУЖНО 12+ ТЕСТЕРОВ НА 14 ДНЕЙ",
@@ -312,7 +317,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Шаг 2: Подтвердить тест и установить Vela ↗",
       bkp: "⚡ Код уже использован? Взять свежий запасной код в 1 клик ↗",
       swapBtn: "📋 Скопировать ответ об обмене",
-      swapReply: "Готово! Вступил в тест и установил Vela Mini Games v0.5.3 (com.vela.arcade) — продержу все 14+ дней. Вот мои ссылки Google Group + Play Test:"
+      swapReply: "Готово! Вступил в тест и установил Vela Mini Games v0.5.4 (com.vela.arcade) — продержу все 14+ дней. Вот мои ссылки Google Group + Play Test:"
     },
     pt: {
       eyebrow: "✦ TESTE FECHADO GOOGLE PLAY · 12+ TESTADORES POR 14 DIAS",
@@ -325,7 +330,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Passo 2: Confirmar Teste Fechado e Instalar ↗",
       bkp: "⚡ Código já usado? Trocar e Abrir Novo Passe Reserva ↗",
       swapBtn: "📋 Copiar Resposta de Troca",
-      swapReply: "Feito! Entrei e instalei Vela Mini Games v0.5.3 (com.vela.arcade) — vou manter ativo pelos 14+ dias. Aqui está meu Google Group + link de teste:"
+      swapReply: "Feito! Entrei e instalei Vela Mini Games v0.5.4 (com.vela.arcade) — vou manter ativo pelos 14+ dias. Aqui está meu Google Group + link de teste:"
     },
     es: {
       eyebrow: "✦ PRUEBA CERRADA GOOGLE PLAY · 12+ PROBADORES POR 14 DÍAS",
@@ -338,7 +343,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Paso 2: Confirmar Prueba Cerrada e Instalar ↗",
       bkp: "⚡ ¿Código usado? Cambiar y Abrir Pase de Respaldo ↗",
       swapBtn: "📋 Copiar Respuesta de Intercambio",
-      swapReply: "¡Listo! Me uní e instalé Vela Mini Games v0.5.3 (com.vela.arcade) — la mantendré activa los 14+ días. Aquí tienes mi Google Group + enlace de prueba:"
+      swapReply: "¡Listo! Me uní e instalé Vela Mini Games v0.5.4 (com.vela.arcade) — la mantendré activa los 14+ días. Aquí tienes mi Google Group + enlace de prueba:"
     },
     fr: {
       eyebrow: "✦ TEST FERMÉ GOOGLE PLAY · 12+ TESTEURS PENDANT 14 JOURS",
@@ -351,7 +356,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Étape 2 : Confirmer le Test Fermé & Installer ↗",
       bkp: "⚡ Code déjà utilisé ? Prendre un code de secours en 1 clic ↗",
       swapBtn: "📋 Copier la Réponse d'Échange",
-      swapReply: "C'est fait ! J'ai rejoint et installé Vela Mini Games v0.5.3 (com.vela.arcade) pour les 14+ jours. Voici mon lien Google Group + Test Play :"
+      swapReply: "C'est fait ! J'ai rejoint et installé Vela Mini Games v0.5.4 (com.vela.arcade) pour les 14+ jours. Voici mon lien Google Group + Test Play :"
     },
     ar: {
       eyebrow: "✦ الاختبار المغلق لـ GOOGLE PLAY · مطلوب 12+ مختبر لمدة 14 يوماً",
@@ -364,7 +369,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 الخطوة 2: تأكيد الاختبار المغلق والتثبيت ↗",
       bkp: "⚡ الرمز مستخدم؟ بدّل فوراً لرمز احتياطي جديد ↗",
       swapBtn: "📋 نسخ رسالة تأكيد التبادل",
-      swapReply: "تم! انضممت وثبّت Vela Mini Games v0.5.3 (com.vela.arcade) وسأحتفظ به 14+ يوماً. إليك رابط Google Group + رابط اختبار تطبيقي:"
+      swapReply: "تم! انضممت وثبّت Vela Mini Games v0.5.4 (com.vela.arcade) وسأحتفظ به 14+ يوماً. إليك رابط Google Group + رابط اختبار تطبيقي:"
     },
     id: {
       eyebrow: "✦ TES TERTUTUP GOOGLE PLAY · BUTUH 12+ PENGUJI SELAMA 14 HARI",
@@ -377,7 +382,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Langkah 2: Konfirmasi Tes Tertutup & Instal ↗",
       bkp: "⚡ Kode sudah dipakai? Ganti & Buka Kode Cadangan Baru ↗",
       swapBtn: "📋 Salin Balasan Tukar Tes",
-      swapReply: "Selesai! Sudah gabung & instal Vela Mini Games v0.5.3 (com.vela.arcade) untuk 14+ hari. Ini link Google Group + tes Google Play aplikasiku:"
+      swapReply: "Selesai! Sudah gabung & instal Vela Mini Games v0.5.4 (com.vela.arcade) untuk 14+ hari. Ini link Google Group + tes Google Play aplikasiku:"
     },
     tr: {
       eyebrow: "✦ GOOGLE PLAY KAPALI TEST · 14 GÜN İÇİN 12+ TESTÇİ GEREKLİ",
@@ -390,7 +395,7 @@ document.addEventListener("DOMContentLoaded", () => {
       step2: "📲 Adım 2: Kapalı Testi Onayla & İndir ↗",
       bkp: "⚡ Kod kullanılmış mı? Tek Tıkla Yeni Yedek Koda Geç ↗",
       swapBtn: "📋 14 Günlük Test Cevabını Kopyala",
-      swapReply: "Tamam! Vela Mini Games v0.5.3 (com.vela.arcade) kapalı testine katılıp yükledim, 14+ gün aktif tutacağım. İşte benim Google Grubu + Play Test linkim:"
+      swapReply: "Tamam! Vela Mini Games v0.5.4 (com.vela.arcade) kapalı testine katılıp yükledim, 14+ gün aktif tutacağım. İşte benim Google Grubu + Play Test linkim:"
     }
   };
   const eyebrowEl = document.getElementById("vela-hero-eyebrow");

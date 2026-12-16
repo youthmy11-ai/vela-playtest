@@ -9,7 +9,7 @@
   const oneTap = document.getElementById('vela-one-tap-redeem');
   const qrBox = document.getElementById('vela-qr-svg');
   const status = document.getElementById('vela-code-status');
-  const storageKey = 'vela-invitation-20261014';
+  const storageKey = 'vela-invitation-v054';
 
   function renderQrSvg(code) {
     if (!qrBox || !qrPacked[code]) return;
@@ -76,9 +76,8 @@
         } else {
           rnd = Math.floor(Math.random() * 100000);
         }
-        // Time-sharded index reduces accidental collision when multiple volunteers visit within minutes
-        const timeShard = Math.floor(Date.now() / 180000) * 17;
-        const choice = (timeShard + (rnd % 13)) % candidates.length;
+        // Uniform full-pool cryptographic selection across all remaining unshown codes
+        const choice = rnd % candidates.length;
         state.code = candidates[choice];
         state.shown.push(state.code);
         field.value = state.code;
