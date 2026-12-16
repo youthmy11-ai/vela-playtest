@@ -371,6 +371,30 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/tester-pescaspot
     - **Play Opt-In:** https://play.google.com/apps/testing/it.pescaspot.mobile
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+95. **Logical Reasoning & IQ Trainer** (`com.logicstudios.reasoningvisualmaster`) — by `@TheProUserX`
+    - **Google Group:** https://groups.google.com/g/logicstudios-iq-trainer ([Thread](https://groups.google.com/g/logicstudios-iq-trainer/c/CWa5CLitce0))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.logicstudios.reasoningvisualmaster
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+96. **Forest Gem Rescue** (`com.husseingames.forestgemrescue`) — by `@hussein6893`
+    - **Google Group:** https://groups.google.com/g/hg-app-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.husseingames.forestgemrescue
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+97. **Translator AI: Offline & Voice** (`com.mimaapp.translate`) — by `@skaonline`
+    - **Google Group:** https://groups.google.com/g/tester_translate ([Thread](https://groups.google.com/g/tester_translate/c/v8InZ_zozMQ))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.mimaapp.translate
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+98. **IA Scan — IPHONE Ahmed** (`com.iphoneahmed.scan`) — by `@ok9_l0`
+    - **Google Group:** https://groups.google.com/g/iascan-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.iphoneahmed.scan
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+99. **Ondina: Moon, Hair & Calendar.** (`com.micha.ondina`) — by `BANDADAS`
+    - **Google Group:** https://groups.google.com/g/developers-community-official
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.micha.ondina
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+100. **Empire Wars** (`io.github.empirewars.twa`) — by `@Rkamu86`
+     - **Google Group:** https://groups.google.com/g/empire-wars-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/io.github.empirewars.twa
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
