@@ -367,6 +367,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/cheat-codes-guide-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.sazamotkrousa.cheatcodes
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+94. **PescaSpot** (`it.pescaspot.mobile`) — by `Andrea`
+    - **Google Group:** https://groups.google.com/g/tester-pescaspot
+    - **Play Opt-In:** https://play.google.com/apps/testing/it.pescaspot.mobile
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
