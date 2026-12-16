@@ -97,6 +97,46 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/vicecitypedia-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.vicecitypedia.app
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+27. **Al Bar: Party Games** (`com.albarapp.game`) — by `Oriol`
+    - **Google Group:** https://groups.google.com/g/albar-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.albarapp.game
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+28. **Christmas Table Countdown** (`com.health4u.christmastable`) — by `Agentylics`
+    - **Google Group:** https://groups.google.com/g/developers-community-official
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.health4u.christmastable
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+29. **Antopic: Bug Swarm Survivor** (`com.hasan.antopic`) — by `Hasan`
+    - **Google Group:** https://groups.google.com/g/antopic-testers ([Thread](https://groups.google.com/g/antopic-testers/c/FqdAA0VSkmc))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.hasan.antopic
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+30. **Road Raaj** (`com.devaarthstudios.roadraaj`) — by `Devaarth Studios`
+    - **Google Group:** https://groups.google.com/g/indemnify-app-testers ([Thread](https://groups.google.com/g/indemnify-app-testers/c/m5juMFhaE9M))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.devaarthstudios.roadraaj
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+31. **Мастерская слов** (`ru.masterskayaslov.game`) — by `@Nightingale2510`
+    - **Google Group:** https://groups.google.com/g/masterskaya-zakaz-test
+    - **Play Opt-In:** https://play.google.com/apps/testing/ru.masterskayaslov.game
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+32. **SDT Logistics: Load & Fleet** (`com.sdt.logistics`) — by `SDT`
+    - **Google Group:** https://groups.google.com/g/load-sdt
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.sdt.logistics
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+33. **FoilWorth: TCG Card Scanner** (`com.foilworth.scanner`) — by `@sameershahdev`
+    - **Google Group:** https://groups.google.com/g/sameershahdev
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.foilworth.scanner
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+34. **Nur Vakti** (`com.yusufcelikstudio.nurvakti`) — by `@ogolge`
+    - **Google Group:** https://groups.google.com/g/nur-vakti-test
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.yusufcelikstudio.nurvakti
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+35. **Verkado Movia TV** (`com.verkado.moviatv`) — by `Verkado`
+    - **Google Group:** https://groups.google.com/g/verkado-movia-tv-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.verkado.moviatv
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+36. **Chess Cafe** (`com.chesscafe.mobile`) — by `@Ozodbek_w`
+    - **Google Group:** https://groups.google.com/g/chesscafe-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.chesscafe.mobile
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
