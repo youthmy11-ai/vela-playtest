@@ -31,6 +31,8 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
    - **Status:** Active 14-day mutual partner.
 8. **Wishday** (`com.nagy.wishday`) — by `Ahmed`
    - **Google Group:** https://groups.google.com/g/wishday
+   - **Play Opt-In:** https://play.google.com/apps/testing/com.nagy.wishday
+   - **Status:** Physical device screenshot verified (`Rhythm Ring` 14-streak / 330 score, LV 4) · Google Play Opt-In confirmed (`You are a tester ✓`) · Active 14-day retention.
 9. **LifePath** (`com.novacraftapps.lifepath`) — by `@cdaccrack`
    - **Google Group:** https://groups.google.com/g/novacraft-lifepath-testers
    - **Play Opt-In:** https://play.google.com/apps/testing/com.novacraftapps.lifepath
@@ -137,6 +139,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/chesscafe-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.chesscafe.mobile
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+37. **Kartuli** (`com.aftertimemedia.kartuli`) — by `@LeonidItskovich`
+    - **Google Group:** https://groups.google.com/g/kartuli-app ([Thread](https://groups.google.com/g/kartuli-app/c/vnGIpa95E1I))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.aftertimemedia.kartuli
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+38. **The Dumbest Guard: Bouncer** (`com.gigabrainstudio.thedumbestguard`) — by `@Ychereditel_Mira`
+    - **Google Group:** https://groups.google.com/g/testersthedg ([Thread](https://groups.google.com/g/testersthedg/c/1k41wg2HQ70))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.gigabrainstudio.thedumbestguard
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+39. **SähköVire: Pörssisähkö** (`com.sahkovire.app`) — by `Stella`
+    - **Google Group:** https://groups.google.com/g/shkvire-alpha-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.sahkovire.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+40. **Be-PULSE (Rhythm & Reflex Arcade)** (`com.aistudio.ritmo.vrkahu`) — by `Be-Development`
+    - **Google Group:** https://groups.google.com/g/be-pulse-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.aistudio.ritmo.vrkahu
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · Fellow rhythm-game 14-day active swap.
 
 ---
 
