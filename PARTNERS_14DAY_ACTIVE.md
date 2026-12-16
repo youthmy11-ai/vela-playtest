@@ -270,7 +270,7 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
 69. **MintMail** (`com.mintmail.client`) — by `@AttriApps` ([GitHub #1](https://github.com/AttriApps/mint-mail-/issues/1))
     - **Google Group:** https://groups.google.com/g/attrig ([Thread](https://groups.google.com/g/attrig/c/drSHekBbbek))
     - **Play Opt-In:** https://play.google.com/apps/testing/com.mintmail.client
-    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+    - **Status:** Confirmed Vela Mini Games install (`"Done"`) via pass `NKLFW68SL97U92GF21THAH0` · 2 independent studio Google Play tester accounts opted in (`You are a tester ✓`) · Active 14-day retention.
 70. **ASNOVA CAT - Try Out SKD CPNS** (`com.asnova.cat`) — by `@Ijan507`
     - **Google Group:** https://groups.google.com/g/developers-community-official
     - **Play Opt-In:** https://play.google.com/apps/testing/com.asnova.cat
@@ -279,6 +279,30 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/testimgoogleplay
     - **Play Opt-In:** https://play.google.com/apps/testing/app.cycleharmony
     - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+72. **GigHelm** (`com.playoptin.gighelm`) — by `@H_Aonline`
+    - **Google Group:** https://groups.google.com/g/gighelm-testers ([Thread](https://groups.google.com/g/gighelm-testers/c/iCf8Am58t08))
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.playoptin.gighelm
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+73. **BlueWrap: Paper Plane Flight** (`com.bluewrap.paperflight`) — by `Dendenn`
+    - **Google Group:** https://groups.google.com/g/testers-community
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.bluewrap.paperflight
+    - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+74. **GeoGuess: O'zbekiston** (`uz.geoguess.app`) — by `@JKKholmatov`
+    - **Google Group:** https://groups.google.com/g/geoguess-test ([Thread](https://groups.google.com/g/geoguess-test/c/073yHgxayaE))
+    - **Play Opt-In:** https://play.google.com/apps/testing/uz.geoguess.app
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+75. **Prodmates: 12 Testers, 14 Days** (`com.synelo.prodmates`) — by `@DeriaLL`
+    - **Google Group:** https://groups.google.com/g/prodmates-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.synelo.prodmates
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+76. **Zum Fresh** (`com.aistudio.zumfresh.qxkmpz`) — by `@rzo004`
+    - **Google Group:** https://groups.google.com/g/my-community111
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.aistudio.zumfresh.qxkmpz
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+77. **anonimKA** (`com.anonimka.android`) — by `@Kudzxjkgd`
+    - **Google Group:** https://groups.google.com/g/anonimkatest
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.anonimka.android
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
 
