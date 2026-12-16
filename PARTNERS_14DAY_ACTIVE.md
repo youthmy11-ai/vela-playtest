@@ -227,8 +227,29 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
     - **Google Group:** https://groups.google.com/g/horsemd-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.horsemd.app
     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
-59. **Tuki: Preschool in Azerbaijani** (`com.elementsoftware.tuki`)
+59. **Tuki: Preschool in Azerbaijani** (`com.elementsoftware.tuki`) — by `@formula234`
+    - **Google Group:** https://groups.google.com/g/tuki-testers
     - **Play Opt-In:** https://play.google.com/apps/testing/com.elementsoftware.tuki
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+60. **Кафе во времени (Cafe in Time)** (`ru.harborline.cafe.gp`) — by `@da_nill_ka`
+    - **Google Group:** https://groups.google.com/g/dk-games-test-7v3m
+    - **Play Opt-In:** https://play.google.com/apps/testing/ru.harborline.cafe.gp
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+61. **IQ CARD'S GAME** (`com.pointgaming.iqcards`) — by `@Pointgaming11`
+    - **Google Group:** https://groups.google.com/g/iq-cards-game
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.pointgaming.iqcards
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+62. **EsseMAIL Client** (`info.essenet.essemail`) — by `@Simo240375`
+    - **Google Group:** https://groups.google.com/g/essemail ([Thread](https://groups.google.com/g/essemail/c/mkR-iFAM0BE))
+    - **Play Opt-In:** https://play.google.com/apps/testing/info.essenet.essemail
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+63. **GPS Land Measure** (`com.nicehave.gpslandmeasure`) — by `@HameyC`
+    - **Google Group:** https://groups.google.com/g/gps-app-testers
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.nicehave.gpslandmeasure
+    - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+64. **Shapedle: Daily Drawing Game** (`com.nilbasora.shapedle`) — by `@Nilaso`
+    - **Google Group:** https://groups.google.com/g/developers-community-official
+    - **Play Opt-In:** https://play.google.com/apps/testing/com.nilbasora.shapedle
     - **Status:** Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
 ---
