@@ -481,7 +481,7 @@
         try {
           await navigator.share({
             title: 'Vela Mini Games — 1-Tap Google Play Pass',
-            text: 'Redeem this 1-tap Google Play Closed Test code (' + codeVal + ') & opt in at https://play.google.com/apps/testing/com.vela.arcade',
+            text: 'Open on your Android phone to Redeem & Install Vela Mini Games directly inside Google Play (' + codeVal + '):',
             url: redeemUrl
           });
           if (status) status.textContent = 'Shared! Open that link on your Android phone to redeem in 1 tap.';

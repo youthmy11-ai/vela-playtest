@@ -412,6 +412,30 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/pictobi-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.tonbiattack.fastestpictureviewer
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+105. **PrivateClaw** (`gg.ai.privateclaw`) — by `topcheer`
+     - **Google Group:** https://groups.google.com/g/gg-studio-ai-products
+     - **Play Opt-In:** https://play.google.com/apps/testing/gg.ai.privateclaw
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+106. **Sofagram: TV Video Player** (`app.sofagram.androidtv`) — by `Sofagram`
+     - **Google Group:** https://groups.google.com/g/sofagram-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.sofagram.androidtv
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+107. **Vela** (`app.ether.vela`) — by `braedonsaunders`
+     - **Google Group:** https://groups.google.com/g/vela-play-test
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.ether.vela
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+108. **Joey64** (`com.joeysretro.joey64`) — by `JoeysRetroHandhelds`
+     - **Google Group:** https://groups.google.com/g/joey64-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.joeysretro.joey64
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+109. **Toquebook: Chef Recipe Scaler** (`app.chefsheet`) — by `plamenn000234`
+     - **Google Group:** https://groups.google.com/g/chefsheet-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.chefsheet
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+110. **GroupLab** (`org.grouplab.app`) — by `oRAirwolf`
+     - **Google Group:** https://groups.google.com/g/grouplab-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/org.grouplab.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
