@@ -436,6 +436,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/grouplab-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/org.grouplab.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+111. **My Hero: Comic Marketplace** (`com.webtoapp.myherouk_co_uk`) — by `My Hero: Comic Marketplace dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.webtoapp.myherouk_co_uk
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+112. **Rootiest Mail** (`dev.rootiest.mail`) — by `rootiest`
+     - **Google Group:** https://groups.google.com/g/rootiest-mail
+     - **Play Opt-In:** https://play.google.com/apps/testing/dev.rootiest.mail
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
