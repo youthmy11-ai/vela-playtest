@@ -396,6 +396,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Play Opt-In:** https://play.google.com/apps/testing/io.github.empirewars.twa
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 
+101. **Shiftella: Shifts & Timesheets** (`com.shiftella.app`) — by `@anwar_kk`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.shiftella.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+102. **ABSAL | ابصال** (`net.etornado.absal`) — by `Ziad`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/net.etornado.absal
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+103. **Condr** (`dev.condr.companion`) — by `bcl-dev`
+     - **Google Group:** https://groups.google.com/g/condr-android-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/dev.condr.companion
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+104. **Pictobi** (`com.tonbiattack.fastestpictureviewer`) — by `tonbiattack`
+     - **Google Group:** https://groups.google.com/g/pictobi-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.tonbiattack.fastestpictureviewer
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
