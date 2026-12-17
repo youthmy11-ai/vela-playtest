@@ -444,6 +444,26 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/rootiest-mail
      - **Play Opt-In:** https://play.google.com/apps/testing/dev.rootiest.mail
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+113. **Alba: Photos & Backup** (`me.lvca.alba`) — by `thisislvca`
+     - **Google Group:** https://groups.google.com/g/alba-photos-beta
+     - **Play Opt-In:** https://play.google.com/apps/testing/me.lvca.alba
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+114. **Tender for Frigate** (`nl.wiebenieuwenhuis.tender`) — by `sweebee`
+     - **Google Group:** https://groups.google.com/g/tender-for-frigate-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/nl.wiebenieuwenhuis.tender
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+115. **OpenLauncher** (`io.github.bonfiglioalessio.openlauncher`) — by `bonfiglioalessio`
+     - **Google Group:** https://groups.google.com/g/openlauncher-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/io.github.bonfiglioalessio.openlauncher
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+116. **Polished Recognition** (`com.georgernstgraf.polishedrecognition`) — by `georgernstgraf`
+     - **Google Group:** https://groups.google.com/g/polished-recognition-alpha ([Thread](https://groups.google.com/g/polished-recognition-alpha/c/vPIes6q8alA))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.georgernstgraf.polishedrecognition
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+117. **Bloo** (`com.bloo.bluelink`) — by `ServerReset`
+     - **Google Group:** https://groups.google.com/g/bloo-testing
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.bloo.bluelink
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
