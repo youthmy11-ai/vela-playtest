@@ -984,6 +984,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/zurdo-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.baredogames.zurdo
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+248. **Toscana** (`com.toscana.game`) — by `u/Turk4906`
+     - **Google Group:** https://groups.google.com/g/toscanatest ([Thread](https://groups.google.com/g/toscanatest/c/ftuXwH5Lzdk))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.toscana.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+249. **DriveLog: Trip & Mileage Log** (`com.stuntman86.drivelog`) — by `u/stuntman86g`
+     - **Google Group:** https://groups.google.com/g/camspotlight-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.stuntman86.drivelog
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+250. **Moto Base** (`com.lefrut.motobase`) — by `@maslenokYouTube`
+     - **Google Group:** https://groups.google.com/g/motobase-testers ([Thread](https://groups.google.com/g/motobase-testers/c/4P9WAnzn5S4))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.lefrut.motobase
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+251. **Zangbundel** (`nl.pe1mew.zangbundel.app`) — by `pe1mew`
+     - **Google Group:** https://groups.google.com/g/zangbundel-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/nl.pe1mew.zangbundel.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
