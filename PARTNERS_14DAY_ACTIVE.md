@@ -804,6 +804,26 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/test-das
      - **Play Opt-In:** https://play.google.com/apps/testing/com.kacozsoft.forenglish
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+203. **Ink Ronin: Yokai Night** (`dev.inkronin.game`) — by `@W7yze`
+     - **Google Group:** https://groups.google.com/g/inkronin-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/dev.inkronin.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+204. **One More Floor** (`com.feustudio.onemorefloor`) — by `@Tigertsa`
+     - **Google Group:** https://groups.google.com/g/feustudiotest
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.feustudio.onemorefloor
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+205. **Matemática PreU** (`com.matematicapreu.app`) — by `Ant`
+     - **Google Group:** https://groups.google.com/g/matematicapreu-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.matematicapreu.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+206. **LM Hub** (`com.lmtools.app`) — by `@phidam`
+     - **Google Group:** https://groups.google.com/g/lm-hub-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.lmtools.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+207. **Trivia Conquest** (`com.getsumgames.triviaconquest`) — by `@reenozkan`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.getsumgames.triviaconquest
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
