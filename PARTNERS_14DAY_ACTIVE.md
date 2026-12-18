@@ -768,6 +768,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/test-das
      - **Play Opt-In:** https://play.google.com/apps/testing/com.capsicumdreams.marinegps
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+194. **PaperBulls** (`com.paperbulls.app`) — by `PaperBulls dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.paperbulls.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+195. **WallTwin: 3D Haus & Leitungen** (`de.walltwin.walltwin`) — by `u/WallTwinApp`
+     - **Google Group:** https://groups.google.com/g/walltwin-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/de.walltwin.walltwin
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+196. **Drala** (`com.masinjaka.drala`) — by `u/Masinjaka`
+     - **Google Group:** https://groups.google.com/g/dralas-awesome-testers ([Thread](https://groups.google.com/g/dralas-awesome-testers/c/3tmYlajA3kA))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.masinjaka.drala
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
