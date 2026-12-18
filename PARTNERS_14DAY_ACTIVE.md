@@ -968,6 +968,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/pentecost-ai-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.pentecostai.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+244. **TKM Arena** (`com.yapaygezegenep.tkmarena`) — by `u/YapayGezegen`
+     - **Google Group:** https://groups.google.com/g/yapay-gezegen
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.yapaygezegenep.tkmarena
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+245. **Goalcrown: Football Club** (`com.goalcrown.footballclub`) — by `@Ekersamet19`
+     - **Google Group:** https://groups.google.com/g/goalcrownfc ([Thread](https://groups.google.com/g/goalcrownfc/c/9n2H3FHFg6M))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.goalcrown.footballclub
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+246. **SpaceSlim: 4K Video Compressor** (`com.akbloodadarsh.spaceslim`) — by `.`
+     - **Google Group:** https://groups.google.com/g/spaceslim-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.akbloodadarsh.spaceslim
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
