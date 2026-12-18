@@ -896,6 +896,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/zelta-zole-testers ([Thread](https://groups.google.com/g/zelta-zole-testers/c/xzLeEDXIbUk))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.laurisdesign.zeltazole
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+226. **Catat Cuan - Catat Duit** (`id.bilal.catatcuan`) — by `bilal`
+     - **Google Group:** https://groups.google.com/g/catat-cuan-testers ([Thread](https://groups.google.com/g/catat-cuan-testers/c/c8FZ8Pc_X6A))
+     - **Play Opt-In:** https://play.google.com/apps/testing/id.bilal.catatcuan
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+227. **DoorWin & Окна и двери** (`co.median.android.mbnakkd`) — by `@ZubayrCreator`
+     - **Google Group:** https://groups.google.com/g/doorwin-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/co.median.android.mbnakkd
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+228. **Lynce** (`com.piccoding.lynce`) — by `@luciopic1`
+     - **Google Group:** https://groups.google.com/g/lynce-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.piccoding.lynce
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
