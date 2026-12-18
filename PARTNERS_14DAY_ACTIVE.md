@@ -684,6 +684,26 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/abc-farm-letters-for-kids ([Thread](https://groups.google.com/g/abc-farm-letters-for-kids/c/Cny0591A-rc))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.cowonice.abcfarm
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+173. **Pocket Snug** (`com.biif.pocketsnug`) — by `Thuan Truong`
+     - **Google Group:** https://groups.google.com/g/pocket-snug
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.biif.pocketsnug
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+174. **Dig Me a Star** (`com.digmeastar.game`) — by `u/Frosty_Jaguar498`
+     - **Google Group:** https://groups.google.com/g/digmeastar-beta
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.digmeastar.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+175. **Mallet: Pixel Metronome** (`com.malletapp.metronome`) — by `u/Gr1ll0`
+     - **Google Group:** https://groups.google.com/g/mallet-testers ([Thread](https://groups.google.com/g/mallet-testers/c/IREnKQGRP8c))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.malletapp.metronome
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+176. **Bowlt – Pet Food Scanner** (`app.bowlt`) — by `u/bowlt_app`
+     - **Google Group:** https://groups.google.com/g/bowlt-testers ([Thread](https://groups.google.com/g/bowlt-testers/c/1jScJUIPhk8))
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.bowlt
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+177. **Tide Pools: Sea Rescue Puzzle** (`com.catastrophicpixels.tidepools`) — by `u/Danceresort`
+     - **Google Group:** https://groups.google.com/g/tidepools ([Thread](https://groups.google.com/g/tidepools/c/ulMkmW4PgRw))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.catastrophicpixels.tidepools
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
