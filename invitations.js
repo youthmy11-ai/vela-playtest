@@ -216,6 +216,35 @@
 
   tabs.forEach(btn => btn.addEventListener('click', () => setMode(btn.getAttribute('data-vela-mode'))));
 
+  let audioCtx = null;
+  const MELODY_HZ = [523.25, 587.33, 659.25, 783.99, 880.00, 783.99, 659.25, 587.33, 659.25, 783.99, 880.00, 1046.50, 880.00, 783.99, 659.25, 1046.50];
+  const MELODY_NOTES = ['C5','D5','E5','G5','A5','G5','E5','D5','E5','G5','A5','C6','A5','G5','E5','C6'];
+  function playWebNote(freq, dur, gainVal, harmony) {
+    try {
+      const AC = globalThis.AudioContext || globalThis.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const t0 = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, t0);
+      g.gain.setValueAtTime(gainVal, t0);
+      g.gain.exponentialRampToValueAtTime(0.001, t0 + dur);
+      osc.connect(g); g.connect(audioCtx.destination);
+      osc.start(t0); osc.stop(t0 + dur);
+      if (harmony) {
+        const o2 = audioCtx.createOscillator(), g2 = audioCtx.createGain();
+        o2.type = 'sine'; o2.frequency.setValueAtTime(freq * 1.4983, t0);
+        g2.gain.setValueAtTime(gainVal * 0.45, t0);
+        g2.gain.exponentialRampToValueAtTime(0.001, t0 + dur * 1.15);
+        o2.connect(g2); g2.connect(audioCtx.destination);
+        o2.start(t0); o2.stop(t0 + dur * 1.15);
+      }
+    } catch (_) {}
+  }
+
   function normAngle(a) {
     const two = Math.PI * 2;
     return ((a % two) + two) % two;
@@ -234,10 +263,15 @@
         ringSpeed = Math.min(0.11, ringSpeed + 0.004);
         targetArc = normAngle(targetArc + 1.4 + Math.random() * 2.2);
         ringFlash = 12;
+        const mIdx = (ringStreak - 1) % MELODY_HZ.length;
+        const noteHz = MELODY_HZ[mIdx] * (fever === 2 ? 1.1225 : 1);
+        const noteLbl = MELODY_NOTES[mIdx];
+        playWebNote(noteHz, 0.22, 0.14, bull || fever === 2);
         updateHud(bull
-          ? (fever === 2 ? `🔥 FEVER BULLSEYE +${pts}! Install full Android v0.5.4 below!` : `🎯 BULLSEYE PERFECT +${pts}! Streak ${ringStreak}`)
-          : (fever === 2 ? `🔥 2× FEVER HIT +${pts}! Streak ${ringStreak}` : `Hit +${pts}! Aim center for Bullseye!`));
+          ? (fever === 2 ? `🔥 FEVER BULLSEYE +${pts} (♪ ${noteLbl})! Install Android app below!` : `🎯 BULLSEYE PERFECT +${pts} (♪ ${noteLbl})! Streak ${ringStreak}`)
+          : (fever === 2 ? `🔥 2× FEVER +${pts} (♪ ${noteLbl})! Streak ${ringStreak}` : `♪ ${noteLbl} Hit +${pts}! Aim center for Bullseye!`));
       } else {
+        playWebNote(196, 0.18, 0.10, false);
         score = 0;
         ringStreak = 0;
         ringSpeed = 0.042;
