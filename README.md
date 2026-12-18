@@ -1,6 +1,8 @@
 # 🎮 Vela Mini Games — Android Closed Playtest & Browser Arcade
 
 [![Live Playtest & 1-Tap Invite](https://img.shields.io/badge/Google_Play_Beta-1--Tap_Free_Invite_Code-7050db?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/)
+[![231+ Active 14-Day Partners](https://img.shields.io/badge/14--Day_Partner_Wall-231%2B_Opted--In_Apps-10b981?style=for-the-badge)](https://youthmy11-ai.github.io/android-studio/vela-14day-partner-wall.html)
+[![1-Click 14-Day Swap Issue](https://img.shields.io/badge/GitHub_14--Day_Swap-Open_Issue_in_10s-f59e0b?style=for-the-badge)](https://github.com/youthmy11-ai/vela-playtest/issues/new?template=mutual_14day_swap.yml)
 [![Play Browser Demo](https://img.shields.io/badge/HTML5_Preview-Play_3_Mini--Games_Now-19a97c?style=for-the-badge)](https://youthmy11-ai.github.io/vela-playtest/#try-now)
 [![1-Tap Telegram Swap](https://img.shields.io/badge/Telegram_14--Day_Swap-DM_%40good6581-0284c7?style=for-the-badge)](https://t.me/good6581)
 [![9neet 14-Day Board](https://img.shields.io/badge/9neet_14--Day_Board-%2314907_Live_Swap-0d9488?style=for-the-badge)](https://www.9neet.com/android-closed-testing/?ctb_app=14907)
@@ -37,8 +39,8 @@ We are recruiting **12+ genuine Android testers** to stay opted in for **14 cons
 > 🌐 Quick language links: [English](https://youthmy11-ai.github.io/vela-playtest/?lang=en) · [Tiếng Việt](https://youthmy11-ai.github.io/vela-playtest/?lang=vi) · [Русский](https://youthmy11-ai.github.io/vela-playtest/?lang=ru) · [Türkçe](https://youthmy11-ai.github.io/vela-playtest/?lang=tr) · [العربية](https://youthmy11-ai.github.io/vela-playtest/?lang=ar) · [Português](https://youthmy11-ai.github.io/vela-playtest/?lang=pt) · [Español](https://youthmy11-ai.github.io/vela-playtest/?lang=es) · [Français](https://youthmy11-ai.github.io/vela-playtest/?lang=fr) · [Bahasa Indonesia](https://youthmy11-ai.github.io/vela-playtest/?lang=id)
 
 1. **Try in Browser (Optional):** Play our interactive 60fps HTML5 preview right on the page.
-2. **Step 1 (1-Tap Redeem):** Tap **🚀 Step 1: 1-Tap Redeem in Google Play** (or scan the live QR code with your Android phone camera). Your 23-character Google Play invitation code pre-fills automatically!
-3. **Step 2 (Opt-In & Install):** Open **[Google Play Opt-In (`com.vela.arcade`)](https://play.google.com/apps/testing/com.vela.arcade)** on the same Google account, install **Vela Mini Games**, try all three games, and keep it installed for **14 days**.
+2. **Step 1 (1-Tap Redeem & Install Directly on Android):** Tap **🚀 Step 1: 1-Tap Redeem in Google Play** on your Android phone (or scan the live QR code with your Android camera). Google Play pre-fills your 23-character free pass, enrolls your Google Play account as an official closed tester automatically (**no Google Group or `apps/testing` opt-in page required!**), and pops up the **Install** button right inside Google Play!
+3. **Step 2 (Play & Keep 14 Days):** Once redeemed on your phone, **[Vela Mini Games on Google Play (`com.vela.arcade`)](https://play.google.com/store/apps/details?id=com.vela.arcade)** is unlocked—try all three offline mini-games and keep it installed for **14 consecutive days** (drop your app link via GitHub Issue or `@good6581` so we test yours for 14+ days too!).
 
 *Privacy guarantee:* You never need to post or send us your Gmail address, buy anything, or leave a public store rating.
 
