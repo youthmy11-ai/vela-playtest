@@ -864,6 +864,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/tcg-deals-testers ([Thread](https://groups.google.com/g/tcg-deals-testers/c/bVjUxALYPrk))
      - **Play Opt-In:** https://play.google.com/apps/testing/app.tcgdeals.collection
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+218. **PeekBar: Battery Indicator** (`com.peekbar.app`) — by `@Optimac_Trading`
+     - **Google Group:** https://groups.google.com/g/peekbar-beta-testers ([Thread](https://groups.google.com/g/peekbar-beta-testers/c/LRURUIWdLt4))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.peekbar.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+219. **Burraco Maestro** (`info.essenet.burracomaestro`) — by `@Simo240375`
+     - **Google Group:** https://groups.google.com/g/burraco-maestro ([Thread](https://groups.google.com/g/burraco-maestro/c/-PAzJJ4S_DE))
+     - **Play Opt-In:** https://play.google.com/apps/testing/info.essenet.burracomaestro
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+220. **Routio Car Launcher** (`com.markistan.routio`) — by `@Mordistrike`
+     - **Google Group:** https://groups.google.com/g/routio-test-team
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.markistan.routio
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+221. **CofyLab** (`com.cofylab.app`) — by `Ahmet`
+     - **Google Group:** https://groups.google.com/g/cofylab-beta
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.cofylab.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
