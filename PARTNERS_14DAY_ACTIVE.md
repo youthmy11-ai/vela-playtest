@@ -704,6 +704,34 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/tidepools ([Thread](https://groups.google.com/g/tidepools/c/ulMkmW4PgRw))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.catastrophicpixels.tidepools
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+178. **boppin** (`de.boppin`) — by `IIxauII`
+     - **Google Group:** https://groups.google.com/g/bopping-test
+     - **Play Opt-In:** https://play.google.com/apps/testing/de.boppin
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+179. **Client für Paperless-AI & ngx** (`io.github.xxroxxerxx.paperless_ai`) — by `xXRoxXeRXx`
+     - **Google Group:** https://groups.google.com/g/paperless-ai-test
+     - **Play Opt-In:** https://play.google.com/apps/testing/io.github.xxroxxerxx.paperless_ai
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+180. **Prism Trail** (`games.prismenpfad.puzzle`) — by `u/Deep0Pain`
+     - **Google Group:** https://groups.google.com/g/lumenrook-playtests
+     - **Play Opt-In:** https://play.google.com/apps/testing/games.prismenpfad.puzzle
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+181. **DOTFIN: Zen Digital Fish Tank** (`com.denntinteractive.dotfin`) — by `u/DenntInSolo`
+     - **Google Group:** https://groups.google.com/g/dotfin-tester
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.denntinteractive.dotfin
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+182. **FFM Gauntlet** (`com.ferrytales.gaffer`) — by `u/bendasboot`
+     - **Google Group:** https://groups.google.com/g/gauntlet-testers ([Thread](https://groups.google.com/g/gauntlet-testers/c/BjOSldcr9IE))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.ferrytales.gaffer
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+183. **Drive or Crush** (`com.drivetocrush.game`) — by `u/ReferenceOk7936`
+     - **Google Group:** https://groups.google.com/g/drive-or-crush-beta-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.drivetocrush.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+184. **YATATE** (`app.yatate`) — by `jason.week@gmail.com`
+     - **Google Group:** https://groups.google.com/g/yatate-app-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.yatate
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
