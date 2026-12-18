@@ -980,6 +980,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/spaceslim-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.akbloodadarsh.spaceslim
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+247. **Zurdo** (`com.baredogames.zurdo`) — by `baredogames`
+     - **Google Group:** https://groups.google.com/g/zurdo-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.baredogames.zurdo
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
