@@ -1108,6 +1108,50 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/elder-location-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.roy.getlocation
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+279. **PuzzCubez: Arrow Cube Puzzle** (`com.wardan.puzzcubez`) — by `sfw185`
+     - **Google Group:** https://groups.google.com/g/puzzcubez-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.wardan.puzzcubez
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+280. **Starfall: Magic Academy** (`com.triplekstudio.starfallmagicacademy`) — by `Kris`
+     - **Google Group:** https://groups.google.com/g/starfall-magic-academy-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.triplekstudio.starfallmagicacademy
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+281. **OmniTable: RPG Compendium** (`com.gustavobraga.omnitable`) — by `u/DebuggerInDenial`
+     - **Google Group:** https://groups.google.com/g/omnitable-closed-test ([Thread](https://groups.google.com/g/omnitable-closed-test/c/fWeYSkpnzP4))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.gustavobraga.omnitable
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+282. **Pix Fácil QR** (`br.com.pixfacilqr`) — by `u/fabiohp1973`
+     - **Google Group:** https://groups.google.com/g/pixfacilqr ([Thread](https://groups.google.com/g/pixfacilqr/c/8rabqU-0bBU))
+     - **Play Opt-In:** https://play.google.com/apps/testing/br.com.pixfacilqr
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+283. **Appli** (`cl.theprinternfc.app`) — by `u/Dev_Cristobal`
+     - **Google Group:** https://groups.google.com/g/testers-appli
+     - **Play Opt-In:** https://play.google.com/apps/testing/cl.theprinternfc.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+284. **SlipTrace** (`com.equinoxdev.sliptrace`) — by `u/throwaway_174537291`
+     - **Google Group:** https://groups.google.com/g/sliptrace-closed-testing
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.equinoxdev.sliptrace
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+285. **My Finances** (`com.roman.finance.next`) — by `@sepheny`
+     - **Google Group:** https://groups.google.com/g/my-financess
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.roman.finance.next
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+286. **Audit Service** (`uz.auditservice.auditbalance`) — by `@saginbayev`
+     - **Google Group:** https://groups.google.com/g/auditservice-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/uz.auditservice.auditbalance
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+287. **Guardian Eye Erebor** (`eye.guardian.erebor`) — by `@home_primus`
+     - **Google Group:** https://groups.google.com/g/guardian-eye-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/eye.guardian.erebor
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+288. **Voxel Up: 3D Parkour Climb** (`com.voxelup.game`) — by `u/Fantastic_Zone_4888`
+     - **Google Group:** https://groups.google.com/g/voxel-up-3d-parlour-climb
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.voxelup.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+289. **Paper to File** (`com.papertofile.app`) — by `u/Limp-Lab8176`
+     - **Google Group:** https://groups.google.com/g/fcsoftworks-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.papertofile.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
