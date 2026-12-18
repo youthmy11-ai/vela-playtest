@@ -1000,6 +1000,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/zangbundel-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/nl.pe1mew.zangbundel.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+252. **Drag City** (`com.semima.dragcity`) — by `@sergobibila`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.semima.dragcity
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+253. **Neon Poker** (`com.akfsolutions.neonpoker`) — by `@akfsolutions`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.akfsolutions.neonpoker
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+254. **MountConnectSingles** (`com.mountconnectsinglesweb.app`) — by `Ali`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.mountconnectsinglesweb.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
