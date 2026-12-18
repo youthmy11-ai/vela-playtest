@@ -1036,6 +1036,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/developers-community-official
      - **Play Opt-In:** https://play.google.com/apps/testing/com.balligh.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+261. **نور التلاوة** (`com.noor.altilawa`) — by `@yasser_alayuob1`
+     - **Google Group:** https://groups.google.com/g/noor-altilawa-testers ([Thread](https://groups.google.com/g/noor-altilawa-testers/c/YJHT_SQJhk4))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.noor.altilawa
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+262. **Stellexar: Neutron Horizons** (`com.stellexar.game`) — by `u/fusion_hr1988`
+     - **Google Group:** https://groups.google.com/g/stellexar-testers ([Thread](https://groups.google.com/g/stellexar-testers/c/JqpZ51AYjEM))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.stellexar.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
