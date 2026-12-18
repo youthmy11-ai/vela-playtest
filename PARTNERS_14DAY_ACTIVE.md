@@ -1020,6 +1020,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/testers-community
      - **Play Opt-In:** https://play.google.com/apps/testing/com.atasoygames.jantorya
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+257. **Kimba – žvejybos planuoklis** (`lt.kimba.app`) — by `dev_app`
+     - **Google Group:** https://groups.google.com/g/testers-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/lt.kimba.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+258. **Lumea: Menopoz Takibi** (`app.lumea.mobile`) — by `dev_mobile`
+     - **Google Group:** https://groups.google.com/g/testnetbrc
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.lumea.mobile
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
