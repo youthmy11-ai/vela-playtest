@@ -756,6 +756,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/tajine-pop-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.tajinepop.game
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+191. **Village Forces** (`com.dwisoftware.villageforces`) — by `Village Forces / Gırçıllı: Son Yuva dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.dwisoftware.villageforces
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+192. **PlayTester** (`com.talha.playtester`) — by `PlayTester dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.talha.playtester
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+193. **MarineGPS** (`com.capsicumdreams.marinegps`) — by `MarineGPS dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.capsicumdreams.marinegps
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
