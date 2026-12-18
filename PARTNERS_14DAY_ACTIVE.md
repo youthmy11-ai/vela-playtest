@@ -1044,6 +1044,50 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/stellexar-testers ([Thread](https://groups.google.com/g/stellexar-testers/c/JqpZ51AYjEM))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.stellexar.game
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+263. **RollBallPuzzle** (`com.rollballpuzzle.game`) — by `g`
+     - **Google Group:** https://groups.google.com/g/rollballpuzzle-closed-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.rollballpuzzle.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+264. **Рядом — для двоих** (`app.ryadom.mobile`) — by `@Dewercia`
+     - **Google Group:** https://groups.google.com/g/ryadom2-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.ryadom.mobile
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+265. **Colour Clash: Critter Rescue** (`com.colourclash.colour_clash`) — by `@amitbalani`
+     - **Google Group:** https://groups.google.com/g/colourclash-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.colourclash.colour_clash
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+266. **monkdom** (`com.philliphoovestol.monkboardgames`) — by `u/pensive_tortoise`
+     - **Google Group:** https://groups.google.com/g/monkdom-testers ([Thread](https://groups.google.com/g/monkdom-testers/c/T08uavNGreI))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.philliphoovestol.monkboardgames
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+267. **TongPal: Learn Languages** (`com.tongpal.app`) — by `u/androiddeveloper01`
+     - **Google Group:** https://groups.google.com/g/tongpal-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.tongpal.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+268. **SOFA 5: TV Remote Party Games** (`com.sofa5games.sofa5`) — by `u/Mortisof`
+     - **Google Group:** https://groups.google.com/g/sofa5testers ([Thread](https://groups.google.com/g/sofa5testers/c/_4g9kxNJseE))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.sofa5games.sofa5
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+269. **HiveDirector – Beekeeping** (`de.oswaldpitscheider.hivedirector`) — by `oswin02`
+     - **Google Group:** https://groups.google.com/g/hivedirector-tester
+     - **Play Opt-In:** https://play.google.com/apps/testing/de.oswaldpitscheider.hivedirector
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+270. **Himnario El Buen Pastor** (`com.elbuenpastor.himnario`) — by `lsaacd`
+     - **Google Group:** https://groups.google.com/g/himnario-app-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.elbuenpastor.himnario
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+271. **ApexWatch** (`com.mediomanita.apexwatch`) — by `Marco`
+     - **Google Group:** https://groups.google.com/g/apexwatch-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.mediomanita.apexwatch
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+272. **USB camera (no delay)** (`net.scop.usbca8`) — by `@Hdmiapp`
+     - **Google Group:** https://groups.google.com/g/hdmi-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/net.scop.usbca8
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+273. **Silent Step: Blind Hunter** (`com.hasan.sessizadim`) — by `Hasan`
+     - **Google Group:** https://groups.google.com/g/silent-step-testers ([Thread](https://groups.google.com/g/silent-step-testers/c/ZqroiQ8am4E))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.hasan.sessizadim
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
