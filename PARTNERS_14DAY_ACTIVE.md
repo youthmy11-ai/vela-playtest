@@ -940,6 +940,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/developers-community-official
      - **Play Opt-In:** https://play.google.com/apps/testing/com.motiflayer.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+237. **العملات الذهبية Golden Coins** (`com.pixelnova.goldencoins`) — by `👑King👑`
+     - **Google Group:** https://groups.google.com/g/goldencoins-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.pixelnova.goldencoins
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+238. **ARENA** (`com.fatihkoc.arena.mobile`) — by `@FatihKoc81`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.fatihkoc.arena.mobile
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+239. **PEXFACE - Profil Borsası** (`com.pexface.app`) — by `PEXFACE dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.pexface.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+240. **Can Dostum** (`com.kacozsoft.evcilhayvan`) — by `Evcil Hayvan’ım - Can Dostum dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.kacozsoft.evcilhayvan
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
