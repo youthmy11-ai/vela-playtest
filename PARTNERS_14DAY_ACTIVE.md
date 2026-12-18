@@ -832,6 +832,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/testers-community
      - **Play Opt-In:** https://play.google.com/apps/testing/mn.travel.global
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+210. **Lockscape** (`lockscape.wallpaper`) — by `@maqraafiruby`
+     - **Google Group:** https://groups.google.com/g/lockscapewallpaper ([Thread](https://groups.google.com/g/lockscapewallpaper/c/0DI49W-BkW8))
+     - **Play Opt-In:** https://play.google.com/apps/testing/lockscape.wallpaper
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+211. **Dreamwalker** (`com.evinemir.dreamwalker`) — by `Evin`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.evinemir.dreamwalker
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+212. **Cyber Delivery: Magnetic Chaos** (`com.sintic.cyberdelivery`) — by `Dina`
+     - **Google Group:** https://groups.google.com/g/cyberdelivery-testers ([Thread](https://groups.google.com/g/cyberdelivery-testers/c/vJyPFk5gIB8))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.sintic.cyberdelivery
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+213. **Bubu** (`ua.bubu.diary`) — by `@Alxndr_Sss`
+     - **Google Group:** https://groups.google.com/g/bubu-android-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/ua.bubu.diary
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
