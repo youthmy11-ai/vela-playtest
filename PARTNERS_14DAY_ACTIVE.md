@@ -680,6 +680,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/goana-prin-padure-testeri
      - **Play Opt-In:** https://play.google.com/apps/testing/com.adi.maris.timberdarsh
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+172. **ABC Farm: Letters for Kids** (`com.cowonice.abcfarm`) — by `Mantas Antanauskas`
+     - **Google Group:** https://groups.google.com/g/abc-farm-letters-for-kids ([Thread](https://groups.google.com/g/abc-farm-letters-for-kids/c/Cny0591A-rc))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.cowonice.abcfarm
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
