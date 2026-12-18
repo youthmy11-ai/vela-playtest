@@ -744,6 +744,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/sidekick-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/app.ondevice.sidekick
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+188. **MicBridge** (`com.micbridge.app`) — by `u/MYusufBasci`
+     - **Google Group:** https://groups.google.com/g/photoarc-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.micbridge.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+189. **Matritellus** (`com.lomoxgames.matritellus`) — by `LomoXSoft`
+     - **Google Group:** https://groups.google.com/g/matritellus-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.lomoxgames.matritellus
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+190. **Tajine Pop: Moroccan Match 3** (`com.tajinepop.game`) — by `u/FlikMAD`
+     - **Google Group:** https://groups.google.com/g/tajine-pop-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.tajinepop.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
