@@ -880,6 +880,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/cofylab-beta
      - **Play Opt-In:** https://play.google.com/apps/testing/com.cofylab.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+222. **Luma Arrows Puzzle** (`vex.gaming.lumaarrows`) — by `@vextrongaming`
+     - **Google Group:** https://groups.google.com/g/vex-mathquest-testers ([Thread](https://groups.google.com/g/vex-mathquest-testers/c/P0y40Fxge9s))
+     - **Play Opt-In:** https://play.google.com/apps/testing/vex.gaming.lumaarrows
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+223. **ShiftPurse** (`com.andercot.shiftbudget`) — by `@andercot_real`
+     - **Google Group:** https://groups.google.com/g/andercot-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.andercot.shiftbudget
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+224. **sibCard – AI Flashcards** (`app.sibstudio.sibcard.twa`) — by `P`
+     - **Google Group:** https://groups.google.com/g/sibcard-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.sibstudio.sibcard.twa
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+225. **Zelta Zole** (`com.laurisdesign.zeltazole`) — by `uid_-1006084889574`
+     - **Google Group:** https://groups.google.com/g/zelta-zole-testers ([Thread](https://groups.google.com/g/zelta-zole-testers/c/xzLeEDXIbUk))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.laurisdesign.zeltazole
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
