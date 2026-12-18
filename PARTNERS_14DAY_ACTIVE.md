@@ -1088,6 +1088,26 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/silent-step-testers ([Thread](https://groups.google.com/g/silent-step-testers/c/ZqroiQ8am4E))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.hasan.sessizadim
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+274. **Habits** (`dev.spygroup.habitapp`) — by `u/TheJoCraftKit`
+     - **Google Group:** https://groups.google.com/g/spygroupdev
+     - **Play Opt-In:** https://play.google.com/apps/testing/dev.spygroup.habitapp
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+275. **Table Settle** (`com.tablesettle.app`) — by `u/JollyNeat703`
+     - **Google Group:** https://groups.google.com/g/beta-testing-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.tablesettle.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+276. **The Office Jerk** (`au.com.dzk.officejerk`) — by `u/Weak_Woodpecker9694`
+     - **Google Group:** https://groups.google.com/g/office-jerk-android-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/au.com.dzk.officejerk
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+277. **LoopBot** (`com.kisstudios.loopbot`) — by `u/kevinsaj`
+     - **Google Group:** https://groups.google.com/g/loopbot-app-testers ([Thread](https://groups.google.com/g/loopbot-app-testers/c/WsYts-MQzxQ))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.kisstudios.loopbot
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+278. **Elder Location** (`com.roy.getlocation`) — by `ommo202606`
+     - **Google Group:** https://groups.google.com/g/elder-location-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.roy.getlocation
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
