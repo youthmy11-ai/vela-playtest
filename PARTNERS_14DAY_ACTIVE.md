@@ -796,6 +796,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/tidewreck ([Thread](https://groups.google.com/g/tidewreck/c/FV6bIaAHhtE))
      - **Play Opt-In:** https://play.google.com/apps/testing/dev.tidewreck.game
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+201. **Classic Snake - Retro Yılan** (`com.kacozsoft.snakes`) — by `Yılan Oyunu dev`
+     - **Google Group:** https://groups.google.com/g/testfortestg
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.kacozsoft.snakes
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+202. **İngilizce Cümle Ezberle** (`com.kacozsoft.forenglish`) — by `Günlük İngilizce dev`
+     - **Google Group:** https://groups.google.com/g/test-das
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.kacozsoft.forenglish
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
