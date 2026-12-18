@@ -924,6 +924,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/smallstride-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.smallstride.workpay
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+233. **Sorta - Smart Expense Tracker** (`com.vishnu.sorta`) — by `@wishhh14`
+     - **Google Group:** https://groups.google.com/g/sorta---smart-expensetracker-app-testers ([Thread](https://groups.google.com/g/sorta---smart-expensetracker-app-testers/c/z2LNLjvG3no))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.vishnu.sorta
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+234. **Offline Any Time: 70+ Games** (`com.offlineanytime.games`) — by `@zKK33z`
+     - **Google Group:** https://groups.google.com/g/offline-any-time-testers ([Thread](https://groups.google.com/g/offline-any-time-testers/c/yuGKXBFRTIs))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.offlineanytime.games
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+235. **Big Bang Wood** (`com.beddogame.bigbangwood`) — by `@TrBedirhan`
+     - **Google Group:** https://groups.google.com/g/bigbangwoodtesters
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.beddogame.bigbangwood
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+236. **MotifLayer: Cross Stitch** (`com.motiflayer.app`) — by `@hty02`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.motiflayer.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
