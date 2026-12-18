@@ -1028,6 +1028,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/testnetbrc
      - **Play Opt-In:** https://play.google.com/apps/testing/app.lumea.mobile
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+259. **DHIKR | ذِكْر** (`com.ymbirik.dhikr`) — by `dev_dhikr`
+     - **Google Group:** https://groups.google.com/g/testers-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.ymbirik.dhikr
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+260. **بلغ** (`com.balligh.app`) — by `dev_app`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.balligh.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
