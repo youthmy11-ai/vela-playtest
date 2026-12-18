@@ -732,6 +732,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/yatate-app-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/app.yatate
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+185. **Archive All** (`com.kvasirlabs.archiveall`) — by `u/senseibarbosa`
+     - **Google Group:** https://groups.google.com/g/archive-all-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.kvasirlabs.archiveall
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+186. **Namai365: homes & services** (`lt.namai365.mobile`) — by `u/Individual_Pop9902`
+     - **Google Group:** https://groups.google.com/g/namai365-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/lt.namai365.mobile
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+187. **Sidekick: Private AI Assistant** (`app.ondevice.sidekick`) — by `u/StressAgenda`
+     - **Google Group:** https://groups.google.com/g/sidekick-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.ondevice.sidekick
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
