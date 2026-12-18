@@ -1152,6 +1152,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/fcsoftworks-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/com.papertofile.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+290. **Html Forge** (`com.ibmovs.htmlforge`) — by `Esarul`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.ibmovs.htmlforge
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+291. **BaseBoss** (`com.grinberggames.baseboss`) — by `u/BaseBossGame`
+     - **Google Group:** https://groups.google.com/g/baseboss-testers ([Thread](https://groups.google.com/g/baseboss-testers/c/wSaXJ3-NgTo))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.grinberggames.baseboss
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
