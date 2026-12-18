@@ -1012,6 +1012,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/developers-community-official
      - **Play Opt-In:** https://play.google.com/apps/testing/com.mountconnectsinglesweb.app
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+255. **Atlas SLM** (`com.arunkumaryargol.atlasslm`) — by `run`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.arunkumaryargol.atlasslm
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+256. **Jantorya: Wheel Racing** (`com.atasoygames.jantorya`) — by `dev_jantorya`
+     - **Google Group:** https://groups.google.com/g/testers-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.atasoygames.jantorya
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
