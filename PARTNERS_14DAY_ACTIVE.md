@@ -464,6 +464,222 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/bloo-testing
      - **Play Opt-In:** https://play.google.com/apps/testing/com.bloo.bluelink
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+118. **Valdermyr: Idle Legends** (`com.valdermyr.idlelegends`) — by `u/BagosT35`
+     - **Google Group:** https://groups.google.com/g/valdermyr-testers ([Thread](https://groups.google.com/g/valdermyr-testers/c/o3tXX5R0zEw))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.valdermyr.idlelegends
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+119. **Idle Slots** (`com.passieedel.idleslots`) — by `u/OpportunityOk1155`
+     - **Google Group:** https://groups.google.com/g/idle-slots-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.passieedel.idleslots
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+120. **X Marks the Hunt** (`com.xmarksthehunt.app`) — by `u/CarrotAnnual4907`
+     - **Google Group:** https://groups.google.com/g/xmarksthehunt-testers ([Thread](https://groups.google.com/g/xmarksthehunt-testers/c/X61y6Ca3q3A))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.xmarksthehunt.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+121. **DOMINARA** (`com.dominara.village`) — by `u/APASDEEA1`
+     - **Google Group:** https://groups.google.com/g/apasdeea11
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.dominara.village
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+122. **Kaleidoscope My World** (`kaleidoscope.app`) — by `u/JulianDomini`
+     - **Google Group:** https://groups.google.com/g/kaleidoscope-my-world-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/kaleidoscope.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+123. **INGLÉS FÁCIL USA** (`com.juan.inglesfiesta`) — by `u/DryWatercress8183`
+     - **Google Group:** https://groups.google.com/g/ingles-facil-usa-testers ([Thread](https://groups.google.com/g/ingles-facil-usa-testers/c/cyciKU543t0))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.juan.inglesfiesta
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+124. **ZenSwing** (`org.zenswing.game`) — by `u/ArunSpace`
+     - **Google Group:** https://groups.google.com/g/zenswing-testers ([Thread](https://groups.google.com/g/zenswing-testers/c/NDnuuZV3dIs))
+     - **Play Opt-In:** https://play.google.com/apps/testing/org.zenswing.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+125. **DeSocial - Hide Shorts & Reels** (`com.opensource.desocial`) — by `RohanGuchhait`
+     - **Google Group:** https://groups.google.com/g/desocial
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.opensource.desocial
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+126. **Yonder** (`so.yonder`) — by `vladartym`
+     - **Google Group:** https://groups.google.com/g/yonder-android-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/so.yonder
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+127. **MarkReader - Document Reader** (`com.markreader`) — by `usamaiqb`
+     - **Google Group:** https://groups.google.com/g/mr-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.markreader
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+128. **BuddyWell: Dog & Cat Wellness** (`app.buddywell.mobile`) — by `u/Legitimate-Gur-8484`
+     - **Google Group:** https://groups.google.com/g/buddywell-testers ([Thread](https://groups.google.com/g/buddywell-testers/c/gO2qb_cz_UY))
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.buddywell.mobile
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+129. **휴식시간 퍼즐로** (`com.alienpeoples.puzzleoh`) — by `u/PureContact2111`
+     - **Google Group:** https://groups.google.com/g/puzzleoh-testers ([Thread](https://groups.google.com/g/puzzleoh-testers/c/bI0oKsDx9qY))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.alienpeoples.puzzleoh
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+130. **SV Super Timestamp** (`com.svs.timestamp`) — by `u/nuth_`
+     - **Google Group:** https://groups.google.com/g/sv-smart-scan-tester
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.svs.timestamp
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+131. **ForgeMind** (`com.forgemind.app`) — by `DIIIUA`
+     - **Google Group:** https://groups.google.com/g/forgemind-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.forgemind.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+132. **Trem das Letras** (`com.fraizlabs.tremdasletras`) — by `Caio`
+     - **Google Group:** https://groups.google.com/g/trem-das-letras-testadores
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.fraizlabs.tremdasletras
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+133. **Mallang Ride - Bike Computer** (`com.rider.chibispeed`) — by `u/Several-Criticism-88`
+     - **Google Group:** https://groups.google.com/g/mallangride-testers ([Thread](https://groups.google.com/g/mallangride-testers/c/zhGKdNj3Kfk))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.rider.chibispeed
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+134. **WeekRhythm: Planner & Habits** (`tech.visionarystudios.weekrhythm`) — by `u/SignalPotential1053`
+     - **Google Group:** https://groups.google.com/g/weekrhythm-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/tech.visionarystudios.weekrhythm
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+135. **Sand Jam: Color Sort Puzzle** (`com.vimora.sandjam`) — by `u/Vimora-Studio`
+     - **Google Group:** https://groups.google.com/g/untangle-art-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.vimora.sandjam
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+136. **Gate Keeper: Block the Balls** (`com.gatekeeper.game`) — by `@Ziz191920`
+     - **Google Group:** https://groups.google.com/g/hsn-games-testers-2 ([Thread](https://groups.google.com/g/hsn-games-testers-2/c/BDMPNIymwnc))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.gatekeeper.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+137. **Cat Runner: Mira's Rescue** (`com.tsunami.catrunner`) — by `@Tsunamisname`
+     - **Google Group:** https://groups.google.com/g/catrunner-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.tsunami.catrunner
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+138. **Kept** (`ca.vinceroyer.kept`) — by `u/vinistois`
+     - **Google Group:** https://groups.google.com/g/kept-closed-test
+     - **Play Opt-In:** https://play.google.com/apps/testing/ca.vinceroyer.kept
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+139. **車友路況回報** (`tw.roadmate.app`) — by `u/Middle_Reference_971`
+     - **Google Group:** https://groups.google.com/g/roadmate-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/tw.roadmate.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+140. **Brick Adventure** (`kr.brickadventure.game`) — by `u/Nearby-Wish9929`
+     - **Google Group:** https://groups.google.com/g/brick-adventure-testers ([Thread](https://groups.google.com/g/brick-adventure-testers/c/OLdW6DpbTNs))
+     - **Play Opt-In:** https://play.google.com/apps/testing/kr.brickadventure.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+141. **Little Ventures** (`com.littleoakgames.littleventures`) — by `u/Content-Friend-5507`
+     - **Google Group:** https://groups.google.com/g/little-ventures-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.littleoakgames.littleventures
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+142. **Bunk Buddy** (`com.bunkbuddy.app`) — by `@BlackStorm786`
+     - **Google Group:** https://groups.google.com/g/bunkbuddy-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.bunkbuddy.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+143. **Clickza** (`com.clickza.app`) — by `@Wasanta1975`
+     - **Google Group:** https://groups.google.com/g/clickza ([Thread](https://groups.google.com/g/clickza/c/PLga1jdBNog))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.clickza.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+144. **Snowstorm Heroes** (`com.ormon.snowstormheroes`) — by `u/Fit-Needleworker7914`
+     - **Google Group:** https://groups.google.com/g/snowstorm-heroes-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.ormon.snowstormheroes
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+145. **ONE Tap&Pay** (`com.europump.onetap`) — by `u/Beneficial-Lab3379`
+     - **Google Group:** https://groups.google.com/g/onetappay-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.europump.onetap
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+146. **Lexi Flow** (`com.yusuf.contextvault`) — by `yusuf can`
+     - **Google Group:** https://groups.google.com/g/lexi-flow-test ([Thread](https://groups.google.com/g/lexi-flow-test/c/e2xiy2n0dX4))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.yusuf.contextvault
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+147. **Study Link** (`com.studylinkapp.android`) — by `u/naoto23`
+     - **Google Group:** https://groups.google.com/g/studylinkapp-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.studylinkapp.android
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+148. **發票快帳** (`com.aistudio.receiptledger.k7m4px`) — by `u/yunpo123`
+     - **Google Group:** https://groups.google.com/g/android-test-for ([Thread](https://groups.google.com/g/android-test-for/c/D60MIvgHq90))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.aistudio.receiptledger.k7m4px
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+149. **Feri News!** (`com.feriplaygames.ferinews`) — by `u/_IHodgePodgeI_`
+     - **Google Group:** https://groups.google.com/g/feriplay-test
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.feriplaygames.ferinews
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+150. **PisteLab: Ski Tracker** (`app.pistelab.android`) — by `u/Makroboss`
+     - **Google Group:** https://groups.google.com/g/pistelab-testers ([Thread](https://groups.google.com/g/pistelab-testers/c/vW_RaRmUq-A))
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.pistelab.android
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+151. **getSocial: Party Games** (`com.getsocial.party`) — by `u/Striking-Cancel-607`
+     - **Google Group:** https://groups.google.com/g/getsocial-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.getsocial.party
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+152. **STAR MONGS: Space Puzzle** (`com.brightodd.starmongs`) — by `u/brightoddgames`
+     - **Google Group:** https://groups.google.com/g/star-mongs-testers ([Thread](https://groups.google.com/g/star-mongs-testers/c/9hQK0nJFK8g))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.brightodd.starmongs
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+153. **Chismódromo** (`com.chismodromo.app`) — by `u/Chismodromo_app`
+     - **Google Group:** https://groups.google.com/g/chismodromo-testers ([Thread](https://groups.google.com/g/chismodromo-testers/c/aasXKM6HWMw))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.chismodromo.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+154. **WaybillPrint: Label Printer** (`com.natsdevstudio.waybillprint`) — by `u/Ill_Spray7328`
+     - **Google Group:** https://groups.google.com/g/waybillprint-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.natsdevstudio.waybillprint
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+155. **Kalmeo – Anxiety Relief** (`com.billapps.kalmeo`) — by `u/Billapps`
+     - **Google Group:** https://groups.google.com/g/kalmeo
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.billapps.kalmeo
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+156. **Abhyas CCE: GSSSB Mock Test** (`com.dhruvil.abhyascce`) — by `@p_r_i_v_4_t_3`
+     - **Google Group:** https://groups.google.com/g/abhyas-cce-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.dhruvil.abhyascce
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+157. **Sudoku: Brain & Maths Puzzle** (`com.elevateapps.sudoku.brainmathspuzzle`) — by `u/Ig_Spinix`
+     - **Google Group:** https://groups.google.com/g/sudoku-brain--maths-testers ([Thread](https://groups.google.com/g/sudoku-brain--maths-testers/c/tt83BEfKI4w))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.elevateapps.sudoku.brainmathspuzzle
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+158. **Mo Chinese: Learn with Stories** (`com.mochinese.app`) — by `u/dannyxiaobai`
+     - **Google Group:** https://groups.google.com/g/mo-chinese-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.mochinese.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+159. **Twogether: Couples & Memories** (`com.twogether.love`) — by `u/time_machine13`
+     - **Google Group:** https://groups.google.com/g/twogether-testing ([Thread](https://groups.google.com/g/twogether-testing/c/_Oo3EfphLLk))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.twogether.love
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+160. **AI-DA LOG** (`com.aidaworks.aidalog`) — by `u/Snake_Okome`
+     - **Google Group:** https://groups.google.com/g/aidalog-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.aidaworks.aidalog
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+161. **강아지 키우기** (`com.insolabs.puppyraising`) — by `u/Boring-Eggplant-5077`
+     - **Google Group:** https://groups.google.com/g/eden-studio-app-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.insolabs.puppyraising
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+162. **QuickQuote: Invoice & Estimate** (`com.quickquote.invoice`) — by `u/leon8852`
+     - **Google Group:** https://groups.google.com/g/quickquote-invoice-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.quickquote.invoice
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+163. **Keep or Cancel: Trials & Bills** (`com.samotech.keeporcancel`) — by `u/SamoTech`
+     - **Google Group:** https://groups.google.com/g/keep-or-cancel-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.samotech.keeporcancel
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+164. **Rezeptfang: Rezepte speichern** (`de.rezeptfang.app`) — by `u/CampBuddy`
+     - **Google Group:** https://groups.google.com/g/rezeptfang-tester
+     - **Play Opt-In:** https://play.google.com/apps/testing/de.rezeptfang.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+165. **Sozavi** (`com.mickzoa.sozavi`) — by `u/Nervous_District_423`
+     - **Google Group:** https://groups.google.com/g/sozavi-testeurs ([Thread](https://groups.google.com/g/sozavi-testeurs/c/TVgFy-FKJbU))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.mickzoa.sozavi
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+166. **Step League: Steps Leaderboard** (`com.stepleague`) — by `u/Sweet_Brief6914`
+     - **Google Group:** https://groups.google.com/g/testing-group1555 ([Thread](https://groups.google.com/g/testing-group1555/c/yFA9FQOJKDA))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.stepleague
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+167. **Chonk & Chaos** (`com.kineticgecko.chonkchaos`) — by `u/ChrisWolfWick`
+     - **Google Group:** https://groups.google.com/g/chonkchaos-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.kineticgecko.chonkchaos
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+168. **grail: fragments & journal** (`com.grailnotebook.app`) — by `u/Natural-Wishbone7497`
+     - **Google Group:** https://groups.google.com/g/grail-notebook-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.grailnotebook.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+169. **RetroMaze 8Bit: Neon Run** (`com.adi.maris.retromaze8bit`) — by `u/Adimaris18`
+     - **Google Group:** https://groups.google.com/g/retromaze-8bit
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.adi.maris.retromaze8bit
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+170. **Trendy Music App** (`com.mouinteractive.trendy`) — by `u/AdFine420`
+     - **Google Group:** https://groups.google.com/g/12tester-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.mouinteractive.trendy
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+171. **Goana prin Pădure** (`com.adi.maris.timberdarsh`) — by `u/Adimaris18`
+     - **Google Group:** https://groups.google.com/g/goana-prin-padure-testeri
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.adi.maris.timberdarsh
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
