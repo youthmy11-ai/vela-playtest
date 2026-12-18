@@ -824,6 +824,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/developers-community-official
      - **Play Opt-In:** https://play.google.com/apps/testing/com.getsumgames.triviaconquest
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+208. **МетроТайм** (`ru.metrotime.android`) — by `@merzopakostniy`
+     - **Google Group:** https://groups.google.com/g/metrotime
+     - **Play Opt-In:** https://play.google.com/apps/testing/ru.metrotime.android
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+209. **Global Travel** (`mn.travel.global`) — by `Usukh-Erdene`
+     - **Google Group:** https://groups.google.com/g/testers-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/mn.travel.global
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
