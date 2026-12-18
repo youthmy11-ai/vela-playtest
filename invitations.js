@@ -11,10 +11,10 @@
   const copyDirectBtn = document.getElementById('vela-copy-direct-urls');
   const qrBox = document.getElementById('vela-qr-svg');
   const status = document.getElementById('vela-code-status');
-  const storageKey = 'vela-invitation-v054';
-  // Reserve pool[65..98] + prune redeemed codes so public web visitors always land on a fresh unredeemed Google Play pass
-  const redeemedSet = new Set(["3QFPX6HZ0JXV0EN6CVE475T", "MAUSRRPVXDTGSFVX3C3W0XT", "7AQAYMTV44N87YKUPVRTV0W", "GPD20STYSKC90NNUD30GLDM", "X56756B2HLSQKHECEQXGVTK", "RHNDKKCNTJ8RP816LTTU6XH", "LFC136LYTU7Z6R73S3D7T6H", "SEECWSW03YR1LU0FD26MBVU", "NKLFW68SL97U92GF21THAH0", "PURLE7BLTS21QU16KBKET8D", "PY0TJXS4FMK8MU9XCTWR3PG", "7EQDEKU67FA9CC7KMPBP88B", "UZ3JXF1HX80589SE3DGDTH0", "WNT6W4WS0F3AKYU2EHH1FK9", "Q9MZ84A367XUMR4R2X0VQ76", "H579S448N2CXQ08P0XA58PS"]);
-  const publicPool = pool.slice(0, 65).filter(c => !redeemedSet.has(c));
+  const storageKey = 'vela-invitation-v056';
+  // Google Play server-audited live unredeemed public pool (all 44 externally-redeemed passes + private 1-on-1 passes excluded so 1-Tap Redeem works on first tap!)
+  const verifiedLivePublic = new Set(["B04KYETP1BGZDBSCB70G6EX", "DHG44WLSP8HQT4JE8LBCYFW", "7DKRY5VG2MXUS81U7KVYB82", "V2GJX16ZWWJY3LNB8ASJTJY", "FC9BASPL1SPWQV5ARAV6WXQ", "MHCCME7BL6NFPWD4M6M61RT", "6Z5KD95KH6MGLR4LYFW99TQ", "E6L4ZVKU8F2NBZF1R4VZXGG", "TF6F2HV9X1S81NXZYHZL3QE", "0NJJZ27KPNYQLSXEVZ34QTM", "34X7CCKGBD3L705DQWC7K96", "JV7ENANSJ82RL690FU4RLM0", "WCY6WW1TT6F1Z7KC5GB7H9E", "6R9Q5151F2B53DPR2MJV3CP", "D1DQSZ7J2KPQVATX6GN8ST4", "J5WMX1U6GFX0RY14XEN2M22", "Y6A27N9SKLNP5QXAQ3WY04C", "CPX2LJWP73AQUJ9PWPH7T6Q", "UXE5X13MPDU52U7KX8RR1NP", "7WF8VVX5WE1XJXTW0YLWGSN"]);
+  const publicPool = pool.filter(c => verifiedLivePublic.has(c));
 
   function renderQrSvg(code) {
     if (!qrBox || !qrPacked[code]) return;
