@@ -920,6 +920,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/war-academy-testers ([Thread](https://groups.google.com/g/war-academy-testers/c/0gmKwAKMQqk))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.mergengames.waracademy
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+232. **WorkPay: Hours & Pay Tracker** (`com.smallstride.workpay`) — by `u/MikeePR`
+     - **Google Group:** https://groups.google.com/g/smallstride-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.smallstride.workpay
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
