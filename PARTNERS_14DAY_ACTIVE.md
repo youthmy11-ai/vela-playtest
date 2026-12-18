@@ -1160,6 +1160,14 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/baseboss-testers ([Thread](https://groups.google.com/g/baseboss-testers/c/wSaXJ3-NgTo))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.grinberggames.baseboss
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+292. **Indian Wedding Invitations** (`com.monstergames.indianweddinginvitation`) — by `u/BonusIndependent9711`
+     - **Google Group:** https://groups.google.com/g/weddingapp ([Thread](https://groups.google.com/g/weddingapp/c/AAe79PaYjtM))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.monstergames.indianweddinginvitation
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+293. **Ballast** (`dk.allingineering.ballast`) — by `u/PoloRS`
+     - **Google Group:** https://groups.google.com/g/ballast-testgroup ([Thread](https://groups.google.com/g/ballast-testgroup/c/t0WhT0BRcWE))
+     - **Play Opt-In:** https://play.google.com/apps/testing/dk.allingineering.ballast
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
