@@ -848,6 +848,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/bubu-android-testers
      - **Play Opt-In:** https://play.google.com/apps/testing/ua.bubu.diary
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+214. **Tenzo: Sum to 10 Puzzle** (`com.nookleafstudio.tenzo`) — by `u/nookleaf`
+     - **Google Group:** https://groups.google.com/g/tenzo-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.nookleafstudio.tenzo
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+215. **Wecide Food: Meal Planner** (`com.wecideFood.app`) — by `u/Wecide-Apps`
+     - **Google Group:** https://groups.google.com/g/wecide-food-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.wecideFood.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+216. **Rotshore: Zombie Survival** (`com.adamsgamedev.rotshore`) — by `u/AdamsGameDev`
+     - **Google Group:** https://groups.google.com/g/rotshore-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.adamsgamedev.rotshore
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+217. **TCG Deals** (`app.tcgdeals.collection`) — by `u/evilchild0323`
+     - **Google Group:** https://groups.google.com/g/tcg-deals-testers ([Thread](https://groups.google.com/g/tcg-deals-testers/c/bVjUxALYPrk))
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.tcgdeals.collection
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
