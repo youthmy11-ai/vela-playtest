@@ -956,6 +956,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/test-das
      - **Play Opt-In:** https://play.google.com/apps/testing/com.kacozsoft.evcilhayvan
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+241. **4chess: 4-Player Chess** (`pro.fourchess.app`) — by `u/paolo_0x90`
+     - **Google Group:** https://groups.google.com/g/testers-community
+     - **Play Opt-In:** https://play.google.com/apps/testing/pro.fourchess.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+242. **PartyBox** (`com.surusdostu.partybox`) — by `u/No_Presence6978`
+     - **Google Group:** https://groups.google.com/g/partybox-test ([Thread](https://groups.google.com/g/partybox-test/c/BrxYM2lK9uQ))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.surusdostu.partybox
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+243. **Pentecost AI** (`com.pentecostai.app`) — by `u/Commercial_Bunch2085`
+     - **Google Group:** https://groups.google.com/g/pentecost-ai-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.pentecostai.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
