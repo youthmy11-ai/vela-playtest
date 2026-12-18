@@ -780,6 +780,22 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/dralas-awesome-testers ([Thread](https://groups.google.com/g/dralas-awesome-testers/c/3tmYlajA3kA))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.masinjaka.drala
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+197. **Starcross: Star Logic Puzzle** (`com.starcross.puzzle`) — by `u/indiranagar_ka_don`
+     - **Google Group:** https://groups.google.com/g/starcross-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.starcross.puzzle
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+198. **LinkDuel: Path Logic Puzzle** (`de.linkduel.app`) — by `u/Devastation007`
+     - **Google Group:** https://groups.google.com/g/linkduel-tester
+     - **Play Opt-In:** https://play.google.com/apps/testing/de.linkduel.app
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+199. **PamBio: Fingerprint PC Login** (`ovh.dep.pam`) — by `ndenissov`
+     - **Google Group:** https://groups.google.com/g/pam-bio ([Thread](https://groups.google.com/g/pam-bio/c/IbsL-CFZcDc))
+     - **Play Opt-In:** https://play.google.com/apps/testing/ovh.dep.pam
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+200. **Tidewreck: Survival Builder** (`dev.tidewreck.game`) — by `u/justaspacecadett`
+     - **Google Group:** https://groups.google.com/g/tidewreck ([Thread](https://groups.google.com/g/tidewreck/c/FV6bIaAHhtE))
+     - **Play Opt-In:** https://play.google.com/apps/testing/dev.tidewreck.game
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
