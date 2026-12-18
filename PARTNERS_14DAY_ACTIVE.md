@@ -908,6 +908,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/lynce-community
      - **Play Opt-In:** https://play.google.com/apps/testing/com.piccoding.lynce
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+229. **Zefira: Mood & Close Circle** (`app.lovable.aumnote`) — by `@Alexshikali1287`
+     - **Google Group:** https://groups.google.com/g/zefira-close-circle
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.lovable.aumnote
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+230. **WordUp** (`com.wordup.english`) — by `@antagonist_sh`
+     - **Google Group:** https://groups.google.com/g/wordup-axiom-testers ([Thread](https://groups.google.com/g/wordup-axiom-testers/c/keJkwMdADkQ))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.wordup.english
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+231. **WAR ACADEMY** (`com.mergengames.waracademy`) — by `@EnesKucuoglu`
+     - **Google Group:** https://groups.google.com/g/war-academy-testers ([Thread](https://groups.google.com/g/war-academy-testers/c/0gmKwAKMQqk))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.mergengames.waracademy
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
