@@ -1168,6 +1168,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/ballast-testgroup ([Thread](https://groups.google.com/g/ballast-testgroup/c/t0WhT0BRcWE))
      - **Play Opt-In:** https://play.google.com/apps/testing/dk.allingineering.ballast
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+294. **BrickFormer** (`io.brickformer`) — by `u/rutay_`
+     - **Google Group:** https://groups.google.com/g/brickformer-closed-testing ([Thread](https://groups.google.com/g/brickformer-closed-testing/c/LdWt0twatTE))
+     - **Play Opt-In:** https://play.google.com/apps/testing/io.brickformer
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
