@@ -1176,6 +1176,10 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/westgamexx
      - **Play Opt-In:** https://play.google.com/apps/testing/com.motolife.istanbul
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+296. **Hornero – Personal finance** (`com.bubblybaygames.hornero`) — by `u/Potential-Ad9786`
+     - **Google Group:** https://groups.google.com/g/hornero-testers ([Thread](https://groups.google.com/g/hornero-testers/c/r6OGEX334Bc))
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.bubblybaygames.hornero
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
