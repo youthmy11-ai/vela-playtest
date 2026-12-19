@@ -1180,6 +1180,18 @@ Thank you to every fellow indie Android developer testing **Vela Mini Games v0.5
      - **Google Group:** https://groups.google.com/g/hornero-testers ([Thread](https://groups.google.com/g/hornero-testers/c/r6OGEX334Bc))
      - **Play Opt-In:** https://play.google.com/apps/testing/com.bubblybaygames.hornero
      - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+297. **Sanchay: Budget & Net Worth** (`com.sanchay.budget`) — by `@zxyabc321`
+     - **Google Group:** https://groups.google.com/g/developers-community-official
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.sanchay.budget
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+298. **ItsAI** (`app.nsbuilder.itsai`) — by `u/Hot_Interview_3558`
+     - **Google Group:** https://groups.google.com/g/itsai-closed-test
+     - **Play Opt-In:** https://play.google.com/apps/testing/app.nsbuilder.itsai
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
+299. **Nuoli: Arrow Puzzle** (`com.katanja.nuoli`) — by `vasusr76@gmail.com`
+     - **Google Group:** https://groups.google.com/g/wattson-testers
+     - **Play Opt-In:** https://play.google.com/apps/testing/com.katanja.nuoli
+     - **Status:** Google Group joined & Google Play Opt-In confirmed (`You are a tester ✓`) · 14-day active swap.
 ---
 
 ### Want to Join Our Active 14-Day Swap Cohort?
